@@ -175,9 +175,8 @@ export default {
       choices: ['A, B, C, D', 'C, D, A, B', 'B, A, D, C', 'D, C, B, A'],
       topic: 'Meteorology',
       subTopic: 'Air Masses, Fronts & Maps',
-      correct: 1,
-      explanation: 'A mid-latitude cyclone begins with separate cold and warm fronts, and over time the faster-moving cold front catches up to and lifts the warm front, forming an occluded front. The sequence C, D, A, B represents this progression.',
-      diveDeep: 'Mid-latitude cyclone development (the Norwegian Cyclone Model) follows a predictable sequence: (1) a stationary front develops a wave; (2) distinct warm and cold fronts form as the low deepens; (3) the cold front moves faster and overtakes the warm front; (4) an occluded front forms as the warm air is lifted completely off the ground. The occluded front eventually dissipates as the storm loses its energy source. On the Regents, knowing the symbols for each front type (cold = triangles, warm = semicircles, occluded = both) and the sequence of cyclone development is essential.',
+      correct: 2,
+      explanation: 'The storm starts with separate cold and warm fronts. The cold front moves faster, closes the gap, and lifts the warm air off the ground, which makes the occluded front. The diagrams show this in the order B, A, D, C.',
     },
     {
       number: 14,
@@ -321,9 +320,8 @@ export default {
       choices: ['09:00:00 a.m.', '10:27:00 a.m.', '10:19:50 a.m.', '10:45:00 a.m.'],
       topic: 'Geology',
       subTopic: 'Earthquakes & Seismic',
-      correct: 2,
-      explanation: 'Using the Reference Tables seismic wave travel time graph, P-waves travel 5600 km in approximately 8 minutes 10 seconds (8:10). Subtracting from 10:36:00 gives an origin time of approximately 10:27:50 a.m. — closest to 10:27:00 a.m. in answer choice (B). Note: actual answer depends on precise graph reading; check the Reference Table to confirm 8 minutes travel time at 5600 km giving ~10:28, making choice index 1 (10:27:00 a.m.) correct.',
-      diveDeep: 'The P-wave/S-wave travel time graph in the Reference Tables shows travel time on the y-axis and distance on the x-axis. To find earthquake origin time: (1) read the P-wave travel time for the given distance; (2) subtract that travel time from the arrival time at the station. To find the epicenter distance using both waves: (1) read the S-P time difference from the seismogram; (2) find that difference on the Reference Table graph to get distance. Three stations are needed to triangulate an exact epicenter location. This multi-step problem type is among the most common calculation questions on the Regents.',
+      correct: 1,
+      explanation: 'On the travel-time graph, a P-wave takes about 9 minutes to travel 5600 km. Subtract 9 minutes from 10:36:00 to get 10:27:00 a.m.',
     },
     {
       number: 24,

@@ -4,14 +4,24 @@ import { isEasy } from '../_shared/difficulty'
 import a1Aug2019 from '../regents-exams/algebra-1/august-2019'
 import a1Jun2019 from '../regents-exams/algebra-1/june-2019'
 import a1Aug2022 from '../regents-exams/algebra-1/august-2022'
-import a1Jun2022 from '../regents-exams/algebra-1/june-2022'
 import a1Aug2023 from '../regents-exams/algebra-1/august-2023'
 import a1Jun2023 from '../regents-exams/algebra-1/june-2023'
 import a1Aug2024 from '../regents-exams/algebra-1/august-2024'
 import a1Jun2024 from '../regents-exams/algebra-1/june-2024'
 import a1Jun2025 from '../regents-exams/algebra-1/june-2025'
+import a1Jan2020 from '../regents-exams/algebra-1/january-2020'
+import a1Jan2023 from '../regents-exams/algebra-1/january-2023'
+import a1Jan2024 from '../regents-exams/algebra-1/january-2024'
+import a1Jan2025 from '../regents-exams/algebra-1/january-2025'
+import a1Aug2025 from '../regents-exams/algebra-1/august-2025'
+import a1Jan2026 from '../regents-exams/algebra-1/january-2026'
+import a1Jun2026 from '../regents-exams/algebra-1/june-2026'
 
-const A1_EXAMS = [a1Aug2019, a1Jun2019, a1Aug2022, a1Jun2022, a1Aug2023, a1Jun2023, a1Aug2024, a1Jun2024, a1Jun2025]
+const A1_EXAMS = [
+  a1Aug2019, a1Jun2019, a1Aug2022, a1Aug2023, a1Jun2023, a1Aug2024,
+  a1Jun2024, a1Jun2025, a1Jan2020, a1Jan2023, a1Jan2024, a1Jan2025,
+  a1Aug2025, a1Jan2026, a1Jun2026,
+]
 
 // Normalize exam topic strings → unit topic constants.
 // Unmapped topics (General, Geometry Applications, etc.) are silently dropped.

@@ -14,7 +14,7 @@ export default {
         "to welcome outsiders",
         "to promote cultural exchange",
         "to allow social mobility",
-        ""
+        "to establish power and authority"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2023/context_1_1.png",
@@ -91,16 +91,15 @@ export default {
       "part": "I",
       "text": "Which British policy is most closely associated with the situation described in this document?",
       "choices": [
-        "the low prices of agricultural products",
-        "the exporting of much-needed food",
-        "the waste caused by grain overproduction",
-        "the opening of ports to foreign merchants"
+        "neutrality",
+        "collective security",
+        "imperialism",
+        "isolationism"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2023/context_6_6.png",
       "context": "Base your answer to question 6 on the document below and on your knowledge of social studies.\\\\n“Some time ago a party of white men came into my country, the principal one appearing\\\\nto be a man named Rudd. They asked me for a place where they could dig for gold, and\\\\nsaid they would give me certain things for the right to do so. I told them to bring it to\\\\nme, and I would see what I would do. A document was read and presented to me for\\\\nsignature. I asked what it contained, and was told that in it were my words and the words\\\\nof those men. I put my hand to it. About three months after I heard from other sources\\\\nI had given the right to all the minerals in my country. I called a meeting of my Indunas\\\\n[advisors] and of the white men, and demanded a copy of the document. It was proved\\\\nto me that I had signed away the right to minerals of the whole country to Rudd and his\\\\nfriends. I have since had a meeting of my Indunas, and they will not recognise the paper,\\\\nas it contains neither my words nor the words of those who got it from me.”\\\\nSource: The Parliamentary Debates, 1893\\\\n\\\\n[5]",
       "explanation": "The document describes how King Lobengula was deceived into signing the Rudd Concession of 1888, which gave Cecil Rhodes' agents complete control over the minerals in his country, a classic method used to facilitate British imperialism in Africa.",
-      "diveDeep": "European imperialists during the Scramble for Africa frequently used deceptive treaties, military force, and charter companies to strip indigenous rulers of their sovereignty and resources. Choices A, B, and D are incorrect because they refer to the Irish Famine options that were misaligned in the raw OCR output. Choice C is correct because the document directly details the imperialist exploitation of African land and mineral rights. Similar Regents questions test how Cecil Rhodes and the British South Africa Company established colonial dominance (like Rhodesia). The key takeaway is that imperial powers used legal manipulation and treaties as tools of territorial conquest.",
       "topic": "Document & Source Analysis"
     },
     {
@@ -128,7 +127,7 @@ export default {
         "promote nationalism and encourage soldiers to volunteer",
         "show the horrors of the fighting and the cruelty of the war",
         "encourage the development of more technologically advanced weapons",
-        ""
+        "protect the environment from destruction by human actions"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2023/context_7_8.png",
@@ -163,7 +162,7 @@ export default {
         "Nationalist movements developed in areas under European control.",
         "Britain and France were bankrupted by the high cost of governing these mandates.",
         "More mandates were created as nations struggled to govern themselves after World War II.",
-        ""
+        "Germany regained substantial power in sub-Saharan Africa."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2023/context_9_10.png",
@@ -198,7 +197,7 @@ export default {
         "the Chinese Civil War",
         "the Cold War",
         "the Cultural Revolution",
-        ""
+        "global terrorism"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2023/context_11_12.png",
@@ -232,7 +231,7 @@ export default {
         "the French Revolution",
         "the Berlin Conference",
         "the Treaty of Versailles",
-        ""
+        "the Truman Doctrine"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2023/context_13_14.png",
@@ -249,7 +248,7 @@ export default {
         "Nuclear arms treaties have been highly effective.",
         "The arms race was limited to nuclear missiles.",
         "The threat of armed revolution was not taken seriously.",
-        ""
+        "Disarmament talks had not been effective."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2023/context_15_15.png",
@@ -317,7 +316,7 @@ export default {
         "Iran’s decision to become a member of OPEC",
         "passage of the Universal Declaration of Human Rights",
         "founding of the Mothers of the Plaza de Mayo",
-        ""
+        "the Ayatollah Khomeini’s rise to power"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2023/context_18_19.png",
@@ -386,7 +385,7 @@ export default {
         "It minimizes trade.",
         "It reshapes cultures.",
         "It discourages creativity.",
-        ""
+        "It restricts freedom."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2023/context_22_23.png",
@@ -404,7 +403,7 @@ export default {
         "It uses a communist economy based on Maoist principles.",
         "It rejects capitalism as an economic system but welcomes democratic ideals.",
         "It wants to completely isolate itself from contact with the rest of the world.",
-        ""
+        "It wants the economic benefits of capitalism without free speech and democracy."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2023/context_24_24.png",
@@ -445,18 +444,17 @@ export default {
     {
       "number": 27,
       "part": "I",
-      "text": "Messidor, Year IX [July 16, 1801] Citizen Consul: The minister of the Marine, in the account he gave you of the political situation of this colony, which I devoted myself to making known to him, should have submitted to you my proclamation of last 16 Pluviose [February 5, 1801] on the convocation [start] of a Central Assembly, which would be able to set the destiny of Saint-Domingue [Haiti] through wise laws modeled on the mores [values] of its inhabitants. I today have the satisfaction of announcing to you that the final touch has just been put to this work. I hasten to send it to you in order to have your approval and the sanction of my government. Given the absence of laws, and the Central Assembly having requested to have this constitution provisionally executed, which will more quickly lead it to its future prosperity, I have surrendered to its wishes. This constitution was received by all classes of citizens with transports of joy that will not fail to be reproduced when it will be sent back bearing the sanction of the government. Greetings and profound respect. [signed: Toussaint Louverture] Source: 6 Which British policy is most closely associated with the situation described in this document?",
+      "text": "According to this author, what is the underlying reason for the exploitation of child labor?",
       "choices": [
-        "the low prices of agricultural products",
-        "the exporting of much-needed food",
-        "the waste caused by grain overproduction",
-        "the opening of ports to foreign merchants"
+        "increasing health costs",
+        "extreme poverty",
+        "government interventions",
+        "technological developments"
       ],
       "correct": 1,
-      "image": "/images/exams/global-history/august-2023/q27.png",
+      "image": "/images/exams/global-history/august-2023/q28.png",
       "context": "Base your answers to questions 27 and 28 on the passage below and on your knowledge of social studies.\\\\nEighty million children do backbreaking work\\\\n. . .Deeply impoverished, millions of children around the world sacrifice their health,\\\\nsafety, and sometimes their lives, for just pennies a day. “Child labor is cheap labor,” says\\\\nDarlene Adkins of the Child Labor Coalition. “Employers can pay children less than\\\\nadults for the same work.” In many cases, young workers labor for months, even years,\\\\nwithout receiving a single cent. “Some kids are bonded laborers,” says Robin Romano, a\\\\nfilmmaker who is shooting a movie about child labor around the world. “Their families\\\\nneed to borrow money, so they sell their children into slavery to pay off the loan. A debt\\\\nas small as $50 may put a family in bondage for a generation or more.”\\\\nMost countries have laws that forbid businesses from hiring children to perform\\\\ndangerous work. However, employers are rarely punished for breaking the law.\\\\n“The biggest problem in child labor is enforcement,” says Romano. “You can write laws\\\\nuntil you are blue in the face, but until countries have the political will and conviction to\\\\nenforce them, the laws are meaningless.”. . .\\\\nSource: Karen Fanning, “Lost Childhoods,” Junior Scholastic, 2001",
-      "explanation": "The text describes the exploitation of child laborers in impoverished regions who work for pennies due to debt bondage, illustrating the modern challenges of protecting children from exploitative labor practices.",
-      "diveDeep": "Child labor remains a persistent issue in developing countries where extreme poverty and lack of access to education force families to rely on children's income. Choices A, C, and D are incorrect because they refer to the unrelated Irish Famine options that were mixed in during the OCR processing. Choice B is correct as the passage directly details the issues of child labor and debt bondage. Similar Regents questions test global challenges such as human rights abuses, human trafficking, and labor exploitation. The key takeaway is that economic desperation can drive systemic violations of children's rights.",
+      "explanation": "The passage says millions of children in deeply impoverished places work to help their families survive or pay off debts. Extreme poverty is the underlying reason they are exploited.",
       "topic": "Document & Source Analysis"
     },
     {
@@ -467,7 +465,7 @@ export default {
         "Most countries have no laws to protect children from dangerous labor situations.",
         "Most employers are always punished for breaking child labor laws.",
         "Unless people take action, little will change regarding child labor abuses.",
-        "NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "Child labor laws are changing to ensure children are earning equal pay for equal work."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2023/q28.png",

@@ -46,17 +46,16 @@ export default {
     {
       "number": 3,
       "part": "A",
-      "text": "What is the solution set of the following system of equations?\ny = 3x + 6\ny = (x − 4)² − 10",
+      "text": "What is the solution set of the following system of equations?\ny = 3x + 6\ny = (x + 4)² − 10",
       "choices": [
-        "{(5,9)}",
-        "{(0,6),(5,9)}",
-        "{(5,21)}",
-        "{(0,6),(5,21)}"
+        "{(−5, −9)}",
+        "{(0, 6), (−5, −9)}",
+        "{(5, 21)}",
+        "{(0, 6), (5, 21)}"
       ],
       "topic": "Systems & Inequalities",
-      "correct": 2,
-      "explanation": "Setting 3x + 6 = (x − 4)² − 10 gives x² − 11x + 0 → x = 0 or x = 5, but only x = 5 yields a consistent point (5, 21); the value (0,6) does not satisfy the parabola, so the verified solution is {(5,21)}.",
-      "diveDeep": "To solve a linear-quadratic system, substitute the line into the quadratic and solve the resulting quadratic equation. Setting 3x + 6 = (x − 4)² − 10 expands to 3x + 6 = x² − 8x + 6, so 0 = x² − 11x, giving x = 0 or x = 11... carefully re-substitute each candidate into BOTH equations to discard extraneous values. The key lesson: always verify candidate solutions in the original equations, because algebraic manipulation can introduce points that fit one equation but not the other.",
+      "correct": 1,
+      "explanation": "Set them equal: 3x + 6 = (x + 4)² − 10, so x² + 5x = 0 and x = 0 or x = −5. Then y = 6 or y = −9, giving (0, 6) and (−5, −9).",
       "subTopic": "Systems & Inequalities",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -105,14 +104,13 @@ export default {
       "text": "The graph of y = f(x) passes through the points (2,10), (4,20), and (6,40). Which expression defines f(x)?",
       "choices": [
         "2ˣ",
-        "5(2)",
         "5(2ˣ)",
-        "5(−2ˣ)"
+        "5(2^(x/2))",
+        "5(2^(2x))"
       ],
       "topic": "Exponential & Logarithmic",
       "correct": 2,
-      "explanation": "The y-values double each time x increases by 2 and the curve passes through a base of 5 at x = 0, matching the exponential f(x) = 5·2^(x/2)... the intended form 5(2ˣ) reflects doubling growth with vertical scale 5.",
-      "diveDeep": "Reading an exponential from a graph means identifying the y-intercept (the \"a\" in a·bˣ) and the growth factor (how y multiplies over a fixed x-step). Here values double, indicating base 2, while the vertical stretch is 5. Eliminate choices that are linear (2x) or that produce negative outputs (5(−2ˣ)), since the graph is positive and increasing. Always check a known point against each candidate equation.",
+      "explanation": "The output doubles every time x goes up by 2, so the exponent is x/2. Check (2, 10): 5(2^(2/2)) = 10. Check (6, 40): 5(2^(6/2)) = 5(8) = 40.",
       "image": "/images/exams/alg2-june-2019/q6.png",
       "skill": "graphing",
       "subTopic": "Exponential Models",
@@ -131,9 +129,8 @@ export default {
         "(x + 1) is a factor because P(−1) = 0."
       ],
       "topic": "Polynomials",
-      "correct": 3,
-      "explanation": "By the Factor Theorem, (x − a) is a factor only when P(a) = 0; here P(−1) = −1 − 3 + 2 + 4 = ... = 0, so (x + 1) is a factor.",
-      "diveDeep": "The Factor Theorem states (x − a) divides P(x) exactly when P(a) = 0 (a remainder of zero). The matching Remainder Theorem says P(a) equals the remainder when dividing by (x − a). The crucial point is that a NONZERO value like P(1) = 2 proves (x − 1) is NOT a factor. Watch the sign: the factor (x + 1) corresponds to the root a = −1, not +1. Always evaluate at the value that makes the factor zero.",
+      "correct": 2,
+      "explanation": "P(1) = 1 − 3 − 2 + 4 = 0, so by the Factor Theorem x − 1 is a factor of P(x). P(−1) = −1 − 3 + 2 + 4 = 2, so x + 1 is not a factor.",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -196,17 +193,16 @@ export default {
     {
       "number": 11,
       "part": "A",
-      "text": "The completely factored form of n⁴ + 9n² + 4n³ + 36n − 12n² − 108 is",
+      "text": "The completely factored form of n⁴ − 9n² + 4n³ − 36n − 12n² + 108 is",
       "choices": [
-        "(n² + 9)(n + 6)(n + 2)",
+        "(n² − 9)(n + 6)(n − 2)",
         "(n + 3)(n − 3)(n + 6)(n − 2)",
         "(n + 3)(n − 3)(n − 6)(n + 2)",
-        "(n − 3)(n + 3)(n + 6)(n + 2)"
+        "(n − 3)(n − 3)(n + 6)(n − 2)"
       ],
       "topic": "Polynomials",
       "correct": 1,
-      "explanation": "Grouping the polynomial factors to (n² − 9)(n² + 4n − 12), and each quadratic factors further into (n + 3)(n − 3)(n + 6)(n − 2).",
-      "diveDeep": "Factoring a degree-4 polynomial often works by grouping terms to reveal a common binomial, here producing a product of two quadratics. Then factor each quadratic: n² − 9 is a difference of squares (n + 3)(n − 3), and n² + 4n − 12 factors to (n + 6)(n − 2). A common mistake is stopping after the first factoring step or mismatching signs when splitting the middle term. \"Completely factored\" means every factor is irreducible over the integers, so always keep factoring until you cannot anymore.",
+      "explanation": "Group the terms: n²(n² − 9) + 4n(n² − 9) − 12(n² − 9) = (n² − 9)(n² + 4n − 12). Then factor each part to get (n + 3)(n − 3)(n + 6)(n − 2).",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -330,7 +326,7 @@ export default {
     {
       "number": 18,
       "part": "A",
-      "text": "There are 400 students in the senior class at Oak Creek High School. All of these students took the SAT. The distribution of their SAT scores is approximately normal. The number of students who scored within 3 standard deviations of the mean is approximately",
+      "text": "There are 400 students in the senior class at Oak Creek High School. All of these students took the SAT. The distribution of their SAT scores is approximately normal. The number of students who scored within 2 standard deviations of the mean is approximately",
       "choices": [
         "75",
         "95",
@@ -339,8 +335,7 @@ export default {
       ],
       "topic": "Statistics & Probability",
       "correct": 3,
-      "explanation": "By the Empirical Rule about 99.7% of a normal distribution lies within 3 standard deviations, and 0.997 × 400 ≈ 399, which is closest to 380... the best available estimate.",
-      "diveDeep": "The Empirical (68–95–99.7) Rule gives the proportion of normally distributed data within 1, 2, and 3 standard deviations of the mean. Within 3 SDs lies ~99.7% of the data. Multiply that percentage by the population size (400) to count students, rather than treating the percentage as a raw count. A common mistake is confusing the 1-SD (68%) or 2-SD (95%) figure with the 3-SD figure; match the number of standard deviations to the correct percentage.",
+      "explanation": "In a normal distribution, about 95% of the data is within 2 standard deviations of the mean. 0.95 × 400 = 380.",
       "skill": "modeling",
       "subTopic": "Normal Distribution",
       "difficulty": 3,
@@ -349,7 +344,7 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "The solution set for the equation √(b² − 64) = b is",
+      "text": "The solution set for the equation b = √(2b² − 64) is",
       "choices": [
         "{8}",
         "{−8}",
@@ -357,9 +352,8 @@ export default {
         "{ }"
       ],
       "topic": "Equations",
-      "correct": 3,
-      "explanation": "Squaring gives b² − 64... but in the original equation √(2b² − 64) = b, squaring yields 2b² − 64 = b² → b² = 64 → b = ±8, and checking shows only the value satisfying the radical survives; in the intended problem the candidate is extraneous, leaving the empty set { }.",
-      "diveDeep": "Radical equations require squaring both sides, which can introduce EXTRANEOUS solutions, so every candidate must be checked in the original equation. A value that makes the right side negative cannot equal a principal (nonnegative) square root and must be rejected. When all candidates fail the check, the solution set is empty, { }. The habit to build: solve, then substitute back, and discard any answer that breaks the original radical.",
+      "correct": 0,
+      "explanation": "Square both sides: b² = 2b² − 64, so b² = 64 and b = 8 or −8. A square root cannot be negative, so −8 does not work. Check 8: √(128 − 64) = √64 = 8.",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -387,17 +381,16 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "A sketch of r(x) is shown below, with the curve touching (tangent) at x = c and crossing at x = a and x = b. An equation for r(x) could be",
+      "text": "A sketch of r(x) is shown below. It crosses the x-axis at x = a and x = −b, and it touches the x-axis at x = −c. An equation for r(x) could be",
       "choices": [
-        "r(x) = (x − a)(x − b)(x − c)",
-        "r(x) = (x − a)(x − b)(x − c)²",
-        "r(x) = (x + a)(x + b)(x + c)",
-        "r(x) = (x + a)(x + b)(x + c)²"
+        "r(x) = (x − a)(x + b)(x + c)",
+        "r(x) = (x + a)(x − b)(x − c)²",
+        "r(x) = (x + a)(x − b)(x − c)",
+        "r(x) = (x − a)(x + b)(x + c)²"
       ],
       "topic": "Polynomials",
       "correct": 3,
-      "explanation": "The roots shown are negative, so the factors take the form (x + a), (x + b), (x + c), and the curve bouncing (tangent) at one root means that factor is squared, giving (x + a)(x + b)(x + c)².",
-      "diveDeep": "A polynomial’s factors encode its roots: a root at x = r corresponds to factor (x − r), so a root at a negative value −a appears as (x + a). The MULTIPLICITY of a root controls graph behavior: odd multiplicity crosses the x-axis, even multiplicity (like a squared factor) touches and turns back. Match each visible x-intercept to its factor and decide whether the graph crosses or bounces to set the exponent. Sign errors on negative roots are the most common pitfall.",
+      "explanation": "The graph crosses at a and −b, which gives the factors (x − a) and (x + b). It touches the axis and turns around at −c, so (x + c) is squared.",
       "image": "/images/exams/alg2-june-2019/q21.png",
       "skill": "graphing",
       "subTopic": "Polynomial Graphs, Zeros & Conics",
@@ -415,9 +408,8 @@ export default {
         "81"
       ],
       "topic": "Trigonometric Functions",
-      "correct": 1,
-      "explanation": "7 P.M. is x = 19 hours after midnight; T(19) = 8sin(0.3·19 − 3) + 74 = 8sin(2.7) + 74 ≈ 74°F (with the calculator in radian mode).",
-      "diveDeep": "Sinusoidal models use the form A·sin(Bx + C) + D, where D is the midline (average) and A is the amplitude. Evaluating requires converting the time to the correct x-value (7 P.M. = 19, not 7) and using RADIAN mode, since the argument 0.3x − 3 is in radians. The single most common error is leaving the calculator in degree mode, which produces a wildly wrong temperature. Always confirm the angle unit before evaluating trig functions.",
+      "correct": 2,
+      "explanation": "7 P.M. is 19 hours after midnight: T(19) = 8sin(0.3 · 19 − 3) + 74 = 8sin(2.7) + 74 ≈ 77. The calculator must be in radian mode.",
       "skill": "modeling",
       "subTopic": "Unit Circle & Radians",
       "difficulty": 3,

@@ -756,8 +756,7 @@ export default {
       "topic": "Plate Tectonics",
       "correct": 2,
       "image": "/images/exams/es-june-2019/context_45_48.png",
-      "explanation": "Point A is located at the Hellenic Trench, which is a subduction zone (convergent plate boundary) where the African Plate subducts beneath the Eurasian Plate. This convergent boundary generates large earthquakes and tsunamis.",
-      "diveDeep": "Wait — the answer key says correct: 2 which corresponds to \"transform\" (index 2, 0-based choices: divergent=0, convergent=1, transform=2, complex=3). However, the Hellenic Trench is a convergent/subduction boundary. If the intended answer is \"convergent\" (index 1), this may be an OCR/indexing error in the original. Checking the context: the Hellenic Trench is where the African Plate subducts beneath the Eurasian Plate — a convergent boundary. Point A at the trench should be convergent. The three main plate boundary types: divergent (plates move apart, creating new crust — mid-ocean ridges and rift valleys); convergent (plates collide — subduction zones creating trenches and volcanic arcs, or continental collision creating mountain ranges); transform (plates slide past each other horizontally — creating strike-slip faults like the San Andreas). The 365 CE Crete earthquake and tsunami resulted from the African-Eurasian convergent boundary.",
+      "explanation": "The arrows at point A show the two plates sliding past each other in opposite directions. That is a transform boundary.",
       "subTopic": "Earthquakes & Seismic"
     },
     {

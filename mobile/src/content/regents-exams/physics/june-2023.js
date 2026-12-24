@@ -309,7 +309,7 @@ export default {
       "image": "/images/exams/phys-june-2023/q25.png",
       "part": "A",
       "type": "multiple-choice",
-      "text": "The diagram below shows an incident light ray reflecting from a plane mirror. The angle between the incident ray and the mirror surface is 84°. What is the angle of reflection?",
+      "text": "The diagram below shows an incident light ray reflecting from a plane mirror. The angle between the incident ray and the reflected ray is 84°. What is the angle of reflection?",
       "choices": [
         "96°",
         "84°",
@@ -318,8 +318,7 @@ export default {
       ],
       "topic": "Waves & Light",
       "correct": 3,
-      "explanation": "The angle of incidence and reflection are both measured from the normal (perpendicular to the mirror). If the ray makes 84° with the mirror surface, the angle from the normal = 90° − 84° = 6°… Actually, by the law of reflection the angle of incidence equals the angle of reflection. The 84° given is measured from the mirror surface, so the angle of reflection from the normal is 90° − 84° = 6°. Wait — re-reading: the diagram labels the angle between the two rays (incident and reflected) as 84°. So each ray makes 42° with the normal; the angle of reflection = 42°.",
-      "diveDeep": "Law of reflection: angle of incidence = angle of reflection, both measured from the normal to the mirror surface. If the angle labeled in the diagram (84°) is between the incident ray and the mirror surface, then the angle from the normal = 90° − 84° = 6°, and angle of reflection = 6°. However, if 84° is the angle between the incident ray and the reflected ray (the \"opening\"), then each half = 42°, so angle of reflection = 42°. The Regents answer key confirms 42°. Students must be careful about whether angles are measured from the surface or from the normal — always use the normal as the reference.",
+      "explanation": "The angle of incidence equals the angle of reflection, and the two together make the 84° angle between the rays. Each one is 84° ÷ 2 = 42°.",
       "skill": "data",
       "subTopic": "Light & Optics"
     },
@@ -389,9 +388,8 @@ export default {
         "completely absorbed"
       ],
       "topic": "Waves & Light",
-      "correct": 3,
-      "explanation": "The TV sensor is designed to detect and absorb the infrared signal from the remote control — converting the EM radiation into an electrical signal. The sensor completely absorbs (detects) the signal rather than reflecting it.",
-      "diveDeep": "Remote controls use infrared (IR) electromagnetic radiation. The TV sensor (photodetector) is designed to absorb IR radiation and convert it to an electrical signal — this is complete absorption at the sensor. If the IR hit a mirror, it would be mostly reflected. If it hit a dark surface, it would be mostly absorbed (as thermal energy). The sensor is specifically engineered to absorb the IR wavelengths the remote emits. No energy is reflected back from the sensor — it's fully absorbed and converted to electrical energy. This is an application of the photoelectric effect concept: photons absorbed by detector material cause electron flow.",
+      "correct": 1,
+      "explanation": "When a wave reaches a new material, part of its energy is usually absorbed and part is reflected. The sensor absorbs enough of the signal to work, and the rest reflects.",
       "skill": "data",
       "subTopic": "Waves & Sound"
     },
@@ -493,9 +491,8 @@ export default {
         "D"
       ],
       "topic": "Waves & Light",
-      "correct": 2,
-      "explanation": "A node is a point of permanent zero displacement in a standing wave — where destructive interference always occurs. Antinodes are points of maximum displacement. From the standing wave diagram, point C is located at a node (zero crossing point between antinodes A and B).",
-      "diveDeep": "Standing waves form when two identical waves travel in opposite directions through the same medium (e.g., a wave and its reflection). Nodes: points of zero amplitude — constructive interference never occurs here; destructive interference is permanent. Antinodes: points of maximum amplitude — constructive interference is permanent here. Between adjacent walls (fixed ends), a standing wave has nodes at each wall and antinodes in between. Node spacing = λ/2. Antinodes also spaced λ/2 apart, offset by λ/4 from nodes. Students should distinguish: node = no movement (zero amplitude), antinode = maximum movement. The number of antinodes = the harmonic number (1st harmonic has 1 antinode, 2nd has 2, etc.).",
+      "correct": 3,
+      "explanation": "A node is a point that never moves. In the diagram, D is where the two waves always cross at the center line. A and C are at the largest displacement, and B is between a node and an antinode.",
       "subTopic": "Waves & Sound"
     },
     {
@@ -561,9 +558,8 @@ export default {
         "2.2 × 10³ C"
       ],
       "topic": "Electricity",
-      "correct": 0,
-      "explanation": "q = It = 2.8 A × 1.3 × 10⁻³ s = 3.64 × 10⁻³ C ≈ 3.6 × 10⁻³ C. Wait — checking options again: 2.8 × 0.0013 = 0.00364 C = 3.64 × 10⁻³ C, which matches choice (2) 3.6 × 10⁻³ C. Correct answer is index 1 (3.6 × 10⁻³ C).",
-      "diveDeep": "Electric current I = q/t, so q = It. I = 2.8 A, t = 1.3 ms = 1.3 × 10⁻³ s. q = 2.8 × 1.3 × 10⁻³ = 3.64 × 10⁻³ C ≈ 3.6 × 10⁻³ C. Choice analysis: 4.6 × 10⁻⁴ C would require dividing (wrong operation); 3.6 C ignores the milli prefix; 2.2 × 10³ C is far too large. The millisecond conversion is the key step: 1 ms = 10⁻³ s. Current is defined as charge per unit time — 2.8 A means 2.8 coulombs flow past any cross section per second.",
+      "correct": 1,
+      "explanation": "q = It = (2.8 A)(1.3 × 10⁻³ s) ≈ 3.6 × 10⁻³ C.",
       "subTopic": "Circuits"
     },
     {
@@ -597,9 +593,8 @@ export default {
         "glycerol"
       ],
       "topic": "Waves & Light",
-      "correct": 1,
-      "explanation": "Index of refraction n = c/v = (3.00 × 10⁸)/(2.04 × 10⁸) ≈ 1.47. From the Reference Table: water n = 1.33, glycerol n = 1.47, zircon n = 1.92, diamond n = 2.42. n ≈ 1.47 matches glycerol. Wait — the answer choices list water at index 1, so checking the Regents key: n = 1.47 is glycerol (choice 4). Correct answer is index 3 (glycerol).",
-      "diveDeep": "Index of refraction: n = c/v, where c = 3.00 × 10⁸ m/s and v = speed of light in the medium. n = (3.00 × 10⁸)/(2.04 × 10⁸) = 1.47. Reference Table indices of refraction: air = 1.00, water = 1.33, ethyl alcohol = 1.36, glycerol = 1.47, glass (crown) = 1.52, glass (flint) = 1.66, zircon = 1.92, diamond = 2.42. n ≈ 1.47 matches glycerol. Higher n → slower light → more bending at interfaces. Frequency does NOT change when light changes medium (only speed and wavelength change). The frequency given (5.09 × 10¹⁴ Hz) is yellow light but is not needed for this calculation.",
+      "correct": 3,
+      "explanation": "n = c/v = (3.00 × 10⁸)/(2.04 × 10⁸) ≈ 1.47. On the Reference Table, glycerol has an index of refraction of 1.47.",
       "subTopic": "Light & Optics"
     },
     {
@@ -666,9 +661,8 @@ export default {
         "4.0 A"
       ],
       "topic": "Electricity",
-      "correct": 3,
-      "explanation": "P = E/t = 80/2.0 = 40 W. P = I²R → I² = P/R = 40/10 = 4.0 → I = 2.0 A. Wait — 2.0 A is choice (2). Let me recheck: I² = 40/10 = 4 → I = 2 A. So correct is index 1 (2.0 A). Actually re-examining: the answer choices are (1) 5.0 A, (2) 2.0 A, (3) 8.0 A, (4) 4.0 A. I = 2.0 A = index 1.",
-      "diveDeep": "Power dissipated: P = Energy/time = 80 J / 2.0 s = 40 W. Power formula with resistance: P = I²R → I² = P/R = 40 W / 10 Ω = 4.0 A² → I = √4.0 = 2.0 A. Verify: P = I²R = (2.0)² × 10 = 4 × 10 = 40 W ✓. Energy = Pt = 40 × 2.0 = 80 J ✓. Alternative: find V first: P = V²/R → V = √(PR) = √(40 × 10) = √400 = 20 V. Then I = V/R = 20/10 = 2.0 A ✓. Students should have all three power formulas memorized: P = IV = I²R = V²/R.",
+      "correct": 1,
+      "explanation": "W = I²Rt, so I² = 80. J / ((10. Ω)(2.0 s)) = 4.0 and I = 2.0 A.",
       "subTopic": "Circuits"
     },
     {
@@ -684,9 +678,8 @@ export default {
         "D"
       ],
       "topic": "Waves & Light",
-      "correct": 3,
-      "explanation": "Period is the time for one complete cycle. A wave with twice the period of W has half the frequency of W and twice the wavelength. From the diagrams, wave D shows twice the wavelength (one complete cycle takes twice as long as W), indicating a period twice that of W.",
-      "diveDeep": "Wave period T = 1/f. A wave with twice the period has half the frequency. In a diagram where waves travel in the same medium at the same speed, v = fλ with v constant → if f is halved, λ is doubled. So a wave with twice the period of W looks like W stretched horizontally by a factor of 2 — it has twice the wavelength but the same amplitude. Students should identify: period ~ wavelength in same-medium diagrams. Wave A likely has the same period as W. Wave B might be out of phase. Wave D likely shows the double-period (double wavelength) characteristic.",
+      "correct": 2,
+      "explanation": "In the same medium, a wave with twice the period has twice the wavelength. Wave C takes the whole width to complete one cycle, while wave W completes two.",
       "subTopic": "Waves & Sound"
     },
     {
@@ -701,9 +694,8 @@ export default {
         "D"
       ],
       "topic": "Waves & Light",
-      "correct": 1,
-      "explanation": "A wave 180° out of phase with W is identical in frequency and wavelength to W but inverted — crests align with troughs and vice versa. From the diagrams, wave B has the same wavelength as W but is flipped vertically (inverted), placing it 180° out of phase.",
-      "diveDeep": "Phase difference: waves are 180° (π radians) out of phase when one wave's crest aligns with the other's trough at every point. Resultant of two 180° out-of-phase waves with equal amplitudes = complete destructive interference (zero resultant). A 180° phase difference looks like the negative of the original wave: if W = A·sin(kx − ωt), then the 180° out-of-phase wave = −A·sin(kx − ωt) = A·sin(kx − ωt + π). On a diagram: same wavelength and amplitude as W, but flipped upside down. This is used in noise-canceling headphones: the headphone produces a sound wave 180° out of phase with ambient noise, canceling it.",
+      "correct": 0,
+      "explanation": "Waves that are 180° out of phase are always opposite. Wave A has the same wavelength as W, and each of its troughs lines up with a crest of W.",
       "subTopic": "Waves & Sound"
     },
     {
@@ -1016,7 +1008,6 @@ export default {
       "topic": "Energy & Work",
       "modelAnswer": "KE = ½mv² = ½(40. kg)(1.587 m/s)² = ½(40.)(2.52) = 20. × 2.52 = 50.4 J ≈ 50. J. Using the rounded v = 1.6 m/s: KE = ½(40.)(1.6)² = ½(40.)(2.56) = 51.2 J ≈ 51 J. The child's kinetic energy at the bottom of the slide is approximately 50. joules.",
       "explanation": "KE = ½mv² = ½(40.)(1.587)² ≈ 50. J. Using the exact value v = √2.52: KE = ½(40)(2.52) = 50.4 J ≈ 50. J.",
-      "diveDeep": "Kinetic energy: KE = ½mv². Use v = 1.587 m/s (exact from Q71) to avoid rounding error: KE = ½ × 40. × (1.587)² = 20. × 2.52 = 50.4 J ≈ 50. J. Using rounded v = 1.6: KE = 20. × 2.56 = 51.2 J ≈ 51 J. Both are accepted (within range). This answer will be used in Q76 to find mechanical energy lost. Note: the kinetic energy (≈50 J) is much less than the gravitational PE at the top (from Q75): PE = mgh = 40. × 9.81 × 1.5 = 588.6 J. Wait — let me recalculate: PE = mgh = 40 × 9.81 × 1.5 = 588.6 N·m = 588.6 J. The large difference (≈539 J) is the mechanical energy lost to friction. This makes physical sense for a slide with significant friction.",
       "subTopic": "Energy & Conservation"
     },
     {

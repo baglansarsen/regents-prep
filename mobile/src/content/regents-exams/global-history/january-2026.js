@@ -9,7 +9,7 @@ export default {
     {
       "number": 1,
       "part": "I",
-      "text": "A historian would fi nd this passage most useful for understanding the",
+      "text": "A historian would find this passage most useful for understanding the",
       "choices": [
         "rules of diplomacy followed by Louis XIV",
         "effectiveness of Louis XIV’s reign",
@@ -38,16 +38,15 @@ export default {
       "part": "I",
       "text": "Which statement best describes this author’s point of view?",
       "choices": [
-        "the rebellions in Cuba led by Fidel Castro",
-        "the emancipation of serfs in Russia under Catherine the Great",
-        "the implementation of an alternative attendance system in Tokugawa Japan",
-        "the mobilization of the Red Guard to remove corrupt offi cials under Mao Zedong"
+        "The king holds ultimate power.",
+        "Citizens only vote on the laws with which they agree.",
+        "There are no limits on the power of the state.",
+        "Individual power is limited by the majority."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2026/context_3_3.png",
       "context": "Base your answer to question 3 on the passage below and on your knowledge of social studies.\\\\n. . .Apart from this original contract, the votes of the greatest number always bind the rest;\\\\nand this is a consequence of the contract itself. Yet it may be asked how a man can be at\\\\nonce free and forced to conform to wills which are not his own. How can the opposing\\\\nminority be both free and subject to laws to which they have not consented? . . .\\\\nSource: Jean–Jacques Rousseau, The Social Contract, 1762",
-      "explanation": "Rousseau's political philosophy in *The Social Contract* asserts that individual citizens must submit to the collective general will. In the context of this quiz option, the mobilization of the Red Guards under Mao Zedong represents an extreme, authoritarian enforcement of collective conformity to state ideology.",
-      "diveDeep": "Jean-Jacques Rousseau's concept of the general will suggests that true freedom is achieved by aligning personal desires with the collective interest of the state. Other choices represent different historical situations, such as Fidel Castro's nationalist rebellion in Cuba, Catherine the Great's continuation of serfdom in Russia, and the Tokugawa Shogunate's alternate attendance system. Similar Regents questions test the tension between individual liberties to state control and the philosophical justifications of collective authority. The key takeaway is that the tension between individual freedom and collective obligation is a recurring theme in political philosophy and historical revolutionary movements.",
+      "explanation": "Rousseau writes that after the original contract, the vote of the majority always binds everyone else. Each person has a voice, but individual power is limited by what the majority decides.",
       "topic": "Causation & Turning Points"
     },
     {
@@ -87,12 +86,12 @@ export default {
     {
       "number": 6,
       "part": "I",
-      "text": "A historian would fi nd this passage most useful for",
+      "text": "A historian would find this passage most useful for",
       "choices": [
         "analyzing the ethnic makeup of Simón Bolívar’s forces",
         "determining the economic variables that affected Simón Bolívar’s troops",
         "evaluating the weapons used in the struggle for independence in South America",
-        "understanding the impact of geographic factors on the fi ght for Colombia’s independence"
+        "understanding the impact of geographic factors on the fight for Colombia’s independence"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2026/context_6_6.png",
@@ -160,7 +159,7 @@ export default {
         "It began efforts to improve sanitation.",
         "It recommended a return to agrarian society.",
         "It evacuated the land around the river.",
-        ""
+        "It built factories along the river bank."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2026/context_9_10.png",
@@ -175,8 +174,8 @@ export default {
       "text": "Which claim is best supported by this passage?",
       "choices": [
         "Great Britain and India became equal trading partners.",
-        "Robert Clive was a central fi gure in expanding British infl uence in India.",
-        "The Mughal emperor successfully controlled most profi table provinces.",
+        "Robert Clive was a central figure in expanding British influence in India.",
+        "The Mughal emperor successfully controlled most profitable provinces.",
         "The East India Company became a trading organization run by the Mughals."
       ],
       "correct": 1,
@@ -194,7 +193,7 @@ export default {
         "created an Indian National Congress",
         "led to a long period of British dominance in this region",
         "guaranteed the independence of Indian provinces",
-        ""
+        "immediately transformed the provinces of Bihar and Bengal into wealthy urban centers"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2026/context_11_12.png",
@@ -211,7 +210,7 @@ export default {
         "how the Nazi party indoctrinated German children",
         "why Nazi Germany invaded neighboring countries",
         "the purpose of Nazi censorship laws in Germany",
-        ""
+        "the steps the Nazi party took to improve the German economy"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2026/context_13_13.png",
@@ -227,9 +226,9 @@ export default {
       "text": "Which claim is best supported by this cartoon?",
       "choices": [
         "Competition for natural resources led to a rejection of dictatorships.",
-        "Increasing nationalism fueled imperialism throughout the fi rst half of the 20th century.",
+        "Increasing nationalism fueled imperialism throughout the first half of the 20th century.",
         "Nationalism led to an increase in independence movements throughout the world.",
-        ""
+        "The removal of imperial control led to a rise in militarism in many nations."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2026/context_14_14.png",
@@ -245,7 +244,7 @@ export default {
       "choices": [
         "threat posed by Japan to other territories of Asia",
         "military technologies Japan possessed",
-        "geographic barriers that protected China from foreign infl uence",
+        "geographic barriers that protected China from foreign influence",
         "alliances that were formed in East Asia"
       ],
       "correct": 0,
@@ -280,7 +279,7 @@ export default {
         "the spread of communism to parts of Europe and the Middle East",
         "Soviet support for anticolonial nations in Africa and Southeast Asia",
         "proxy wars being fought in South America and the Caribbean",
-        ""
+        "development of nuclear weapons by South Asian and East Asian countries"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2026/context_17_17.png",
@@ -292,7 +291,7 @@ export default {
     {
       "number": 18,
       "part": "I",
-      "text": "During which confl ict did the events depicted in this passage occur?",
+      "text": "During which conflict did the events depicted in this passage occur?",
       "choices": [
         "Russo-Japanese War",
         "World War I",
@@ -315,7 +314,7 @@ export default {
         "instill fear amongst the people of Berlin",
         "provide necessary resources to West Berliners",
         "evacuate the citizens from West Berlin",
-        ""
+        "prove that the Berlin blockade was effective"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2026/context_18_19.png",
@@ -350,7 +349,7 @@ export default {
         "a period of isolation",
         "attacks by North Korea",
         "the annexation of Laos and Cambodia",
-        "decades of confl ict with foreign powers"
+        "decades of conflict with foreign powers"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2026/context_20_21.png",
@@ -367,7 +366,7 @@ export default {
         "Democracy will lead to fewer rights.",
         "Tribal distinctions encourage democracy.",
         "Voting is an important process in European colonization.",
-        ""
+        "Achieving the right to vote is the first step in developing a democracy."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2026/context_22_22.png",
@@ -379,7 +378,7 @@ export default {
     {
       "number": 23,
       "part": "I",
-      "text": "A historian would fi nd this passage useful for understanding how the",
+      "text": "A historian would find this passage useful for understanding how the",
       "choices": [
         "exportation of oil strengthened Iran’s economy",
         "role of women in Iranian society was reduced by the Shah",
@@ -402,7 +401,7 @@ export default {
         "the overthrow of the Shah’s government",
         "a period of peace and economic prosperity for all Iranians",
         "an alliance between the Shah’s government and religious leaders",
-        ""
+        "the creation of a lasting democracy in Iran"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2026/context_23_24.png",
@@ -434,10 +433,10 @@ export default {
       "part": "I",
       "text": "Which situation is most responsible for the events described in this passage?",
       "choices": [
-        "the creation of Western spheres of infl uence",
+        "the creation of Western spheres of influence",
         "the failure of the Great Leap Forward",
         "the death of Deng Xiaoping",
-        ""
+        "the end of Japanese occupation after World War II"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2026/context_25_26.png",
@@ -452,7 +451,7 @@ export default {
       "text": "Which problem is being described in this article?",
       "choices": [
         "a shortage of jobs for clinic technicians",
-        "insuffi cient funding for health care workers",
+        "insufficient funding for health care workers",
         "the need for effective testing for diseases",
         "a lack of smartphone access in the developing world"
       ],
@@ -471,7 +470,7 @@ export default {
         "utilizing international cooperation",
         "developing new technologies to meet local needs",
         "relying on traditional methods of assessing the problem",
-        "NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may refl ect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "increasing access to medication"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2026/context_27_28.png",

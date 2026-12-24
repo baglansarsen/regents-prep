@@ -347,7 +347,7 @@ export default {
     {
       "number": 22,
       "part": "A",
-      "text": "A mass slides across a level, frictionless surface and strikes a spring, causing the spring to compress. As the mass moves from the point of first contact (position A) to maximum compression (position B), which statement best describes the energy conversion?",
+      "text": "Mass M slides across a level, frictionless surface with speed vᵢ. It strikes a spring at position A, causing the spring to compress. When the mass is at position B, it is moving at a slower speed, v_f. Which statement best describes the energy conversion as the mass moves from position A to position B?",
       "choices": [
         "Some of mass M's kinetic energy is converted to elastic potential energy.",
         "All of mass M's kinetic energy is converted to elastic potential energy.",
@@ -355,10 +355,9 @@ export default {
         "All of mass M's kinetic energy is converted to internal energy."
       ],
       "topic": "Energy & Work",
-      "correct": 1,
+      "correct": 0,
       "image": "/images/exams/phys-june-2024/q22.png",
-      "explanation": "At maximum compression (position B) the mass is momentarily at rest, so all of its kinetic energy has been converted to elastic potential energy stored in the spring.",
-      "diveDeep": "At position B the mass moves at a slower speed vf (not zero), so it still has kinetic energy — not all KE is converted. The spring stores elastic PE = ½kx². Since the surface is frictionless and horizontal, no gravitational PE or thermal energy is involved. The conversion is KE → elastic PE, but only partially. If the question stated the mass came to rest at B, then all KE would be converted (choice B). The key word \"slower speed, vf\" rather than \"at rest\" makes the answer \"some\" not \"all.\" This is conservation of energy applied to a spring-mass system.",
+      "explanation": "At position B the mass is moving more slowly but has not stopped, so it still has some kinetic energy. Only the part it lost is now stored in the spring as elastic potential energy.",
       "subTopic": "Springs & PE"
     },
     {

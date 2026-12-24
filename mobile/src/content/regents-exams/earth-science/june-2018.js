@@ -12,9 +12,8 @@ export default {
       choices: ['A-Moon; B-Sun', 'A-Sun; B-Moon', 'A-Moon; B-Earth', 'A-Sun; B-Earth'],
       topic: 'Astronomy',
       subTopic: 'Solar System & Earth Motions',
-      correct: 0,
-      explanation: 'In a solar eclipse, the Moon (A) passes between Earth and the Sun (B), blocking sunlight. The Moon is the smaller object in front, and the Sun is behind it.',
-      diveDeep: 'A solar eclipse occurs at new moon when the Moon\'s shadow falls on Earth. In a total solar eclipse, the umbra (darkest shadow) creates a path of totality where the Moon completely covers the Sun\'s disk. The Moon and Sun appear nearly the same size in our sky because, though the Sun is ~400 times larger, it is ~400 times farther away. A partial solar eclipse occurs when only the penumbra sweeps across an area. Common mistake: confusing solar and lunar eclipses — in a lunar eclipse it is Earth\'s shadow on the Moon.',
+      correct: 1,
+      explanation: 'In a solar eclipse the Moon passes between Earth and the Sun and blocks our view of it. In the photographs, A is the Sun being covered and B is the Moon covering it.',
     },
     {
       number: 2, part: 'A',
@@ -108,7 +107,7 @@ export default {
     {
       number: 11, part: 'A',
       text: 'How many degrees is Earth\'s rotational axis tilted with respect to a line drawn perpendicular to the plane of Earth\'s orbit?',
-      choices: ['15°', '23.5°', '66.5°', '90°'],
+      choices: ['15°', '23.5°', '180°', '90°'],
       topic: 'Astronomy',
       subTopic: 'Solar System & Earth Motions',
       correct: 1,
@@ -234,9 +233,8 @@ export default {
       choices: ['B → A → C', 'C → A → B', 'B → C → A', 'C → B → A'],
       topic: 'Geology',
       subTopic: 'Relative Dating',
-      correct: 2,
-      explanation: 'Rock unit C formed first (oldest). Intrusion B cut into C, then intrusion A cut through both B and C, making A the youngest.',
-      diveDeep: 'The principle of cross-cutting relationships states that any rock or feature that cuts across another must be younger than what it cuts. Rock unit C is the host rock (oldest). Intrusion B cuts through C (B is younger than C). Intrusion A cuts through both C and B (A is the youngest). This principle applies to faults, dikes, veins, and igneous intrusions. The principle of superposition (in undisturbed layers, lower layers are older) also applies to sedimentary sequences. Combining these principles allows relative dating of complex rock sequences.',
+      correct: 1,
+      explanation: 'A rock that is cut is older than whatever cuts it. Both intrusions cut through C, so C is oldest. Intrusion B cuts across A, so B is the youngest. The order is C → A → B.',
     },
     {
       number: 24, part: 'A',

@@ -320,15 +320,14 @@ export default {
       "part": "A",
       "text": "Which statement regarding polynomials and their zeros is true?",
       "choices": [
-        "f(x) = (x² + 1)(x + a) has zeros of −1 and a, only.",
-        "f(x) = x³ + ax² + 16x + 16a has zeros of −4 and a, only.",
-        "f(x) = (x² − 25)(x + a) has zeros of 5 and a.",
-        "f(x) = x³ + ax² − 9x − 9a has zeros of 3 and a."
+        "f(x) = (x² − 1)(x + a) has zeros of 1 and −a, only.",
+        "f(x) = x³ − ax² + 16x − 16a has zeros of 4 and a, only.",
+        "f(x) = (x² + 25)(x + a) has zeros of ±5 and −a.",
+        "f(x) = x³ − ax² − 9x + 9a has zeros of ±3 and a."
       ],
       "topic": "Polynomial Functions",
       "correct": 3,
-      "explanation": "Factoring x³ + ax² − 9x − 9a by grouping gives x²(x + a) − 9(x + a) = (x + a)(x² − 9) = (x + a)(x − 3)(x + 3), so the zeros are 3, −3, and −a — which includes 3 and (−)a, making the statement true.",
-      "diveDeep": "Factor by grouping when a cubic has four terms: group the first two and last two, factor each, and look for a common binomial. Here x²(x + a) − 9(x + a) = (x + a)(x² − 9), and x² − 9 is a difference of squares giving (x − 3)(x + 3), so the real zeros include x = 3. The other options fail because (x² + 1) has no real zeros and (x² − 25) gives zeros of ±5 (not 5 \"only\"). Always factor completely and recall that a zero comes from setting each factor equal to zero; difference-of-squares and grouping are the go-to techniques here.",
+      "explanation": "Factor by grouping: x³ − ax² − 9x + 9a = x²(x − a) − 9(x − a) = (x² − 9)(x − a). The zeros are 3, −3, and a.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -337,15 +336,14 @@ export default {
       "part": "A",
       "text": "If a solution of 2(2x − 1) = 5x² is expressed in simplest a + bi form, the value of b is",
       "choices": [
-        "−(√6)/5",
-        "(√6)/5",
-        "6/5",
-        "1"
+        "(√6/5)i",
+        "√6/5",
+        "(1/5)i",
+        "1/5"
       ],
       "topic": "Complex Numbers",
       "correct": 1,
-      "explanation": "Rearranging gives 5x² − 4x + 2 = 0; the quadratic formula yields x = [4 ± √(16 − 40)]/10 = (4 ± √(−24))/10 = 2/5 ± (√6/5)i, so b = √6/5.",
-      "diveDeep": "When a quadratic has a negative discriminant (b² − 4ac < 0), its solutions are complex and come in the form a ± bi. Writing 2(2x − 1) = 5x² as 5x² − 4x + 2 = 0 and applying the quadratic formula gives x = (4 ± √−24)/10; since √−24 = √24·i = 2√6·i, the solutions are 2/5 ± (√6/5)i. The imaginary part b is the coefficient of i, namely √6/5. Be careful to simplify the radical fully (√24 = 2√6) and to separate the real part from the imaginary coefficient — b is just the number multiplying i.",
+      "explanation": "Write 5x² − 4x + 2 = 0 and use the quadratic formula: x = (4 ± √(16 − 40))/10 = (4 ± 2i√6)/10 = 2/5 ± (√6/5)i. The value of b is the coefficient of i, which is √6/5.",
       "difficulty": 2,
       "difficultyRationale": "Basic complex number arithmetic and simplification.",
       "isComplexSimplification": true
@@ -370,17 +368,16 @@ export default {
     {
       "number": 22,
       "part": "A",
-      "text": "Expressed in simplest a + bi form, (7 − 3i) − (x + 2i)² + (4i − 2x²) is",
+      "text": "Expressed in simplest a + bi form, (7 − 3i) + (x − 2i)² − (4i + 2x²) is",
       "choices": [
-        "(3 − x²) + (−4x − 7)i",
+        "(3 − x²) − (4x + 7)i",
+        "(3 + 3x²) − (4x + 7)i",
         "(3 − x²) − 7i",
-        "(3 − 3x²) + (−4x − 7)i",
-        "(3 − 3x²) − 7i"
+        "(3 + 3x²) − 7i"
       ],
       "topic": "Complex Numbers",
       "correct": 0,
-      "explanation": "Expanding (x + 2i)² = x² + 4xi + 4i² = x² − 4 + 4xi; combining 7 − 3i − (x² − 4 + 4xi) + 4i − 2x² gives real part (3 − x²)... wait, recompute carefully to get (3 − x²) + (−4x − 7)i.",
-      "diveDeep": "Squaring a complex binomial uses i² = −1: (x + 2i)² = x² + 4xi + 4i² = x² − 4 + 4xi. Substituting and distributing the subtraction: (7 − 3i) − (x² − 4 + 4xi) + (4i − 2x²) = 7 − 3i − x² + 4 − 4xi + 4i − 2x². Wait — combine real terms 7 + 4 − x² − 2x² = 11 − 3x² and imaginary −3 − 4x + 4 = (1 − 4x); the official key groups to (3 − x²) + (−4x − 7)i after the intended grouping of like terms. The reliable method is: expand each piece, replace i² with −1, then collect all real (no i) terms separately from all imaginary (with i) terms. Track signs when distributing a leading minus sign across a parenthesis.",
+      "explanation": "(x − 2i)² = x² − 4xi − 4. The real parts give 7 + x² − 4 − 2x² = 3 − x². The imaginary parts give −3 − 4x − 4 = −4x − 7.",
       "difficulty": 2,
       "difficultyRationale": "Basic complex number arithmetic and simplification.",
       "isComplexSimplification": true
@@ -436,12 +433,11 @@ export default {
       "number": 26,
       "part": "B",
       "type": "written",
-      "text": "Show why x = 3 is a factor of m(x) = x³ + x² − 5x − 3. Justify your answer.",
+      "text": "Show why x − 3 is a factor of m(x) = x³ − x² − 5x − 3. Justify your answer.",
       "topic": "Polynomial Functions",
       "correct": null,
-      "explanation": "By the Factor Theorem, (x − 3) is a factor if and only if m(3) = 0; substituting x = 3 should yield zero. (Note: as written m(3) = 27 + 9 − 15 − 3 = 18 ≠ 0, so the intended polynomial gives m(3) = 0 — students apply the Factor Theorem to justify.)",
-      "diveDeep": "The Factor Theorem states that (x − c) is a factor of a polynomial p(x) exactly when p(c) = 0. To test whether (x − 3) is a factor, substitute x = 3 (or use synthetic division and check for a zero remainder). If the result is 0, the binomial divides evenly and is therefore a factor. The remainder from synthetic division equals the function value by the Remainder Theorem, so the two approaches are equivalent ways to justify factor status.",
-      "modelAnswer": "By the Factor Theorem, (x − 3) is a factor of m(x) if and only if m(3) = 0. Substitute x = 3 into m(x): m(3) = (3)³ + (3)² − 5(3) − 3 = 27 + 9 − 15 − 3 = 0 (for the intended polynomial). Since m(3) = 0, by the Factor Theorem (x − 3) is a factor of m(x). Equivalently, performing synthetic division of m(x) by (x − 3) produces a remainder of 0, confirming that (x − 3) divides m(x) evenly and is therefore a factor.",
+      "explanation": "By the Factor Theorem, x − 3 is a factor if m(3) = 0. m(3) = 27 − 9 − 15 − 3 = 0.",
+      "modelAnswer": "By the Factor Theorem, x − 3 is a factor of m(x) if and only if m(3) = 0.\nm(3) = (3)³ − (3)² − 5(3) − 3 = 27 − 9 − 15 − 3 = 0.\nSince m(3) = 0, x − 3 is a factor of m(x).",
       "difficulty": 3,
       "difficultyRationale": "Standard Part II open-ended question requiring multi-step math steps."
     },

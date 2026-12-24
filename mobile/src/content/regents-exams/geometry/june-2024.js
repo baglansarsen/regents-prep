@@ -194,17 +194,16 @@ export default {
     {
       "number": 11,
       "part": "A",
-      "text": "In circle O below, OA = 6 and m∠COA = 100°. What is the area of the shaded sector?",
+      "text": "In circle O, OA = 6 and m∠COA = 100°. The larger sector, outside the 100° angle, is shaded. What is the area of the shaded sector?",
       "choices": [
         "10π",
         "(10π)/3",
-        "6π",
-        "(6π)/3"
+        "26π",
+        "26π/3"
       ],
       "topic": "Circles",
-      "correct": 1,
-      "explanation": "Sector area = (central angle/360) × πr² = (100/360) × π(6²) = (5/18) × 36π = 10π. Wait — the shaded sector is the 100° sector, giving (100/360)(36π) = 10π.",
-      "diveDeep": "A sector area is the fraction (central angle ÷ 360°) of the full circle area πr². Here (100/360) × 36π = 10π for the 100° sector. The choice between the listed answers depends on which region is shaded — if the shaded region is a different slice, the fraction changes accordingly. The common trap is using arc length formula (which uses 2πr) instead of area (which uses πr²). Always confirm radius squared appears in an area calculation.",
+      "correct": 2,
+      "explanation": "The shaded sector has a central angle of 360° − 100° = 260°. Its area is (260/360) · π(6²) = 26π.",
       "subTopic": "Circle Segments & Lines",
       "difficulty": 2,
       "difficultyRationale": "Basic application of circle properties."

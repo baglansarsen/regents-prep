@@ -37,9 +37,8 @@ export default {
         "3x² + 14x + 14"
       ],
       "topic": "Polynomials & Factoring",
-      "correct": 2,
-      "explanation": "Distributing the 2 gives 22 − 10x, and combining like terms yields 3x² + (4x − 10x) + (−8 + 22) = 3x² − 6x + 14... wait, check: −8 + 22 = 14 and 4x − 10x = −6x, so the result is 3x² − 6x + 14.",
-      "diveDeep": "To simplify a polynomial sum, first distribute any coefficient over the parentheses, then combine like terms by matching the same variable powers. Here 2(11 − 5x) = 22 − 10x, so the x-terms are 4x − 10x = −6x and the constants are −8 + 22 = 14. The correct equivalent expression is 3x² − 6x + 14, which corresponds to choice (2). A frequent error is forgetting to distribute the 2 to both terms inside the parentheses or mishandling the signs.",
+      "correct": 1,
+      "explanation": "Distribute the 2 to get 22 − 10x, then combine like terms: 4x − 10x = −6x and −8 + 22 = 14, giving 3x² − 6x + 14.",
       "correctNote": "The correct choice is (2) 3x² − 6x + 14.",
       "subTopic": "Polynomial Operations",
       "difficulty": 2,
@@ -74,9 +73,8 @@ export default {
         "8.9"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 1,
-      "explanation": "Subtracting 9 gives 5(2x − 4)/3 = 5; multiplying by 3 gives 5(2x − 4) = 15, so 2x − 4 = 3, 2x = 7, and x = 3.5... rechecking: x = 3.5 gives 2(3.5)−4 = 3, and 5(3)/3 + 9 = 5 + 9 = 14, so x = 3.5.",
-      "diveDeep": "Solving a multi-step linear equation means undoing operations in reverse order: first isolate the fraction by subtracting the constant, then clear the denominator, then unwrap the parentheses. Here the steps are −9, ×3, ÷5, +4, ÷2. The arithmetic confirms x = 3.5, which is choice (3). A common error is dividing by the denominator before isolating the fractional term, or distributing incorrectly inside the parentheses.",
+      "correct": 2,
+      "explanation": "Subtract 9 to get 5(2x − 4)/3 = 5, then multiply by 3: 5(2x − 4) = 15. Divide by 5: 2x − 4 = 3, so 2x = 7 and x = 3.5.",
       "correctNote": "The correct choice is (3) 3.5.",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 2,
@@ -131,10 +129,9 @@ export default {
         "75"
       ],
       "topic": "Statistics & Probability",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg1-august-2023/q7.png",
-      "explanation": "The third quartile (Q3) is the right edge of the box in a box plot, which sits at 50.",
-      "diveDeep": "A box plot displays the five-number summary: minimum, first quartile (Q1, left edge of box), median (line inside box), third quartile (Q3, right edge of box), and maximum. Q3 marks the value below which 75% of the data falls. Students often confuse Q3 with the maximum (the right whisker end) or with the median. Identify the box edges first, then read the right edge for Q3.",
+      "explanation": "The third quartile (Q3) is the right edge of the box in a box plot, which sits at 60. The line inside the box is the median, not Q3.",
       "skill": "modeling",
       "subTopic": "Data & Distributions",
       "difficulty": 1,
@@ -198,7 +195,7 @@ export default {
     {
       "number": 11,
       "part": "A",
-      "text": "Three expressions are shown below. I. (x³)³  II. x⁴·x⁵  III. x¹⁰·x²¹ Which expressions are equivalent for all positive values of x?",
+      "text": "Three expressions are shown below. I. (x³)³  II. x⁴·x⁵  III. x¹⁰·x⁻¹ Which expressions are equivalent for all positive values of x?",
       "choices": [
         "I and II, only",
         "II and III, only",
@@ -206,9 +203,8 @@ export default {
         "I, II, and III"
       ],
       "topic": "Polynomials & Factoring",
-      "correct": 0,
-      "explanation": "Expression I = x⁹ and Expression II = x⁹, but Expression III = x³¹, so only I and II are equivalent.",
-      "diveDeep": "Exponent rules: a power raised to a power multiplies the exponents, (x³)³ = x⁹, while a product of like bases adds the exponents, x⁴·x⁵ = x⁹. Expression III gives x¹⁰⁺²¹ = x³¹, which does not match. The common mistake is adding when you should multiply (or vice versa) or assuming all three are equal without computing. Reduce each expression to a single power of x and compare.",
+      "correct": 3,
+      "explanation": "Use the exponent rules: (x³)³ = x⁹, x⁴ · x⁵ = x⁹, and x¹⁰ · x⁻¹ = x⁹. All three are equivalent.",
       "correctNote": "The correct choice is (1) I and II, only.",
       "subTopic": "Polynomial Operations",
       "difficulty": 3,
@@ -324,10 +320,9 @@ export default {
         "j(x)"
       ],
       "topic": "Exponential Functions",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg1-august-2023/q17.png",
-      "explanation": "An exponential function changes by a constant ratio between successive y-values; the table whose outputs multiply by the same factor each step is g(x).",
-      "diveDeep": "To distinguish function families from a table, check how the outputs change as x increases by 1: a constant difference means linear, a constant second difference means quadratic, and a constant ratio (multiplying by the same factor) means exponential. Compute consecutive ratios y₂/y₁, y₃/y₂, and so on; if they are equal, the function is exponential. The common error is mistaking a rapidly increasing table for exponential without verifying the ratio is constant.",
+      "explanation": "An exponential function multiplies by the same factor for each step in x. The outputs of h(x) are 1, 2, 4, 8, 16, so each one is double the one before.",
       "subTopic": "Exponential Functions",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
@@ -337,15 +332,14 @@ export default {
       "part": "A",
       "text": "If f(x) = x² + 3x, then which statement is true?",
       "choices": [
-        "f(2) = f(−1)",
-        "f(0) = f(−3)",
-        "f(−2) = f(1)",
-        "f(1) = f(−4)"
+        "f(1) = f(−1)",
+        "f(1) = f(2)",
+        "f(2) = f(−2)",
+        "f(−1) = f(−2)"
       ],
       "topic": "Functions & Relations",
       "correct": 3,
-      "explanation": "f(1) = 1 + 3 = 4 and f(−4) = 16 − 12 = 4, so f(1) = f(−4).",
-      "diveDeep": "Evaluating a function at specific inputs and comparing outputs tests whether two x-values share the same y-value, which happens for points symmetric about the parabola's axis of symmetry (here x = −3/2). Substitute each pair carefully, watching signs when squaring negatives: f(−4) = (−4)² + 3(−4) = 16 − 12 = 4. The most common error is a sign slip when squaring a negative number. Compute both sides of each candidate equation fully before comparing.",
+      "explanation": "Check the last choice: f(−1) = 1 − 3 = −2 and f(−2) = 4 − 6 = −2, so f(−1) = f(−2). The other pairs do not match, for example f(1) = 4 but f(−1) = −2.",
       "correctNote": "The correct choice is (4) f(1) = f(−4).",
       "subTopic": "Function Notation",
       "difficulty": 3,

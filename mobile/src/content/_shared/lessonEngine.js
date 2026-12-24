@@ -13,11 +13,12 @@
  * @returns {object} { getExamPool, getLessonQuestions, getByTopic, buildDiagnosticSet, allQuestions }
  */
 import { orderByDifficulty, isEasy, difficultyOf } from './difficulty'
+import { visibleQuestions } from '../regents-exams/hiddenQuestions'
 
 export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
   // Flatten all exam questions and normalize topics once at construction time.
   const pool = exams.flatMap((exam) =>
-    (exam.questions ?? [])
+    visibleQuestions(exam)
       // Exclude written/constructed-response questions (no choices array): the
       // lesson UI only renders selectable choices, so a choice-less question
       // leaves the user with no way to answer or advance. Must match the
@@ -35,7 +36,7 @@ export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
   // normal lesson (see getLessonQuestions). Require modelAnswer so the reveal
   // always has something to show.
   const writtenPool = exams.flatMap((exam) =>
-    (exam.questions ?? [])
+    visibleQuestions(exam)
       .filter((q) => topicMap[q.topic] != null && q.type === 'written' && q.modelAnswer)
       .map((q) => ({ ...q, topic: topicMap[q.topic] }))
   )

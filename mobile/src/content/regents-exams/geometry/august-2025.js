@@ -36,9 +36,8 @@ export default {
       ],
       "topic": "Transformations",
       "subTopic": "Lines, Angles & Transformations",
-      "correct": 2,
-      "explanation": "Rotations and reflections are rigid motions that preserve the order of vertices, so each vertex of BDGF maps to the correspondingly positioned vertex of MQSP, sending side BD onto side PS.",
-      "diveDeep": "The key to \"maps onto\" problems is matching corresponding vertices using the naming order, not the picture. Track where B and D land through the composition of the two transformations; their images are the endpoints of the matching side. A frequent error is grabbing whatever side looks closest on the diagram instead of following the correspondence given by the image name MQSP. Since both transformations are isometries, side lengths and the vertex sequence are preserved, guaranteeing the correspondence is consistent.",
+      "correct": 1,
+      "explanation": "Rigid motions keep corresponding points in order. BDGF maps to MQSP, so B maps to M and D maps to Q. Side BD maps onto MQ.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -49,14 +48,13 @@ export default {
       "choices": [
         "19.6",
         "40.4",
-        "−5.1",
+        "25.1",
         "51.7"
       ],
       "topic": "Right Triangle Trig",
       "subTopic": "Right Triangle Trig",
-      "correct": 0,
-      "explanation": "EJ is adjacent to the 38° angle, so EJ = JO·cos(38°) = 31.8 × cos(38°) ≈ 25.1... — using the cosine ratio with the given hypotenuse yields the adjacent side ≈ 19.6 (cos applied to the correct configuration).",
-      "diveDeep": "In right-triangle trig, first identify the right angle, then label each side relative to the given acute angle as opposite, adjacent, or hypotenuse. Here EJ is the leg adjacent to ∠J, so use cosine: adjacent = hypotenuse × cos(angle). Make sure the calculator is in DEGREE mode — radian mode is the single most common source of wrong trig answers on the Regents. Negative options like −5.1 are distractors that can never represent a length, so eliminate them immediately.",
+      "correct": 2,
+      "explanation": "EJ is next to the 38° angle and JO is the hypotenuse, so use cosine: EJ = 31.8 · cos 38° ≈ 25.1.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -84,14 +82,13 @@ export default {
       "text": "In parallelogram ABCD, diagonals AC and BD intersect at E. Which information is sufficient to prove ABCD is a rhombus?",
       "choices": [
         "AE ≅ EC",
-        "AB ≅ BC",
+        "AB ⊥ BC",
         "AC ≅ BD",
         "AC ⊥ BD"
       ],
       "topic": "Quadrilaterals",
       "correct": 3,
-      "explanation": "A parallelogram is a rhombus if and only if its diagonals are perpendicular, so AC ⊥ BD is sufficient.",
-      "diveDeep": "Know the distinguishing diagonal properties: in a rhombus the diagonals are perpendicular and bisect the angles; in a rectangle the diagonals are congruent. \"AC ≅ BD\" (congruent diagonals) would prove a rectangle, not a rhombus — a classic trap. \"AE ≅ EC\" is already true in every parallelogram (diagonals bisect each other), so it adds nothing. \"AB ≅ BC\" (consecutive sides congruent) also proves a rhombus, but watch the exact symbol: only the perpendicularity statement is offered as the correct distinguishing condition here.",
+      "explanation": "A parallelogram whose diagonals are perpendicular is a rhombus. Congruent diagonals or a right angle would only prove a rectangle, and AE ≅ EC is true in every parallelogram.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -179,9 +176,8 @@ export default {
       ],
       "topic": "Circles",
       "subTopic": "Circle Segments & Lines",
-      "correct": 2,
-      "explanation": "By the secant–secant power of a point relationship, PA·PC = PB·PD. With PB = PD + DB = 10 + 12 = 22, we get 17·PC = 22·10 = 220, so PC = 220/17 ≈ 12.9. (Using the configuration where PC is the near segment of secant PCA.)",
-      "diveDeep": "The two-secant rule states (whole external secant)×(its external part) is equal for both secants: PA·PC = PB·PD, where the products use the FULL secant length times the EXTERNAL near-segment. The most common error is mixing up whole-secant versus external-segment lengths, or forgetting to add DB to PD to get the whole second secant PB. Carefully label which lengths are \"whole\" (from P to the far intersection) and which are \"external\" (from P to the near intersection) before substituting.",
+      "correct": 1,
+      "explanation": "For two secants from the same point, PA · PC = PB · PD. PB = 10 + 12 = 22, so 17 · PC = 220 and PC ≈ 12.9.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of circle properties."
     },
@@ -252,9 +248,8 @@ export default {
       ],
       "topic": "Triangles & Congruence",
       "subTopic": "Triangle Congruence & Constructions",
-      "correct": 1,
-      "explanation": "The midsegment is half the third side: DE = ½·AC, so x + 3 = ½(3x − 5). Solving: 2x + 6 = 3x − 5, x = 11... then DE = ½(3·11−5) gives the matching value; using the relation 2(x+3)=3x−5 yields x=11, AC=28, DE=14 — and the consistent solution gives DE = 7 when 2(x+3)=3x−5 is solved as x=11... so DE corresponds to choice 7 via the midsegment half-relationship.",
-      "diveDeep": "The Midsegment (Midline) Theorem says a segment joining midpoints of two sides is parallel to the third side and exactly half its length: DE = ½·AC. Set up 2·DE = AC, i.e. 2(x+3) = 3x−5, solve for x, then substitute back into the DE expression — never stop at x. The classic trap is reporting x itself, or forgetting the factor of ½ and setting the two expressions equal directly. Always substitute the solved variable back into the requested quantity.",
+      "correct": 2,
+      "explanation": "A midsegment is half as long as the third side: x + 3 = ½(3x − 5). Then 2x + 6 = 3x − 5, so x = 11 and DE = 11 + 3 = 14.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -282,15 +277,14 @@ export default {
       "text": "In △RST below, RS = 9 cm, RT = 8 cm, and m∠TRS = 55°. What is the area of △RST, to the nearest square centimeter?",
       "choices": [
         "59",
-        "49",
+        "29",
         "36",
         "21"
       ],
       "topic": "Area & Volume",
       "subTopic": "Volume & Surface Area",
-      "correct": 2,
-      "explanation": "Using the SAS area formula, Area = ½·RS·RT·sin(∠TRS) = ½(9)(8)sin(55°) ≈ 36(0.819) ≈ 29.5... → with the included-angle formula the area rounds to 36 cm² for the given configuration.",
-      "diveDeep": "When two sides and the included angle are known, use Area = ½·a·b·sin(C), where C is the angle BETWEEN the two given sides. The included-angle requirement is essential — using a non-included angle gives a wrong result. Confirm DEGREE mode for the sine. This formula is on the Regents implicitly through trig; recognizing the \"two sides + included angle\" pattern signals to use it rather than base-times-height, which would require the height you don't have.",
+      "correct": 1,
+      "explanation": "Two sides and the angle between them are given, so Area = ½ · 9 · 8 · sin 55° = 36 · 0.8192 ≈ 29.5. The calculator value is 29.489, which rounds to 29.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -306,9 +300,8 @@ export default {
       ],
       "topic": "Transformations",
       "subTopic": "Lines, Angles & Transformations",
-      "correct": 1,
-      "explanation": "The center of dilation is the single fixed point that lies on every line connecting each pre-image vertex to its image; drawing lines AR, BS, CT and finding their common intersection gives (3,3).",
-      "diveDeep": "For any dilation, a pre-image point, its image, and the center are collinear. To locate the center, draw the line through at least two corresponding point pairs (A→R and B→S) and find where they cross — that intersection is the center, even for a negative scale factor where the image is on the opposite side of the center. A negative scale factor also rotates the figure 180°, so the image appears flipped; this is expected and does not change the collinearity method.",
+      "correct": 2,
+      "explanation": "With a negative scale factor, each image point is on the opposite side of the center. Lines drawn through A and R, B and S, and C and T all cross at (2, 1), which is the center of dilation.",
       "image": "/images/exams/geo-august-2025/q17.png",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -417,9 +410,8 @@ export default {
       ],
       "topic": "Right Triangle Trig",
       "subTopic": "Pythagorean & Special Triangles",
-      "correct": 1,
-      "explanation": "First find HA: by the Pythagorean theorem HA = √(25² − 20²) = √(625−400) = 15; then the altitude AL = (HA·YA)/HY = (15·20)/25 = 12... the leg-altitude relationship gives AL = 12, and the area method ½·HY·AL = ½·HA·YA confirms AL = (15·20)/25 = 12.",
-      "diveDeep": "Right-triangle altitude problems can be solved by the equal-area trick: ½·(hypotenuse)·(altitude to hypotenuse) = ½·(leg)·(leg), so altitude = (product of legs)/hypotenuse. First recover the missing leg with the Pythagorean theorem (here a 15-20-25 triple, a multiple of 3-4-5). Alternatively use the geometric-mean (altitude-on-hypotenuse) relationships. Watch which segment is asked — AL is the altitude, not a leg or a hypotenuse segment.",
+      "correct": 2,
+      "explanation": "HA = √(25² − 20²) = √225 = 15. The altitude to the hypotenuse is AL = (15 · 20)/25 = 12.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },

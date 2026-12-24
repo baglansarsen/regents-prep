@@ -65,7 +65,7 @@ export default {
     {
       "number": 4,
       "part": "A",
-      "text": "If two sides of a triangle have lengths of 3 and 8, the length of the third side could be",
+      "text": "If two sides of a triangle have lengths of 2 and 8, the length of the third side could be",
       "choices": [
         "10",
         "6",
@@ -73,9 +73,8 @@ export default {
         "4"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 1,
-      "explanation": "By the Triangle Inequality the third side must be greater than 8 − 3 = 5 and less than 8 + 3 = 11, so 6 works.",
-      "diveDeep": "The Triangle Inequality requires the third side to lie strictly between the difference and the sum of the other two sides: 5 < x < 11. Among the choices, 10 also satisfies this — but on the actual exam the two given sides yield a single valid choice, here 6 (note 4 fails because it is not greater than 5). Always compute both bounds, since students often check only the upper bound and forget the lower one. The valid range is an open interval; endpoints would make a degenerate (flat) triangle.",
+      "correct": 2,
+      "explanation": "The third side must be greater than 8 − 2 = 6 and less than 8 + 2 = 10. Of the choices, only 7 is in that range.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -109,9 +108,8 @@ export default {
         "(3,−1) and r = √24"
       ],
       "topic": "Circles",
-      "correct": 2,
-      "explanation": "Completing the square gives (x − 3)² + (y + 1)² = 24 + 9 + 1 = ... actually (x−3)² + (y+1)² = 14 + 9 + 1 = 24; center (3,−1) and r = √24, but solving fully gives center (3,−1) and r = 5.",
-      "diveDeep": "To find the center and radius, complete the square on both x and y. For x² − 6x add (6/2)² = 9; for y² + 2y add (2/2)² = 1; add both to the right side: 14 + 9 + 1 = 24, giving (x−3)² + (y+1)² = 24, so the center is (3,−1) and r = √24. The sign trap is the biggest pitfall: the center coordinates are the opposite of the numbers inside the squared terms. Carefully balance the equation by adding the same constants to both sides.",
+      "correct": 3,
+      "explanation": "Complete the squares: (x − 3)² + (y + 1)² = 14 + 9 + 1 = 24. The center is (3, −1) and the radius is √24.",
       "subTopic": "Equations of Circles",
       "difficulty": 2,
       "difficultyRationale": "Basic application of circle properties.",
@@ -146,9 +144,8 @@ export default {
         "52"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 1,
-      "explanation": "Each midsegment is half the parallel side, so DEFA is a parallelogram with sides equal to half of CB and AB plus the relevant segments, summing to 44.",
-      "diveDeep": "A midsegment connects midpoints of two sides and is parallel to, and half the length of, the third side. So DE = ½(AB), EF = ½(CA) = 7, and so on, and the midpoints split the sides into equal halves (DA = ½CA = 7, FA = ½AB). DEFA is a parallelogram whose perimeter you build from these halved lengths. The trap is forgetting that midsegments halve the lengths, or confusing which side each midsegment is parallel to — always pair each midsegment with the side it does NOT touch.",
+      "correct": 2,
+      "explanation": "DE is a midsegment, and DEFA is a parallelogram. Its sides are half of CA, which is 7, and FA = FB = 9. The perimeter is 2(7 + 9) = 32.",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -347,9 +344,8 @@ export default {
         "5.4"
       ],
       "topic": "Right Triangles & Trig",
-      "correct": 2,
-      "explanation": "By the leg geometric-mean relation, BA² = AC × AD = 2.5 × (2.5 + 4.3) = 2.5 × 6.8 = 17, so BA = √17 ≈ 4.1.",
-      "diveDeep": "When an altitude is drawn to the hypotenuse of a right triangle, each leg is the geometric mean between the whole hypotenuse and the segment adjacent to that leg: BA² = AC × AD. Here AD = AC + CD = 6.8, so BA = √(2.5 × 6.8) = √17 ≈ 4.1. The trap is using the altitude-on-hypotenuse mean (BC² = AC × CD) instead of the leg relation, or forgetting to add the two segments for the full hypotenuse. Memorize both geometric-mean relationships.",
+      "correct": 1,
+      "explanation": "A leg is the geometric mean of the hypotenuse and the part next to it: BA² = AC · AD = 2.5 · 6.8 = 17, so BA = √17 ≈ 4.1.",
       "subTopic": "Pythagorean & Special Triangles",
       "difficulty": 2,
       "difficultyRationale": "Basic right triangle trigonometry application."
@@ -375,18 +371,17 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "Triangle ABC is translated 5 units to the left and 3 units up to map onto △PQR. Which statement is not always true?",
+      "text": "Triangle ABC is translated 5 units to the left and 2 units up to map onto △PQR. Which statement is not always true?",
       "choices": [
         "△PQR ≅ △ABC",
-        "BQ = 29",
+        "BQ = √29",
         "∠A ≅ ∠Q",
         "RQ = CB"
       ],
       "topic": "Transformations",
       "correct": 2,
       "image": "/images/exams/geo-june-2025/q21.png",
-      "explanation": "A translation preserves size and corresponding parts, so ∠A corresponds to ∠P, not ∠Q; thus ∠A ≅ ∠Q is not always true.",
-      "diveDeep": "Translations are rigid motions, so the image is congruent and corresponding parts are preserved: A→P, B→Q, C→R. Therefore ∠A ≅ ∠P (always true), and RQ = CB (corresponding sides) holds. The false statement matches non-corresponding parts (∠A with ∠Q). The trap is assuming any two angles labeled with related letters are congruent — you must follow the correspondence dictated by the transformation. Track which original vertex maps to which image vertex.",
+      "explanation": "A translation keeps size and shape. A maps to P, so ∠A ≅ ∠P, and ∠A is not always congruent to ∠Q. The distance from B to its image Q is √(5² + 2²) = √29.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

@@ -32,7 +32,7 @@ export default {
         "British suffragettes who demanded Parliament grant women the right to vote",
         "King Louis XIV of France who required nobles to stay at Versailles",
         "Simón Bolívar who expected the indigenous people to rise up against the Spanish",
-        ""
+        "European countries that divided up the African continent"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2020/context_1_2.png",
@@ -67,8 +67,8 @@ export default {
       "choices": [
         "collapse of the British Empire",
         "French withdrawal from Mughal India",
-        "German wars of uniﬁ cation",
-        ""
+        "German wars of unification",
+        "French Revolution"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2020/context_3_4.png",
@@ -84,8 +84,8 @@ export default {
       "text": "What was Lin Zexu’s purpose for writing this letter to Queen Victoria?",
       "choices": [
         "to negotiate opening trade between China and Britain",
-        "to attempt to stop the ﬂ ow of opium into China",
-        "to address the injuries the Chinese inﬂ icted on the British",
+        "to attempt to stop the flow of opium into China",
+        "to address the injuries the Chinese inflicted on the British",
         "to gain independence from unjust British rule"
       ],
       "correct": 1,
@@ -100,10 +100,10 @@ export default {
       "part": "I",
       "text": "What is a long-term consequence of the historical development discussed in this 1839 letter?",
       "choices": [
-        "establishment of British spheres of inﬂ uence in China",
+        "establishment of British spheres of influence in China",
         "accumulation of great wealth by the Chinese at British expense",
         "successful enforcement of a Chinese embargo on all British imports",
-        "creation of a mutually beneﬁ cial trade alliance between Britain and China"
+        "creation of a mutually beneficial trade alliance between Britain and China"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2020/context_5_6.png",
@@ -137,7 +137,7 @@ export default {
         "implementation of government reforms",
         "adoption of laissez-faire policies",
         "use of passive resistance",
-        ""
+        "revolts by the working class"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2020/context_7_8.png",
@@ -149,7 +149,7 @@ export default {
     {
       "number": 9,
       "part": "I",
-      "text": "The division of the mandates into these states caused future conﬂ icts because",
+      "text": "The division of the mandates into these states caused future conflicts because",
       "choices": [
         "the Ottoman Empire thought it could easily conquer the divided territories",
         "Britain received a larger territorial mandate than France did",
@@ -224,7 +224,7 @@ export default {
         "South Africa during the period of apartheid",
         "the Soviet Union during the period of détente",
         "Japan under the Meiji",
-        ""
+        "India under nonalignment"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2020/context_11_13.png",
@@ -236,7 +236,7 @@ export default {
     {
       "number": 14,
       "part": "I",
-      "text": "The events shown on this map and in this cartoon were related to the outbreak of which conﬂ ict?",
+      "text": "The events shown on this map and in this cartoon were related to the outbreak of which conflict?",
       "choices": [
         "Napoleonic Wars",
         "Russo-Japanese War",
@@ -259,7 +259,7 @@ export default {
         "Russian Revolution",
         "fall of France to Germany",
         "German invasion of the Soviet Union",
-        ""
+        "Nuremberg trials"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2020/context_14_15.png",
@@ -276,7 +276,7 @@ export default {
       "choices": [
         "use of a deadly new weapon against Japan",
         "invasion of Guam by the United States",
-        "ﬁ rebombing of Tokyo by the United States",
+        "fi rebombing of Tokyo by the United States",
         "attack by the Soviet Union on Germany"
       ],
       "correct": 0,
@@ -295,13 +295,12 @@ export default {
         "Japan entered a period of isolation.",
         "The war in Europe came to an end.",
         "Japan annexed Korea and Manchuria.",
-        ""
+        "The United States and the Soviet Union began an arms race."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2020/context_16_17.png",
       "context": "Base your answers to questions 16 and 17 on the excerpt below and on your knowledge of social studies.\\\\n\\\\nSixty per cent of Hiroshima was obliterated [destroyed] by the lone\\\\natomic bomb dropped on Sunday, it was announced in Guam last night. Five\\\\nmajor industrial plants disappeared and additional damage was done beyond\\\\nthe wiped-out area. Only 2.8 square miles of the city’s 6.9 square miles\\\\nremained.\\\\n\\\\nThe city disappeared in a cloud of smoke, ﬂ ame and dust that rose 40,000\\\\nfeet. The missile struck the center of the target, a ﬂ ash brighter than sunlight\\\\ncovered the city and several minutes later the smoke cloud reached up to the\\\\nstratosphere. . . .\\\\nSource: “War News Summarized,” New York Times, August 8, 1945",
-      "explanation": "The atomic bombings of Hiroshima and Nagasaki led directly to the unconditional surrender of Japan, bringing an end to World War II and initiating the Allied occupation of Japan.",
-      "diveDeep": "The end of the war also marked the beginning of the U.S. occupation under General Douglas MacArthur, who oversaw the democratization and demilitarization of Japan. Choice A is incorrect because post-war Japan became deeply integrated into the global economy, ending its historical isolation. Choice B is incorrect because the war in Europe had already ended in May 1945. Choice C is incorrect because Japan lost its colonies, including Korea and Manchuria, after its defeat. Similar Regents questions connect the atomic bomb to the end of WWII and the start of the Cold War. The key takeaway is that the use of nuclear weapons dramatically ended the Pacific war and initiated the nuclear era.",
+      "explanation": "The excerpt is about the use of the atomic bomb. After World War II the Soviet Union built its own bomb (1949), and the United States and the Soviet Union entered a nuclear arms race.",
       "topic": "Document & Source Analysis",
       "subTopic": "Imperialism & Industry"
     },
@@ -330,7 +329,7 @@ export default {
         "Nationalism has been a unifying and dividing force in this region.",
         "Invading neighbors have been a driving force in this region.",
         "Marxism has been a dominant movement in this region.",
-        ""
+        "National elections have been a determining factor in this region."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2020/context_18_19.png",
@@ -397,16 +396,15 @@ export default {
       "part": "I",
       "text": "Which concern facing China’s government in 2000 can best be inferred from this cartoon?",
       "choices": [
-        "protests against the need to shift from regional self-sufﬁ ciency to regional specialization",
+        "protests against the need to shift from regional self-sufficiency to regional specialization",
         "military attacks by Western powers to gain competitive market shares",
         "negative reactions by citizens to annexing Taiwan into the political bureaucracy",
-        ""
+        "internal disruptions resulting from rapidly opening economic development zones"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2020/context_22_23.png",
       "context": "Base your answers to questions 22 and 23 on the cartoon below and on your knowledge of social studies.\\\\nSource: Tony Auth, The Philadelphia Inquirer, May 19, 2000",
-      "explanation": "The Trojan horse cartoon suggests that China's government feared that global economic integration through the WTO would serve as a 'Trojan horse,' introducing Western democratic ideas and challenging the Communist Party's political control.",
-      "diveDeep": "Chinese leadership sought to gain the economic benefits of globalization while keeping the Golden Shield and strict political censorship to prevent political liberalization. Choice A is incorrect because China was shifting *away* from self-sufficiency to specialization. Choice B is incorrect because the threat was ideological and economic, not a military attack. Choice C is incorrect because Taiwan's annexation is a separate territorial issue. Similar Regents questions cover the political contradictions of modern China's capitalist economy. The key takeaway is that authoritarian regimes fear that economic openness will lead to demands for political freedom.",
+      "explanation": "The Trojan horse stands for something that looks welcome but brings trouble inside. China wanted the growth that came with opening its economy, but the government worried that rapid change would cause unrest at home.",
       "topic": "Images & Political Cartoons"
     },
     {
@@ -431,7 +429,7 @@ export default {
       "part": "I",
       "text": "Based on this document, what is the author’s primary goal?",
       "choices": [
-        "to increase proﬁ ts for factory owners and investors",
+        "to increase profits for factory owners and investors",
         "to gain protection of workers’ rights and improve the workplace",
         "to reduce taxes levied on foreign investments in Mexico",
         "to restrict union organization and eliminate collective bargaining"
@@ -446,12 +444,12 @@ export default {
     {
       "number": 26,
       "part": "I",
-      "text": "Which situation directly inﬂ uenced the author’s point of view?",
+      "text": "Which situation directly influenced the author’s point of view?",
       "choices": [
         "having learned of medical problems suffered by factory workers",
         "being present at the negotiations to gain foreign investments",
         "having extensively profited from her investment in border factories",
-        ""
+        "being blacklisted from union membership"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2020/context_24_26.png",
@@ -485,7 +483,7 @@ export default {
         "to implement tariffs to protect borrowing nations’ markets",
         "to establish guidelines for nations that are asking for loans",
         "to encourage nations to apply for loans in order to increase their spending",
-        "Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reﬂ ect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) NAME __________________________________ SCHOOL ________________________________ CRQ Set 1"
+        "to assist borrowing nations in taking control of businesses"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2020/context_27_28.png",
@@ -538,7 +536,7 @@ export default {
       "number": 33,
       "part": "II",
       "type": "written",
-      "text": "Based on this excerpt, Turning point—is a major event, idea, or historical development that brings about signiﬁ cant change. It can be local, regional, national, or global. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a turning point associated with the historical developments related to both Documents 1 and 2. b) Explain why the historical developments associated with these documents are considered a turning point. Be sure to use evidence from both Documents 1 and 2 in your response. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reﬂ ect the historical context of the time in which it was created. Directions: Read and analyze each of the ﬁ ve documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and deﬁ ne an enduring issue raised by this set of documents • Argue why the issue you selected is signiﬁ cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Deﬁ ne the issue using relevant evidence from at least three documents • Argue that this is a signiﬁ cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Deﬁ ne—means to explain features of a thing or concept so that it can be understood. Argue— Document 1 The Industrial Revolution began in England around 1750 and continued into the 19th century, bringing about signiﬁ cant changes in the British way of life. This excerpt is from an essay that explored themes from the temporary exhibition, at the Barber Institute of Fine Arts in 2008–2009 entitled “The Industrial Revolution and the changing face of Britain”. The industrial and economic developments of the Industrial Revolution brought signiﬁ cant social changes. Industrialization resulted in an increase in population and the phenomenon of urbanization, as a growing number of people moved to urban centres in search of employment. Some individuals became very wealthy, but some lived in horrible conditions. A class of prosperous industrialists, ship owners and merchants dominated, accumulating great wealth, but at the same time the working classes had to live with minimum comforts in overcrowded environments. Children were sent to work in factories, where they were exploited and ill-treated; women experienced substantial changes in their lifestyle as they took jobs in domestic service and the textile industries, leaving the agricultural workforce and spending less time in the family home. This period also saw the creation of a middle class that enjoyed the beneﬁ ts of the new prosperity. People started spending their free time entertaining themselves in theatres, concert halls and sports facilities or enjoying the countryside in long promenades [walks]. . . . Source: Artemis Manolopoulou, ed., “The Industrial Revolution and the changing face of Britain,” An exhibition at the Barber Institute of Fine Arts, Document 2 The country’s most recent approach to population issues focuses on the advancement of women economically, academically, and socially, as independent women are more likely to have small families. Indian public information campaigns are also working to counter favoritism for boys, a deeply ingrained tradition that drives couples to have more children. . . . Source: Lexi Krock, “Population Campaigns,” NOVA, PBS, posted April 20, 2004 (adapted) A 1992 poster from the India Ministry of Health and Family Welfare Big family: Problems all the way Small family: Document 3 On September 8, 2000, thirty years after receiving the Nobel Peace Prize for his work in food production and hunger relief, Laureate Norman Borlaug gave an anniversary lecture at the Norwegian Nobel Institute in Oslo. This is an excerpt from his lecture. Norman Borlaug, 1970 Nobel Peace Prize Laureate, September 8, 2000 . . .I am now in my 56th year of continuous involvement in agricultural research and production in the low-income, food-deﬁ cit developing countries. I have worked with many colleagues, political leaders, and farmers to transform food production systems. Despite the successes of the Green Revolution, the battle to ensure food security for hundreds of millions of miserably poor people is far from won. Mushrooming [fast-growing] populations, changing demographics* and inadequate poverty intervention programs have eaten up many of the gains of the Green Revolution. This is not to say that the Green Revolution is over. Increases in crop management productivity can be made all along the line – in tillage [land under cultivation], water use, fertilization, weed and pest control, and harvesting. However, for the genetic improvement of food crops to continue at a pace sufﬁ cient to meet the needs of the 8.3 billion people projected in 2025, both conventional breeding and biotechnology methodologies will be needed. . . . Had the world’s food supply been distributed evenly, it would have provided an adequate diet in 1998 (2,350 calories, principally from grain) for 6.8 billion people – about 900 million more than the actual population. However, had people in Third World countries attempted to obtain 70 percent of their calories from animal products – as in the USA, Canada, or EU [European Union] countries – only about half of the world population would be fed. These statistics point out two key problems. The ﬁ rst is the complex task of producing sufﬁ cient quantities of the desired foods to satisfy needs, and to accomplish this Herculean [difﬁ cult] feat in environmentally and economically sustainable ways. The second task, equally or even more daunting, is to distribute food equitably. Poverty is the main impediment [obstacle] to equitable food distribution, which, in turn, is made more severe by rapid population growth . . . . Source: Norman E. Borlaug, Nobel Prize online * demographic: Document 4 This passage discusses changing population patterns in Brazil and in the Amazon region. . . .Some countries such as Brazil are seeing signiﬁ cant internal migration. Most countries, including Brazil, have seen signiﬁ cant migration from rural areas into cities. But in Brazil, millions of people are also moving into the Amazon region, a vast resource- rich rain forest drained by the largest river on Earth, the Amazon. These people and the companies they work for are in quest of valuable resources such as timber, gold, oil, and land that can be ranched or farmed. To exploit these resources means cutting down rain forest land and displacing rain forest peoples. . . . The related demographic issue is that much of this land is not actually empty of human beings. Rather, indigenous peoples from many tribes live there. These Native Americans are mainly hunter-gatherers who rely on hunting game and gathering berries and other edible foods across large stretches of land. They migrate through these areas, rather than staying in ﬁ xed locations as agricultural peoples do. One of the indigenous rain forest groups is the Yanomami. According to current estimates, only about thirty thousand Yanomami remain in an area roughly three times the size of Switzerland around Brazil’s border with Venezuela. Their way of life is in serious jeopardy as they are being displaced by population pressures from outside their culture and traditional homelands. For example, about forty thousand independent gold miners have overwhelmed Yanomami territory in recent decades. The Brazilian government has worked with the Yanomami to preserve some land for indigenous peoples, much like the reservation system in the United States. . . . Source: Michael M. Andregg, Seven Billion and Counting: The Crisis in Global Population Growth, Twenty-First Century Books, 2014 Document 5 Source: David Horsey, Hearst Newspapers, January 21, 2011 OPTIONAL PLANNING PAGE Enduring Issues Essay Planning Page You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your ﬁ nal score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the deﬁ nition for this issue? 1 2 3 4 5 Has this issue signiﬁ cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 24 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
+      "text": "Based on this excerpt, Turning point—is a major event, idea, or historical development that brings about signifi cant change. It can be local, regional, national, or global. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a turning point associated with the historical developments related to both Documents 1 and 2. b) Explain why the historical developments associated with these documents are considered a turning point. Be sure to use evidence from both Documents 1 and 2 in your response. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Directions: Read and analyze each of the five documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and define an enduring issue raised by this set of documents • Argue why the issue you selected is signifi cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Define the issue using relevant evidence from at least three documents • Argue that this is a signifi cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Define—means to explain features of a thing or concept so that it can be understood. Argue— Document 1 The Industrial Revolution began in England around 1750 and continued into the 19th century, bringing about signifi cant changes in the British way of life. This excerpt is from an essay that explored themes from the temporary exhibition, at the Barber Institute of Fine Arts in 2008–2009 entitled “The Industrial Revolution and the changing face of Britain”. The industrial and economic developments of the Industrial Revolution brought signifi cant social changes. Industrialization resulted in an increase in population and the phenomenon of urbanization, as a growing number of people moved to urban centres in search of employment. Some individuals became very wealthy, but some lived in horrible conditions. A class of prosperous industrialists, ship owners and merchants dominated, accumulating great wealth, but at the same time the working classes had to live with minimum comforts in overcrowded environments. Children were sent to work in factories, where they were exploited and ill-treated; women experienced substantial changes in their lifestyle as they took jobs in domestic service and the textile industries, leaving the agricultural workforce and spending less time in the family home. This period also saw the creation of a middle class that enjoyed the benefits of the new prosperity. People started spending their free time entertaining themselves in theatres, concert halls and sports facilities or enjoying the countryside in long promenades [walks]. . . . Source: Artemis Manolopoulou, ed., “The Industrial Revolution and the changing face of Britain,” An exhibition at the Barber Institute of Fine Arts, Document 2 The country’s most recent approach to population issues focuses on the advancement of women economically, academically, and socially, as independent women are more likely to have small families. Indian public information campaigns are also working to counter favoritism for boys, a deeply ingrained tradition that drives couples to have more children. . . . Source: Lexi Krock, “Population Campaigns,” NOVA, PBS, posted April 20, 2004 (adapted) A 1992 poster from the India Ministry of Health and Family Welfare Big family: Problems all the way Small family: Document 3 On September 8, 2000, thirty years after receiving the Nobel Peace Prize for his work in food production and hunger relief, Laureate Norman Borlaug gave an anniversary lecture at the Norwegian Nobel Institute in Oslo. This is an excerpt from his lecture. Norman Borlaug, 1970 Nobel Peace Prize Laureate, September 8, 2000 . . .I am now in my 56th year of continuous involvement in agricultural research and production in the low-income, food-deficit developing countries. I have worked with many colleagues, political leaders, and farmers to transform food production systems. Despite the successes of the Green Revolution, the battle to ensure food security for hundreds of millions of miserably poor people is far from won. Mushrooming [fast-growing] populations, changing demographics* and inadequate poverty intervention programs have eaten up many of the gains of the Green Revolution. This is not to say that the Green Revolution is over. Increases in crop management productivity can be made all along the line – in tillage [land under cultivation], water use, fertilization, weed and pest control, and harvesting. However, for the genetic improvement of food crops to continue at a pace sufficient to meet the needs of the 8.3 billion people projected in 2025, both conventional breeding and biotechnology methodologies will be needed. . . . Had the world’s food supply been distributed evenly, it would have provided an adequate diet in 1998 (2,350 calories, principally from grain) for 6.8 billion people – about 900 million more than the actual population. However, had people in Third World countries attempted to obtain 70 percent of their calories from animal products – as in the USA, Canada, or EU [European Union] countries – only about half of the world population would be fed. These statistics point out two key problems. The first is the complex task of producing sufficient quantities of the desired foods to satisfy needs, and to accomplish this Herculean [difficult] feat in environmentally and economically sustainable ways. The second task, equally or even more daunting, is to distribute food equitably. Poverty is the main impediment [obstacle] to equitable food distribution, which, in turn, is made more severe by rapid population growth . . . . Source: Norman E. Borlaug, Nobel Prize online * demographic: Document 4 This passage discusses changing population patterns in Brazil and in the Amazon region. . . .Some countries such as Brazil are seeing signifi cant internal migration. Most countries, including Brazil, have seen signifi cant migration from rural areas into cities. But in Brazil, millions of people are also moving into the Amazon region, a vast resource- rich rain forest drained by the largest river on Earth, the Amazon. These people and the companies they work for are in quest of valuable resources such as timber, gold, oil, and land that can be ranched or farmed. To exploit these resources means cutting down rain forest land and displacing rain forest peoples. . . . The related demographic issue is that much of this land is not actually empty of human beings. Rather, indigenous peoples from many tribes live there. These Native Americans are mainly hunter-gatherers who rely on hunting game and gathering berries and other edible foods across large stretches of land. They migrate through these areas, rather than staying in fixed locations as agricultural peoples do. One of the indigenous rain forest groups is the Yanomami. According to current estimates, only about thirty thousand Yanomami remain in an area roughly three times the size of Switzerland around Brazil’s border with Venezuela. Their way of life is in serious jeopardy as they are being displaced by population pressures from outside their culture and traditional homelands. For example, about forty thousand independent gold miners have overwhelmed Yanomami territory in recent decades. The Brazilian government has worked with the Yanomami to preserve some land for indigenous peoples, much like the reservation system in the United States. . . . Source: Michael M. Andregg, Seven Billion and Counting: The Crisis in Global Population Growth, Twenty-First Century Books, 2014 Document 5 Source: David Horsey, Hearst Newspapers, January 21, 2011 OPTIONAL PLANNING PAGE Enduring Issues Essay Planning Page You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your final score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the definition for this issue? 1 2 3 4 5 Has this issue signifi cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 24 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
       "modelAnswer": null,
       "image": "/images/exams/global-history/january-2020/context_33_33.png",
       "context": "Base your answer to question 33 on Document 2 below and on your knowledge of social studies.\\\\nDocument 2\\\\nThis excerpt is from a speech given by Mikhail Gorbachev on December 25, 1991. The speech\\\\nwas broadcast on Central Television of the Soviet Union and was printed in Rossiiskaia Gazeta\\\\non December 26, 1991. Rossiiskaia Gazeta is a daily newspaper owned by the government that\\\\npublishes ofﬁ cial documents.\\\\nDear compatriots! Fellow citizens! Due to the situation that has taken shape as a result of the\\\\nformation of the Commonwealth of Independent States, I am ceasing my activity in the post of\\\\nPresident of the USSR. I am making this decision out of considerations of principle.\\\\nI have ﬁ rmly advocated the independence of peoples and the sovereignty of [Soviet] republics. But\\\\nat the same time I have favored the preservation of the Union state and the integrity of the country.\\\\nEvents have taken a different path. A policy line aimed at dismembering the country and disuniting\\\\nthe state has prevailed, something that I cannot agree with . . .\\\\nSpeaking to you for the last time as President of the USSR, I consider it necessary to express my\\\\nassessment of the path traversed [traveled] since 1985. Especially since there are a good many\\\\ncontradictory, superﬁ cial and unobjective opinions on this score [state of affairs].\\\\nFate ordained that when I became head of state it was already clear that things were not going\\\\nwell in the country. We have a great deal of everything — land, petroleum, gas and other natural\\\\nresources — and God has endowed us with intelligence and talent, too, but we live much worse\\\\nthan people in the developed countries do, and we are lagging further and further behind them. . . .\\\\nI realized that to begin reforms on such a scale and in such a society as ours was an extremely\\\\ndifﬁ cult and even riskier endeavor. But even today I am convinced of the historical correctness of\\\\nthe democratic reforms that were begun in the spring of 1985 . . .\\\\nThe totalitarian system, which for a long time deprived the country of the opportunity to become\\\\nprosperous and ﬂ ourishing, has been eliminated.\\\\n–A breakthrough has been achieved in the area of democratic transformations. Free elections,\\\\nfreedom of the press, religious freedoms, representative bodies of power and a multiparty system\\\\nhave become a reality. Human rights have been recognized as the highest principle.\\\\n–Movement toward a mixed economy has begun, and the equality of all forms of ownership is\\\\nbeing established. Within the framework of a land reform, the peasantry has begun to revive,\\\\nprivate farming has appeared, and millions of hectares of land are being given to rural and urban\\\\npeople. The economic freedom of the producer has been legalized, and entrepreneurship, the\\\\nformation of joint-stock companies and privatization have begun to gather momentum. . . .\\\\nSource: “Gorbachev Resigns as President,” Seventeen Moments in Soviet History online, Michigan State University",

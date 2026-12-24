@@ -99,7 +99,7 @@ export default {
       "correct": 3,
       "topic": "Atomic Structure",
       "explanation": "A fluorine nucleus contains 9 protons (atomic number 9) and neutral neutrons, giving a net charge of +9.",
-      "diveDeep": "The nucleus contains only protons (positive) and neutrons (neutral), so its charge equals the number of protons (the atomic number). Electrons are outside the nucleus and do not affect nuclear charge. The OCR-garbled \"119\" should read +9; common traps include using the mass number or a negative sign. Always: nuclear charge = +(atomic number).",
+      "diveDeep": "The nucleus contains only protons (positive) and neutrons (neutral), so its charge equals the number of protons (the atomic number). Electrons are outside the nucleus and do not affect nuclear charge. Always: nuclear charge = +(atomic number).",
       "subTopic": "Subatomic Particles"
     },
     {
@@ -340,7 +340,7 @@ export default {
       "correct": 0,
       "topic": "Matter & Energy",
       "explanation": "The heat of reaction (ΔH) equals the potential energy of the products minus the potential energy of the reactants.",
-      "diveDeep": "ΔH = PE(products) − PE(reactants). If products have lower PE than reactants, ΔH is negative and the reaction is exothermic (releases heat); if products have higher PE, ΔH is positive and the reaction is endothermic (absorbs heat). This relationship is shown on potential energy diagrams. The garbled symbols in the OCR (the \"4\" and \"3\") were meant to be × and ÷; the correct operation is always subtraction of reactants from products.",
+      "diveDeep": "ΔH = PE(products) − PE(reactants). If products have lower PE than reactants, ΔH is negative and the reaction is exothermic (releases heat); if products have higher PE, ΔH is positive and the reaction is endothermic (absorbs heat). This relationship is shown on potential energy diagrams.",
       "subTopic": "Energy & Phase Changes"
     },
     {

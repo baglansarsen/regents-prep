@@ -79,10 +79,10 @@ export default {
     {
       "number": 5,
       "part": "I",
-      "text": "The situation shown on this map was most infl uenced by the",
+      "text": "The situation shown on this map was most influenced by the",
       "choices": [
         "French Revolution",
-        "German Unifi cation",
+        "German Unification",
         "Balfour Declaration",
         "Treaty of Versailles"
       ],
@@ -102,7 +102,7 @@ export default {
         "European countries had control over most of the region until World War I.",
         "Most independence movements occurred in the 20th century.",
         "Nationalism became a growing force during the 19th century.",
-        ""
+        "Most countries gained independence before the Haitian Revolution."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_5_6.png",
@@ -118,7 +118,7 @@ export default {
       "text": "This passage would be most useful for",
       "choices": [
         "studying how urbanization affected British government policies",
-        "explaining the economic benefi ts of the Agricultural Revolution in Britain",
+        "explaining the economic benefits of the Agricultural Revolution in Britain",
         "analyzing the distribution of natural resources in Britain",
         "understanding how the Agricultural Revolution led to British imperialism"
       ],
@@ -138,13 +138,13 @@ export default {
         "The enclosure system was eliminated.",
         "Agricultural productivity in Britain decreased.",
         "Farmers specialized based on their location.",
-        ""
+        "Most farmers in the provinces fled to the countryside."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_7_8.png",
       "context": "Base your answers to questions 7 and 8 on the passage below and on your knowledge of social studies.\\\\nAgriculture had dominated the British economy for centuries. During the 18th century,\\\\nafter a long period of enclosures, new farming systems created an agricultural revolution\\\\nthat produced larger quantities of crops to feed the increasing population. In early\\\\n19th-century Britain, land was of great political and economic signifi cance: the aristocracy\\\\nand gentry owned much of the countryside, and their tenants farmed and reared livestock.\\\\nNew tools, fertilizers and harvesting techniques were introduced, resulting in increased\\\\nproductivity and agricultural prosperity. Indeed, despite the phenomenon of urbanization\\\\nand industrialization, agriculture remained a principal provider of employment in the\\\\nprovinces, both supporting and being supported by industry. Geographical specialization\\\\nof products was established, with south-eastern England specializing in grain, for\\\\nexample, and Scotland or Leicestershire in breeding cattle and sheep. Paper money such\\\\nas that from Yorkshire or Herefordshire illustrates the importance of farming through\\\\nidealized images of agricultural bliss.\\\\nSource: “The Industrial Revolution and the Changing Face of Britain,” The British Museum online",
       "explanation": "The passage mentions that \"Geographical specialization of products was established,\" with areas like southeastern England specializing in grain, and Scotland or Leicestershire in livestock breeding. This shows that British farmers adapted to changes by specializing based on their location.",
-      "diveDeep": "The commercialization of agriculture during the Industrial Revolution led to regional specialization, maximizing efficiency and profits based on geographic conditions. Choice 1 is incorrect because the passage states the revolution occurred \"after a long period of enclosures,\" meaning the enclosure system was expanded and utilized, not eliminated. Choice 2 is incorrect because the text notes that productivity and agricultural prosperity actually increased. Choice 4 is blank in this dataset, but the text's explicit mention of geographical specialization directly validates the correct choice. Regents questions on agricultural shifts in Britain often ask students to identify how consolidation of land (enclosures) and localized specialization modernized the economy.",
+      "diveDeep": "The commercialization of agriculture during the Industrial Revolution led to regional specialization, maximizing efficiency and profits based on geographic conditions. Choice 1 is incorrect because the passage states the revolution occurred \"after a long period of enclosures,\" meaning the enclosure system was expanded and utilized, not eliminated. Choice 2 is incorrect because the text notes that productivity and agricultural prosperity actually increased. Regents questions on agricultural shifts in Britain often ask students to identify how consolidation of land (enclosures) and localized specialization modernized the economy.",
       "topic": "Document & Source Analysis",
       "subTopic": "Imperialism & Industry"
     },
@@ -173,13 +173,13 @@ export default {
         "to attract people to settle in London",
         "to promote Queen Victoria’s humanitarian efforts",
         "to encourage the government to make reforms",
-        ""
+        "to raise public awareness of the impacts of irrigation"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_9_10.png",
       "context": "Base your answers to questions 9 and 10 on the cartoon below and on your knowledge of social studies.\\\\nThe Thames is a river that fl ows through London.\\\\nSource: Punch, July 3, 1858",
       "explanation": "The cartoonist depicted Death on a filthy Thames River to expose the toxic pollution of London's water supply and pressure the British government into enacting public health reforms. By illustrating the deadly consequences of neglect, the cartoon served as a call for political intervention.",
-      "diveDeep": "In Victorian England, public health crises and media exposes eventually forced the government to pass Public Health Acts and construct London's massive sewer system. Choice 1 is incorrect because showing a lethal, contaminated river would discourage urban settlement rather than promote it. Choice 2 is incorrect because there is no mention of Queen Victoria or her humanitarian work in the cartoon. Choice 4 is blank in the data, but the social critique presented aims directly at demanding municipal reform. Regents questions on political cartoons of the industrial era often require students to identify the advocacy for government regulation and sanitation reform.",
+      "diveDeep": "In Victorian England, public health crises and media exposes eventually forced the government to pass Public Health Acts and construct London's massive sewer system. Choice 1 is incorrect because showing a lethal, contaminated river would discourage urban settlement rather than promote it. Choice 2 is incorrect because there is no mention of Queen Victoria or her humanitarian work in the cartoon. Regents questions on political cartoons of the industrial era often require students to identify the advocacy for government regulation and sanitation reform.",
       "topic": "Images & Political Cartoons"
     },
     {
@@ -208,7 +208,7 @@ export default {
         "import factory-made goods",
         "encourage immigration into their countries",
         "establish democratic governments worldwide",
-        ""
+        "obtain raw materials for their industries"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2025/context_11_12.png",
@@ -240,16 +240,16 @@ export default {
       "part": "I",
       "text": "The conditions shown in this illustration played a major role in bringing about the",
       "choices": [
-        "unifi cation of Italy",
+        "unification of Italy",
         "start of World War I",
         "Potsdam Conference",
-        ""
+        "signing of the Warsaw Pact"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2025/context_13_14.png",
       "context": "Base your answers to questions 13 and 14 on the illustration below and on your knowledge of social studies.\\\\nSource: Philip Dorf, Visualized World History, Oxford, 1948 (adapted)",
       "explanation": "The decline of the Ottoman Empire in the Balkans created a volatile political environment known as the \"Balkan Powder Keg.\" Nationalist conflicts and rivalries in this region eventually triggered the outbreak of World War I.",
-      "diveDeep": "The assassination of Archduke Franz Ferdinand in the Balkan city of Sarajevo served as the immediate spark that activated Europe's alliance system and led to war. Choice 1 is incorrect because the unification of Italy was a mid-19th-century nationalist movement that occurred before the major Balkan crises. Choice 3 is incorrect because the Potsdam Conference took place in 1945 at the end of World War II. Choice 4 is blank in this dataset, but the historic connection between Balkan instability and the start of the Great War is a standard curriculum topic. Regents exams frequently link the decline of the Ottoman Empire in the Balkans to the start of World War I.",
+      "diveDeep": "The assassination of Archduke Franz Ferdinand in the Balkan city of Sarajevo served as the immediate spark that activated Europe's alliance system and led to war. Choice 1 is incorrect because the unification of Italy was a mid-19th-century nationalist movement that occurred before the major Balkan crises. Choice 3 is incorrect because the Potsdam Conference took place in 1945 at the end of World War II. Regents exams frequently link the decline of the Ottoman Empire in the Balkans to the start of World War I.",
       "topic": "Images & Political Cartoons"
     },
     {
@@ -272,18 +272,18 @@ export default {
     {
       "number": 16,
       "part": "I",
-      "text": "A historian would fi nd this article most useful for",
+      "text": "A historian would find this article most useful for",
       "choices": [
         "identifying the cause of the incident",
         "researching the geography of Turkey",
         "supporting the claim that a genocide took place",
-        ""
+        "determining the number of people affected by the incident"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_15_16.png",
       "context": "Base your answers to questions 15 and 16 on the article below and on your knowledge of social studies.\\\\nTurks Accused of Plan to Exterminate Whole Population—People of Karahissar\\\\nMassacred.\\\\n\\\\nLondon, Wednesday, Aug. 18.—The Daily News has received from Aneurin Williams,\\\\nM.P. [Member of Parliament], a copy of a letter from Constantinople, dated July 13,\\\\ndescribing the terrible plight of the Armenians in Turkey. The letter says:\\\\n\\\\n “We now know with certainty from a reliable source that the Armenians have been\\\\ndeported in a body from all the towns and villages in Cilicia to the desert regions south\\\\nof Aleppo. The refugees will have to traverse [tread] on foot a distance, requiring marches\\\\nof from one to two or even more months. . . .\\\\nSource: “Armenians Are Sent to Perish in Desert,” New York Times, August 18, 1915",
       "explanation": "The contemporary article details the forced marches, deportations, and massacres of the Armenian population in Turkey. It serves as primary source evidence that supports the historical claim that a systematic genocide took place.",
-      "diveDeep": "Historians rely on first-hand accounts, official documents, and contemporary press reports to reconstruct historical events and verify accounts of mass atrocities. Choice 1 is incorrect because the article describes the execution of the deportations rather than explaining the underlying political causes of the conflict. Choice 2 is incorrect because, while it mentions locations like Cilicia and Aleppo, the article is not a geographical study of the region. Choice 4 is blank in this dataset, but the text's focus on mass extermination directly validates its utility in proving genocide. Regents questions concerning genocides often test how primary sources are used to substantiate historical claims of human rights violations.",
+      "diveDeep": "Historians rely on first-hand accounts, official documents, and contemporary press reports to reconstruct historical events and verify accounts of mass atrocities. Choice 1 is incorrect because the article describes the execution of the deportations rather than explaining the underlying political causes of the conflict. Choice 2 is incorrect because, while it mentions locations like Cilicia and Aleppo, the article is not a geographical study of the region. Regents questions concerning genocides often test how primary sources are used to substantiate historical claims of human rights violations.",
       "topic": "Themes & Review"
     },
     {
@@ -312,13 +312,13 @@ export default {
         "to explain why he is supporting the Communist Revolution in Russia",
         "to ask the French for independence",
         "to explain the goals of a Vietnamese nationalist movement",
-        ""
+        "to ask for international support for his revolution"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_17_18.png",
       "context": "Base your answers to questions 17 and 18 on the speech below and on your knowledge of social studies.\\\\n. . .Workers, peasants, soldiers, youth, school students!\\\\nOppressed and exploited fellow-countrymen!\\\\n\\\\nThe Indochinese Communist Party has been founded. It is the Party of the working\\\\nclass. It will help the proletariat lead the revolution waged for the sake of all oppressed\\\\nand exploited people. From now on we must join the Party, help it and follow it in order\\\\nto implement the following slogans:\\\\n1. To overthrow French imperialism and Vietnamese feudalism and reactionary\\\\nbourgeoisie;\\\\n2. To make Indochina completely independent;\\\\n3. To establish a worker-peasant-soldier government;\\\\n4. To confi scate the banks and other enterprises belonging to the imperialists and put\\\\nthem under the control of the worker-peasant-soldier government;\\\\n5. To confi scate all the plantations and property belonging to the imperialists and the\\\\nVietnamese reactionary bourgeoisie and distribute them to the poor peasants; . . .\\\\n8. To bring democratic freedoms to the masses;\\\\n9. To dispense education to all the people; . . .\\\\nSource: Speech by Ho Chi Minh, February 18, 1930",
       "explanation": "Ho Chi Minh delivered this speech to announce the founding of the Indochinese Communist Party and detail its revolutionary goals, such as complete independence for Indochina. His purpose was to explain the objectives of the Vietnamese nationalist movement and rally support.",
-      "diveDeep": "Anti-colonial movements in Asia and Africa often adopted socialist rhetoric to promise land redistribution and gain the support of the impoverished rural population. Choice 1 is incorrect because the speech is focused on liberating Indochina rather than explaining why he supports the Russian Revolution. Choice 2 is incorrect because the text calls for the revolutionary overthrow of French rule, not a peaceful negotiation for independence. Choice 4 is blank in this dataset, but the text's focus is clearly on listing the movement's objectives. Regents questions on nationalist leaders often require students to determine the author's purpose, which is typically to inspire resistance against imperialist powers.",
+      "diveDeep": "Anti-colonial movements in Asia and Africa often adopted socialist rhetoric to promise land redistribution and gain the support of the impoverished rural population. Choice 1 is incorrect because the speech is focused on liberating Indochina rather than explaining why he supports the Russian Revolution. Choice 2 is incorrect because the text calls for the revolutionary overthrow of French rule, not a peaceful negotiation for independence. Regents questions on nationalist leaders often require students to determine the author's purpose, which is typically to inspire resistance against imperialist powers.",
       "topic": "Document & Source Analysis",
       "subTopic": "Medieval & Early Modern"
     },
@@ -344,16 +344,16 @@ export default {
       "part": "I",
       "text": "The events described in the passage led to the",
       "choices": [
-        "creation of spheres of infl uence in China",
+        "creation of spheres of influence in China",
         "D-Day invasion of Normandy",
         "Japanese surrender in World War II",
-        ""
+        "collapse of the Soviet Union"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_19_20.png",
       "context": "Base your answers to questions 19 and 20 on the passage below and on your knowledge of social studies.\\\\n. . .Then a tremendous fl ash of light cut across the sky. Mr. Tanimoto has a distinct\\\\nrecollection that it travelled from east to west, from the city toward the hills. It seemed a\\\\nsheet of sun. Both he and Mr. Matsuo reacted in terror—and both had time to react (for\\\\nthey were 3,500 yards, or two miles, from the center of the explosion). Mr. Matsuo dashed\\\\nup the front steps into the house and dived among the bedrolls and buried himself there.\\\\nMr. Tanimoto took four or fi ve steps and threw himself between two big rocks in the garden.\\\\nHe bellied up very hard against one of them. As his face was against the stone, he did not\\\\nsee what happened. He felt a sudden pressure, and then splinters and pieces of boards and\\\\nfragments of tile fell on him. He heard no roar. (Almost no one in Hiroshima recalls hearing\\\\nany noise of the bomb. But a fi sherman in his sampan [boat] on the Inland Sea near Tsuzu,\\\\nthe man with whom Mr. Tanimoto’s mother-in-law and sister-in-law were living, saw the\\\\nfl ash and heard a tremendous explosion, he was nearly twenty miles from Hiroshima,\\\\nbut the thunder was greater than when the B-29s hit Iwakuni, only fi ve miles away). . . .\\\\nSource: John Hersey, Hiroshima, Alfred A. Knopf, 1946",
       "explanation": "The atomic bombings of Hiroshima and Nagasaki, which caused immense destruction, immediately led to the Japanese surrender and the conclusion of World War II.",
-      "diveDeep": "Following the atomic attacks and the Soviet entry into the war, Emperor Hirohito announced Japan's unconditional surrender on August 15, 1945. Choice 1 is incorrect because spheres of influence in China were established during the late 19th century. Choice 2 is incorrect because the D-Day invasion of Normandy occurred in Europe in June 1944. Choice 4 is blank in the dataset, but the direct causal link to the end of the war is historically definitive. Regents questions concerning the atomic bomb often ask about its immediate geopolitical consequence, which was the end of the conflict in the Pacific.",
+      "diveDeep": "Following the atomic attacks and the Soviet entry into the war, Emperor Hirohito announced Japan's unconditional surrender on August 15, 1945. Choice 1 is incorrect because spheres of influence in China were established during the late 19th century. Choice 2 is incorrect because the D-Day invasion of Normandy occurred in Europe in June 1944. Regents questions concerning the atomic bomb often ask about its immediate geopolitical consequence, which was the end of the conflict in the Pacific.",
       "topic": "Causation & Turning Points"
     },
     {
@@ -362,9 +362,9 @@ export default {
       "text": "What claim is best supported by the evidence included in this article?",
       "choices": [
         "The United States attempted to eliminate the mujahedeen in the 1980s.",
-        "The invasion of Afghanistan secured Soviet infl uence in the region.",
+        "The invasion of Afghanistan secured Soviet influence in the region.",
         "The mujahedeen supported the pro- communist government in Afghanistan.",
-        "Cold War confl icts in Afghanistan contributed to the rise of the Taliban."
+        "Cold War conflicts in Afghanistan contributed to the rise of the Taliban."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2025/context_21_22.png",
@@ -382,13 +382,13 @@ export default {
         "perestroika",
         "containment",
         "globalization",
-        ""
+        "collectivization"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2025/context_21_22.png",
       "context": "Base your answers to questions 21 and 22 on the article below and on your knowledge of social studies.\\\\n\\\\nOn Christmas Eve in 1979, the Soviet Union invaded Afghanistan to rescue a\\\\nCommunist-leaning government under attack by Islamic rebels. These rebels were known\\\\nas mujahedeen, or “holy warriors.” To hurt its Cold War foe, the U.S. began arming the\\\\nmujahedeen in the 1980s. This helped the rebels secure a stalemate against the Soviet\\\\narmy, which fi nally pulled out its troops in 1989. With the Soviets gone, factions of\\\\nmujahedeen battled each other. By 1996, the Taliban, a radical Islamist group, controlled\\\\nthe country. . . .\\\\nSource: New York Times Upfront, December 11, 2017",
       "explanation": "Arming the Afghan mujahedeen to resist the Soviet invasion was an example of the American policy of containment, which sought to halt the global spread of communism.",
-      "diveDeep": "Containment was the foundational doctrine of U.S. foreign policy during the Cold War, leading to proxy wars in Asia, Latin America, and the Middle East. Choice 1 is incorrect because perestroika was Mikhail Gorbachev's policy of economic restructuring within the Soviet Union, not an American policy. Choice 3 is incorrect because globalization refers to international economic and cultural integration rather than a military containment strategy. Choice 4 is blank in this dataset, but the containment of Soviet communism is the core strategy described. Regents questions regularly ask students to identify the policy of containment in various Cold War actions around the world.",
+      "diveDeep": "Containment was the foundational doctrine of U.S. foreign policy during the Cold War, leading to proxy wars in Asia, Latin America, and the Middle East. Choice 1 is incorrect because perestroika was Mikhail Gorbachev's policy of economic restructuring within the Soviet Union, not an American policy. Choice 3 is incorrect because globalization refers to international economic and cultural integration rather than a military containment strategy. Regents questions regularly ask students to identify the policy of containment in various Cold War actions around the world.",
       "topic": "Themes & Review",
       "subTopic": "20th-Century Conflict"
     },
@@ -413,18 +413,18 @@ export default {
     {
       "number": 24,
       "part": "I",
-      "text": "This speech is most closely associated with the end of which international confl ict?",
+      "text": "This speech is most closely associated with the end of which international conflict?",
       "choices": [
         "the Vietnam War",
         "the Korean War",
         "the Cold War",
-        ""
+        "the Persian Gulf War"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2025/context_23_24.png",
       "context": "Base your answers to questions 23 and 24 on the speech below and on your knowledge of social studies.\\\\n. . .The process of renovating the country and radical changes in the world community\\\\nturned out to be far more complicated than could be expected. However, what has been\\\\ndone ought to be given its due. This society acquired freedom, liberated itself politically\\\\nand spiritually, and this is the foremost achievement which we have not yet understood\\\\ncompletely, because we have not learned to use freedom.\\\\n\\\\nHowever, work of historic signifi cance has been accomplished. The totalitarian system\\\\nwhich deprived the country of an opportunity to become successful and prosperous long\\\\nago has been eliminated. A breakthrough has been achieved on the way to democratic\\\\nchanges. Free elections, freedom of the press, religious freedoms, representative organs\\\\nof power, a multiparty (system) became a reality, human rights are recognized as the\\\\nsupreme principle. . . .\\\\nSource: Mikhail Gorbachev’s resignation speech, December 25, 1991",
       "explanation": "Mikhail Gorbachev's resignation and the dissolution of the Soviet Union in December 1991 directly marked the end of the Cold War, concluding decades of rivalry between the U.S. and USSR.",
-      "diveDeep": "The collapse of the Soviet Union led to the creation of independent post-Soviet republics and established a unipolar world dominated by the United States. Choice 1 is incorrect because the Vietnam War ended in 1975, prior to Gorbachev's term. Choice 2 is incorrect because the Korean War armistice was signed in 1953. Choice 4 is blank in this dataset, but the historic significance of the fall of the USSR is its role in ending the Cold War. Regents questions often associate Gorbachev's resignation with the official end of the Cold War and the redrawing of Eastern Europe's borders.",
+      "diveDeep": "The collapse of the Soviet Union led to the creation of independent post-Soviet republics and established a unipolar world dominated by the United States. Choice 1 is incorrect because the Vietnam War ended in 1975, prior to Gorbachev's term. Choice 2 is incorrect because the Korean War armistice was signed in 1953. Regents questions often associate Gorbachev's resignation with the official end of the Cold War and the redrawing of Eastern Europe's borders.",
       "topic": "Document & Source Analysis",
       "subTopic": "20th-Century Conflict"
     },
@@ -436,13 +436,13 @@ export default {
         "Eastern Europe",
         "Southwest Asia",
         "South America",
-        ""
+        "Australia"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2025/context_25_25.png",
       "context": "Base your answer to question 25 on the infographic below and on your knowledge of social studies.\\\\nCanada\\\\n23,361\\\\nmi3\\\\nGuyana\\\\n75,933 mi3\\\\nSuriname\\\\n55,820 mi3\\\\nThe Congo\\\\n53,105 mi3\\\\nGabon\\\\n26,208\\\\nmi3\\\\nNew\\\\nZealand\\\\n22,132\\\\nmi3\\\\nPapua\\\\nNew Guinea\\\\n27,897\\\\nmi3\\\\nSolomon\\\\nIslands\\\\n20,018\\\\nmi3\\\\nBhutan\\\\n32,169\\\\nmi3\\\\nTop 10 countries with the most freshwater\\\\nresources, per capita\\\\nAreas where fresh water is in short supply,\\\\nper capita\\\\nSome countries\\\\nalready face grave\\\\nwater shortages,\\\\nothers have an\\\\nabundance, but lack\\\\nthe means to deliver\\\\nit from lakes, rivers,\\\\nand aquifers to\\\\nconsumers.\\\\nIceland\\\\n123,862 cubic miles\\\\n(mi3)\\\\nSource: Newsweek, October 18, 2010 (adapted)\\\\nGot Water?",
       "explanation": "The infographic highlights regions facing freshwater shortages, with Southwest Asia (the Middle East) facing the most severe water scarcity due to its arid climate and high demand.",
-      "diveDeep": "Rapid population growth, agricultural irrigation, and low rainfall make water resource management a critical geopolitical issue in the Middle East. Choice 1 is incorrect because Eastern Europe has relatively abundant freshwater resources. Choice 3 is incorrect because South America contains massive freshwater reserves, such as the Amazon basin, and does not have the greatest shortage. Choice 4 is blank in this dataset, but the geographic reality points to the Middle East. Regents questions on global environmental issues often use maps or charts to test students' awareness of resource distribution and water scarcity in arid regions.",
+      "diveDeep": "Rapid population growth, agricultural irrigation, and low rainfall make water resource management a critical geopolitical issue in the Middle East. Choice 1 is incorrect because Eastern Europe has relatively abundant freshwater resources. Choice 3 is incorrect because South America contains massive freshwater reserves, such as the Amazon basin, and does not have the greatest shortage. Regents questions on global environmental issues often use maps or charts to test students' awareness of resource distribution and water scarcity in arid regions.",
       "topic": "Document & Source Analysis"
     },
     {
@@ -453,7 +453,7 @@ export default {
         "how effective the work of the United Nations has been in addressing epidemic disease outbreaks over time",
         "the degree to which the United Nations has been able to promote women’s rights in developing regions",
         "the extent to which environmental policy has been supported by member states of the United Nations",
-        ""
+        "the range of United Nations efforts maintaining peace and providing humanitarian aid"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2025/context_26_26.png",
@@ -468,8 +468,8 @@ export default {
       "part": "I",
       "text": "What is the central issue described in this article?",
       "choices": [
-        "confl ict over Turkey’s cultural identity",
-        "fi ghting between Kemal Atatürk and Turkey’s President Erdogan",
+        "conflict over Turkey’s cultural identity",
+        "fighting between Kemal Atatürk and Turkey’s President Erdogan",
         "passing aggressive reforms to restore Turkey’s democratic institutions",
         "crackdown on protests by Turkish troops"
       ],
@@ -488,7 +488,7 @@ export default {
         "the seizing of the Suez Canal by Gamal Nasser",
         "the Islamic Revolution of 1979 in Iran",
         "the collapse of the Austrian Empire",
-        "the partition of India in 1948 NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may refl ect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "the partition of India in 1948"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2025/context_27_28.png",

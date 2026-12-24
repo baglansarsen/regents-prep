@@ -32,7 +32,7 @@ export default {
         "enslaved Africans",
         "indigenous peoples",
         "mulattoes",
-        ""
+        "French plantation owners"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2022/context_1_2.png",
@@ -47,7 +47,7 @@ export default {
       "part": "I",
       "text": "The primary purpose of this letter was to persuade the British to",
       "choices": [
-        "stop the fl ow of opium into China",
+        "stop the flow of opium into China",
         "increase trade with China",
         "end all business with China",
         "defend China against invasion"
@@ -62,7 +62,7 @@ export default {
     {
       "number": 4,
       "part": "I",
-      "text": "What is a long-term result of the confl ict described in this letter?",
+      "text": "What is a long-term result of the conflict described in this letter?",
       "choices": [
         "The British were forced to pay reparations to China.",
         "The Chinese government closed all ports to the British.",
@@ -113,7 +113,7 @@ export default {
     {
       "number": 7,
       "part": "I",
-      "text": "Based on this cartoon, which concept infl uenced Kemal Atatürk’s development of New Turkey?",
+      "text": "Based on this cartoon, which concept influenced Kemal Atatürk’s development of New Turkey?",
       "choices": [
         "laissez-faire",
         "modernization",
@@ -135,8 +135,8 @@ export default {
       "choices": [
         "fall of the Ottoman Empire",
         "rise of the Soviet Union",
-        "unifi cation of Germany",
-        ""
+        "unification of Germany",
+        "creation of a Jewish homeland"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2022/context_7_8.png",
@@ -172,7 +172,7 @@ export default {
         "the formation of the United Nations (UN)",
         "having an atomic bomb dropped on Berlin",
         "triggering a worldwide Great Depression",
-        ""
+        "inspiring the assassination of Archduke Franz Ferdinand"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2022/context_9_10.png",
@@ -190,7 +190,7 @@ export default {
         "Berlin Conference",
         "Armenian Massacre",
         "Nuremberg Trials",
-        ""
+        "Cold War"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2022/context_11_11.png",
@@ -244,7 +244,7 @@ export default {
         "Holocaust",
         "Meiji Restoration",
         "Irish Potato Famine",
-        ""
+        "Rwandan Genocide"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2022/context_12_14.png",
@@ -257,7 +257,7 @@ export default {
     {
       "number": 15,
       "part": "I",
-      "text": "The location identifi ed by this photograph was considered strategically important because of its",
+      "text": "The location identified by this photograph was considered strategically important because of its",
       "choices": [
         "mineral resources",
         "tropical climate",
@@ -279,13 +279,12 @@ export default {
         "nonalignment",
         "perestroika",
         "détente",
-        "Sir: If you were to offer a Nation of the Year award, my vote would go to Israel. For the past 19 years, this bastion [stronghold] of democracy has survived in spite of the Arab commandment “harass thy neighbor.” This tiny nation may yet fulfi ll the Biblical prophecy of being a “light unto all nations.” Let’s hope the U.A.R. [United Arab Republic] is one of the fi rst to see the light. JOEL S. GOPEN Sharon, Mass. Source: Time magazine, letter to the editor, June 16, 1967 Sir: TIME’S lavish contribution, in the form of a cover story, to the Israeli cause is exceeded only by the distorted, sketchy coverage afforded the plight of the Arabs. Neither eloquent oratory [moving speeches] nor military victories can decide the rights of people. Win or lose, the underlying principle for the Arab struggle is no less justifi ed. Where was indignant [angry] world opinion in 1947 when “third parties” paid off political debts with land that they did not own? Where were those who now call for justice when these parties permitted the Arab to be ejected from land he has owned for generations? Perhaps only history will vindicate [justify] the Arab cause, but what of today? O. J. AKEL Waltham, Mass. Source: Time magazine, letter to the editor, June 16, 1967"
+        "arms race"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2022/context_15_16.png",
       "context": "Base your answers to questions 15 and 16 on the photograph below and on your knowledge of social studies.\\\\nSource: Alan Taylor, “50 Years Ago: The Cuban Missile Crisis,” The Atlantic (adapted)\\\\nA spy photo of a medium range ballistic missile base in San Cristobal, Cuba,\\\\nwith labels detailing various parts of the base, displayed October of 1962",
-      "explanation": "The Cuban Missile Crisis is most closely associated with the policy of brinkmanship, where the U.S. and Soviet Union pushed the world to the brink of nuclear war before negotiating a peaceful resolution.",
-      "diveDeep": "Brinkmanship is a Cold War strategy where nations threaten war to force an opponent to back down. Choice A is incorrect because nonalignment refers to nations that did not take sides in the Cold War, whereas Cuba was allied with the Soviet Union. Choice B is incorrect because perestroika was a late-Soviet economic reform policy in the 1980s. Choice C is incorrect because détente refers to a period of easing tensions, whereas the missile crisis was the peak of tension. Choice D is correct as it refers to brinkmanship. Similar Regents questions test terms like containment, brinkmanship, and deterrence. The key takeaway is that the Cuban Missile Crisis was the closest the superpowers came to direct nuclear conflict.",
+      "explanation": "The Cuban Missile Crisis was one of the most dangerous moments of the Cold War arms race, in which the United States and the Soviet Union competed to build and position nuclear weapons.",
       "topic": "Images & Political Cartoons"
     },
     {
@@ -295,7 +294,7 @@ export default {
       "choices": [
         "The international community failed to support their land claims.",
         "The survival of Israel is threatened by distorted and sketchy reporting.",
-        "Israel may not fulfi ll its Biblical destiny.",
+        "Israel may not fulfill its Biblical destiny.",
         "History cannot be used to vindicate the Arab cause."
       ],
       "correct": 0,
@@ -313,7 +312,7 @@ export default {
         "signing of the Camp David Accords",
         "creation of the State of Israel",
         "Palestinian Intifada",
-        ""
+        "Persian Gulf War"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2022/context_17_18.png",
@@ -327,10 +326,10 @@ export default {
       "part": "I",
       "text": "Which statement best describes Tran Van Don’s point of view regarding the French in Vietnam?",
       "choices": [
-        "Vietnam’s economy benefi ted from French presence.",
+        "Vietnam’s economy benefited from French presence.",
         "The Vietnamese exported many consumer goods.",
         "Vietnam’s economic development was restricted.",
-        "The economies of France and Vietnam benefi ted equally."
+        "The economies of France and Vietnam benefited equally."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2022/context_19_21.png",
@@ -362,10 +361,10 @@ export default {
       "part": "I",
       "text": "What was a long-term effect of the situation described in this passage?",
       "choices": [
-        "Vietnamese nationalism led to bloody confl ict.",
+        "Vietnamese nationalism led to bloody conflict.",
         "Soviet troops liberated the Vietnamese from French rule.",
         "The French agreed to rule northern Vietnam.",
-        ""
+        "Vietnamese resistance led to the establishment of Indochina."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2022/context_19_21.png",
@@ -379,10 +378,10 @@ export default {
       "part": "I",
       "text": "Based on this passage, which statement best describes the signifi cance of the government regulations involving both the veiling and unveiling of women?",
       "choices": [
-        "Modernization created power shifts that led to confl ict.",
+        "Modernization created power shifts that led to conflict.",
         "Women’s rights were consistently protected by Iranian leaders.",
         "Clerics supported the changes in their respective time periods.",
-        ""
+        "Emigration to culturally compatible countries was prohibited."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2022/context_22_22.png",
@@ -399,7 +398,7 @@ export default {
         "It increased the Soviet Union’s ability to provide for their own people.",
         "It helped to bring about the collapse of the Soviet Union.",
         "It encouraged the Soviets to wage foreign wars and expand their empire.",
-        ""
+        "It allowed the Soviets to remove themselves from the Warsaw Pact."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2022/context_23_23.png",
@@ -413,7 +412,7 @@ export default {
       "part": "I",
       "text": "Which claim is best supported by the information provided in this illustration?",
       "choices": [
-        "The end of apartheid allowed Black South Africans to participate in national elections for the fi rst time.",
+        "The end of apartheid allowed Black South Africans to participate in national elections for the first time.",
         "Violence in South Africa led to injury and death, contributing to a revolution.",
         "Economic sanctions by international powers led to political and economic hardships for many South Africans.",
         "The opening of South African schools to Black children created an increase in national literacy rates."
@@ -449,7 +448,7 @@ export default {
       "choices": [
         "decrease in the volume of global trade",
         "expansion of fresh water resources",
-        "surplus of funding for scientifi c research",
+        "surplus of funding for scientific research",
         "increase in greenhouse gas emissions"
       ],
       "correct": 3,
@@ -466,7 +465,7 @@ export default {
       "text": "Based on this passage, which statement best describes the author’s point of view?",
       "choices": [
         "Climate change leads to numerous problems.",
-        "International organizations have suffi ciently addressed changes to the climate.",
+        "International organizations have sufficiently addressed changes to the climate.",
         "There is no need to track people who have moved as a result of climate change.",
         "The number of climate refugees is rapidly decreasing."
       ],
@@ -486,7 +485,7 @@ export default {
         "discouraging the use of renewable energy resources",
         "signing agreements such as the Kyoto Protocol",
         "promoting the use of fossil fuels",
-        "dismantling of the World Trade Organization (WTO) Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may refl ect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) NAME __________________________________ SCHOOL ________________________________ CRQ Set 1"
+        "dismantling of the World Trade Organization (WTO)"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2022/context_26_28.png",
@@ -540,7 +539,7 @@ export default {
       "number": 33,
       "part": "II",
       "type": "written",
-      "text": "Explain how audience affects what Kwame Nkrumah includes in his speech, Turning point—is a major event, idea, or historical development that brings about signifi cant change. It can be local, regional, national, or global. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a turning point associated with the historical developments related to both Documents 1 and 2. b) Explain why the historical developments associated with these documents are considered a turning point. Be sure to use evidence from both Documents 1 and 2 in your response. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may refl ect the historical context of the time in which it was created. Directions: Read and analyze each of the fi ve documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and explain an enduring issue raised by this set of documents • Argue why the issue you selected is signifi cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Explain the issue using relevant evidence from at least three documents • Argue that this is a signifi cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons or causes of; to show the logical development or relationship of something. Argue— Document 1 . . . The spinning of cotton into threads for weaving into cloth had traditionally taken place in the homes of textile workers. In 1769, however, Richard Arkwright patented his ‘water frame’, that allowed large-scale spinning to take place on just a single machine. This was followed shortly afterwards by James Hargreaves’ ‘spinning jenny’, which further revolutionised the process of cotton spinning. The weaving process was similarly improved by advances in technology. Edmund Cartwright’s power loom, developed in the 1780s, allowed for the mass production of the cheap and light cloth that was desirable both in Britain and around the Empire. Steam technology would produce yet more change. Constant power was now available to drive the dazzling array of industrial machinery in textiles and other industries, which were installed up and down the country. . . . Source: Matthew White, “The Industrial Revolution,” The British Library online, October 14, 2009 Document 2 . . . The fi rst important economic changes in Japanese life came in communication and transportation. In both these fi elds the changes helped national defense as well as economic growth. The fi rst fi eld to be improved was communications, which is easier to develop than transportation. In 1869 a telegraph line ran from the lighthouse outside Yokohama harbor to the center of the city. Thus the keeper could send early news of ships’ arrivals to the people who had to meet them. By 1872 telegraph lines linked Tokyo to Sapporo in the north and to Nagasaki on the west. From Nagasaki undersea cables to Shanghai and Vladivostok tied Japan to the rest of the world. In fact, the telegraph helped the imperial government crush the Satsuma rebellion in 1877. It also helped businessmen in their jobs. However, most people seldom used the telegraph, and then only for very special or urgent messages. A new postal system grew out of the old Tokugawa system of runners between major cities. In 1871 relays of runners ran the 343 miles (about 556 kilometers) between Tokyo and Osaka in 78 hours. The next year Tokyo had mail delivery three times a day. In 1874 Japan joined the Universal Postal Union, a link to other major countries. Soon, inexpensive postcards became a favorite way of sending personal messages. By the end of Meiji, post offi ces handled about 33 pieces of mail each year for each Japanese individual. Quick communication had become a way of life. . . . Source: John F. Howes, Tradition in Transition: The Modernization of Japan, Macmillan Publishing Co., 1975 Document 3 Source: Simon Adams, Eyewitness Books: World War II, Document 4 The Golden Quadrilateral is a 3,633-mile expressway designed to link India’s four largest cities. The project was launched in 2001. . . . Announced in 1998 by then Prime Minister Atal B. Vajpayee, who is credited with giving the project its grandiose [impressive] name, the Golden Quadrilateral is exceeded in scale only by the national railway system built by the British in the 1850s. For decades after its 1947 independence, India practiced a kind of South Asian socialism in keeping with the idealism of its founders, Gandhi and Nehru, and its economy eventually stalled. In the 1990s the country began opening its markets to foreign investment, led by a pro-growth government and staffed by an army of young go-getters who speak excellent English and work for a fraction of the wages paid in the West. Yet India’s leaders realized their decrepit [decaying] highways could hobble the country in its race toward modernization. “Our roads don’t have a few potholes,” Prime Minister Vajpayee complained to aides in the mid-1990s. “Our potholes have a few roads.”. . . It’s not unusual, on a six-lane superhighway, to fi nd oxcarts, water buffalo, motorcycles, and the occasional line of trucks and cars coming straight at you, in your lane, driving the wrong way because it’s shorter or easier or perhaps because they’re confused. Goats graze the median strip, and traffi c is often held up by sacred cows, the only users of the highway that seem oblivious to the danger fl ying around like shrapnel. . . . Source: Don Belt, “Fast Lane to the Future,” National Geographic, October 2008 Document 5 The Middle East: Worries about privacy—a concern of the elite . . . In many Middle Eastern countries, most people can’t afford a computer, let alone access to the Internet, so the security and privacy of information is generally not a concern. Some, however, who have access to this technology— primarily citizens of oil-rich countries—are perturbed [upset] about the security of their personal information when using the Internet. Social networks such as Facebook and MySpace are growing in popularity with young people in the region, although they are banned in some countries, such as Syria. Privacy, however, is tenuous [questionable]; it is generally a risky proposition to challenge unauthorized governmental intrusion into one’s computer. Although the Egyptian interior ministry in July 2002 formed a specialized unit to combat Internet-related crimes, offenders are primarily punished according to the country’s laws governing communications and the protection of intellectual property. That is the situation in most Middle Eastern countries. There is very limited use of biometric security* in Middle Eastern countries, although some airports, including Israel’s Ben-Gurion Airport, have for years used iris-scanning biometrics to verify the identities of employees and passengers. . . . Source: Larry Greenemeier, “International Report: What Impact Is Technology Having on Privacy around the World?,” Scientiﬁ c American online, August 18, 2008 * Biometric security uses devices to measure unique characteristics of a person, such as voice pattern, the iris or retina pattern of the eye, OPTIONAL PLANNING PAGE Enduring Issues Essay Planning Page You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your fi nal score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the explanation for this issue? 1 2 3 4 5 Has this issue signifi cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 26 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
+      "text": "Explain how audience affects what Kwame Nkrumah includes in his speech, Turning point—is a major event, idea, or historical development that brings about signifi cant change. It can be local, regional, national, or global. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a turning point associated with the historical developments related to both Documents 1 and 2. b) Explain why the historical developments associated with these documents are considered a turning point. Be sure to use evidence from both Documents 1 and 2 in your response. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Directions: Read and analyze each of the five documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and explain an enduring issue raised by this set of documents • Argue why the issue you selected is signifi cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Explain the issue using relevant evidence from at least three documents • Argue that this is a signifi cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons or causes of; to show the logical development or relationship of something. Argue— Document 1 . . . The spinning of cotton into threads for weaving into cloth had traditionally taken place in the homes of textile workers. In 1769, however, Richard Arkwright patented his ‘water frame’, that allowed large-scale spinning to take place on just a single machine. This was followed shortly afterwards by James Hargreaves’ ‘spinning jenny’, which further revolutionised the process of cotton spinning. The weaving process was similarly improved by advances in technology. Edmund Cartwright’s power loom, developed in the 1780s, allowed for the mass production of the cheap and light cloth that was desirable both in Britain and around the Empire. Steam technology would produce yet more change. Constant power was now available to drive the dazzling array of industrial machinery in textiles and other industries, which were installed up and down the country. . . . Source: Matthew White, “The Industrial Revolution,” The British Library online, October 14, 2009 Document 2 . . . The first important economic changes in Japanese life came in communication and transportation. In both these fields the changes helped national defense as well as economic growth. The first field to be improved was communications, which is easier to develop than transportation. In 1869 a telegraph line ran from the lighthouse outside Yokohama harbor to the center of the city. Thus the keeper could send early news of ships’ arrivals to the people who had to meet them. By 1872 telegraph lines linked Tokyo to Sapporo in the north and to Nagasaki on the west. From Nagasaki undersea cables to Shanghai and Vladivostok tied Japan to the rest of the world. In fact, the telegraph helped the imperial government crush the Satsuma rebellion in 1877. It also helped businessmen in their jobs. However, most people seldom used the telegraph, and then only for very special or urgent messages. A new postal system grew out of the old Tokugawa system of runners between major cities. In 1871 relays of runners ran the 343 miles (about 556 kilometers) between Tokyo and Osaka in 78 hours. The next year Tokyo had mail delivery three times a day. In 1874 Japan joined the Universal Postal Union, a link to other major countries. Soon, inexpensive postcards became a favorite way of sending personal messages. By the end of Meiji, post offi ces handled about 33 pieces of mail each year for each Japanese individual. Quick communication had become a way of life. . . . Source: John F. Howes, Tradition in Transition: The Modernization of Japan, Macmillan Publishing Co., 1975 Document 3 Source: Simon Adams, Eyewitness Books: World War II, Document 4 The Golden Quadrilateral is a 3,633-mile expressway designed to link India’s four largest cities. The project was launched in 2001. . . . Announced in 1998 by then Prime Minister Atal B. Vajpayee, who is credited with giving the project its grandiose [impressive] name, the Golden Quadrilateral is exceeded in scale only by the national railway system built by the British in the 1850s. For decades after its 1947 independence, India practiced a kind of South Asian socialism in keeping with the idealism of its founders, Gandhi and Nehru, and its economy eventually stalled. In the 1990s the country began opening its markets to foreign investment, led by a pro-growth government and staffed by an army of young go-getters who speak excellent English and work for a fraction of the wages paid in the West. Yet India’s leaders realized their decrepit [decaying] highways could hobble the country in its race toward modernization. “Our roads don’t have a few potholes,” Prime Minister Vajpayee complained to aides in the mid-1990s. “Our potholes have a few roads.”. . . It’s not unusual, on a six-lane superhighway, to find oxcarts, water buffalo, motorcycles, and the occasional line of trucks and cars coming straight at you, in your lane, driving the wrong way because it’s shorter or easier or perhaps because they’re confused. Goats graze the median strip, and traffic is often held up by sacred cows, the only users of the highway that seem oblivious to the danger flying around like shrapnel. . . . Source: Don Belt, “Fast Lane to the Future,” National Geographic, October 2008 Document 5 The Middle East: Worries about privacy—a concern of the elite . . . In many Middle Eastern countries, most people can’t afford a computer, let alone access to the Internet, so the security and privacy of information is generally not a concern. Some, however, who have access to this technology— primarily citizens of oil-rich countries—are perturbed [upset] about the security of their personal information when using the Internet. Social networks such as Facebook and MySpace are growing in popularity with young people in the region, although they are banned in some countries, such as Syria. Privacy, however, is tenuous [questionable]; it is generally a risky proposition to challenge unauthorized governmental intrusion into one’s computer. Although the Egyptian interior ministry in July 2002 formed a specialized unit to combat Internet-related crimes, offenders are primarily punished according to the country’s laws governing communications and the protection of intellectual property. That is the situation in most Middle Eastern countries. There is very limited use of biometric security* in Middle Eastern countries, although some airports, including Israel’s Ben-Gurion Airport, have for years used iris-scanning biometrics to verify the identities of employees and passengers. . . . Source: Larry Greenemeier, “International Report: What Impact Is Technology Having on Privacy around the World?,” Scientific American online, August 18, 2008 * Biometric security uses devices to measure unique characteristics of a person, such as voice pattern, the iris or retina pattern of the eye, OPTIONAL PLANNING PAGE Enduring Issues Essay Planning Page You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your final score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the explanation for this issue? 1 2 3 4 5 Has this issue signifi cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 26 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
       "modelAnswer": null,
       "image": "/images/exams/global-history/august-2022/context_33_33.png",
       "context": "Base your answer to question 33 on Document 2 below and on your knowledge of social studies.\\\\nDocument 2\\\\nAt midnight on March 6, 1957, Kwame Nkrumah gave a speech at the fl ag ceremony, where\\\\nthe imperial power’s fl ag was lowered and the fl ag of the new state of Ghana, previously known\\\\nas the Gold Coast, was raised. In the audience were thousands of Ghanaians, representatives of\\\\nforeign nations, and numerous dignitaries from Britain, including Queen Elizabeth II.\\\\nAt long last the battle has ended! And thus Ghana, your beloved country, is free\\\\nfor ever. And here again, I want to take the opportunity to thank the chiefs and\\\\npeople of this country, the youth, the farmers, the women, who have so nobly\\\\nfought and won this battle. Also I want to thank the valiant ex-servicemen who\\\\nhave so co-operated with me in this mighty task of freeing our country from\\\\nforeign rule and imperialism! And as I pointed out at our Party conference\\\\nat Saltpond, I made it quite clear that from now on, today, we must change\\\\nour attitudes, our minds. We must realise that from now on we are no more\\\\na colonial but a free and independent people! But also, as I pointed out, that\\\\nentails [requires] hard work. I am depending upon the millions of the country,\\\\nthe chiefs and people to help me to reshape the destiny of this country. We are\\\\nprepared to make it a nation that will be respected by any nation in the world.\\\\nWe know we are going to have a diffi cult beginning but again I am relying\\\\nupon your support, I am relying upon your hard work, seeing you here in your\\\\nthousands, however far my eye goes. My last warning to you is that you ought to\\\\nstand fi rm behind us so that we can prove to the world that when the African is\\\\ngiven a chance he can show the world that he is somebody. We are not waiting;\\\\nwe shall no more go back to sleep any more. Today, from now on, there is a new\\\\nAfrican in the world and that new African is ready to fi ght his own battle and\\\\nshow that after all the black man is capable of managing his own affairs. We are\\\\ngoing to demonstrate to the world, to the other nations, young as we are, that we\\\\nare prepared to lay our own foundation. . . .\\\\nSource: Kwame Nkrumah, I Speak of Freedom: A Statement of African Ideology, Praeger, 1961",

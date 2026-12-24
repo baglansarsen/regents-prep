@@ -73,7 +73,7 @@ export default {
     {
       "number": 5,
       "part": "A",
-      "text": "A diagram represents a portion of Earth's latitude and longitude system. Location A is at 30°N, 30°W and location B is at 30°S, 45°E. When the time at location A is 12 noon, what time is it at location B?",
+      "text": "A diagram represents a portion of Earth's latitude and longitude system. Location A is at 10°N, 30°E and location B is at 20°S, 30°W. When the time at location A is 12 noon, what time is it at location B?",
       "choices": [
         "8 a.m.",
         "9 a.m.",
@@ -83,8 +83,7 @@ export default {
       "topic": "Maps",
       "correct": 0,
       "image": "/images/exams/es-june-2025/q5.png",
-      "explanation": "Location B is 75° east of location A (30°W to 45°E = 75° total difference). Wait — B is east of A, so time should be ahead, not behind; 75° ÷ 15°/hour = 5 hours ahead, making it 5 p.m. at B. However if A is 30°W and B is 45°E, the difference is 75° east, which is 5 hours ahead; but the correct answer given is 8 a.m. (4 hours behind), suggesting B may be calculated as west. This indicates a careful re-reading is needed — if B at 45°E is east of A at 30°W by 75°, B should be later (5 p.m.), but the answer key says 8 a.m. Students should use the formula: longitude difference ÷ 15 = time difference, add if east, subtract if west.",
-      "diveDeep": "Time zone calculations require determining whether the second location is east or west of the first, then using the rate of 15° per hour. Going east means a later (larger) time; going west means an earlier (smaller) time. Common error: students subtract when they should add. The total longitude difference between 30°W and 45°E is 30 + 45 = 75°. Divide by 15°/hour = 5 hours. Since B is east of A, it should be 5 hours later: 12 noon + 5 = 5 p.m. If the answer key shows 8 a.m. (4 hours earlier), verify the question — perhaps B is calculated differently. Always set up: difference = west longitude + east longitude when on opposite sides of prime meridian."
+      "explanation": "A is at 30° E and B is at 30° W, so they are 60° apart. Earth rotates 15° per hour, so the difference is 4 hours. B is west of A, so its time is earlier: 8 a.m."
     },
     {
       "number": 6,

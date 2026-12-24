@@ -356,9 +356,8 @@ export default {
         "4"
       ],
       "topic": "Polynomial Functions",
-      "correct": 3,
-      "explanation": "Graphing y = f(x) and y = g(x) and counting intersection points shows the curves cross at 4 distinct x-values, so there are 4 real solutions.",
-      "diveDeep": "The real solutions of f(x) = g(x) are the x-coordinates where the graphs of the two functions intersect. Since f(x) is a quartic and g(x) is a quadratic, graphing both on the same axes and counting crossings is the most reliable approach. Here the curves meet at four points, giving 4 real solutions. When asked for the NUMBER of real solutions, a graphing-calculator intersection count avoids messy algebra and the risk of dropping a root.",
+      "correct": 2,
+      "explanation": "One intersection is at x = 3, where both functions equal 0. Graphing y = f(x) and y = g(x) shows one more intersection near x ≈ 1.5, so there are 2 real solutions.",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."

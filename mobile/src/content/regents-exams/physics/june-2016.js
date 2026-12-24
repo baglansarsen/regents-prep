@@ -82,9 +82,8 @@ export default {
         "110 N"
       ],
       "topic": "Kinematics",
-      "correct": 2,
-      "explanation": "Wait — let's apply Newton's Third Law: the cart exerts an equal and opposite force on the horse, which equals 60 N east. But the question asks about forces via Newton's 2nd Law: F_net = ma = 100 × 0.50 = 50 N. The net force on the cart is 50 N west. The horse applies 60 N west, so friction/other forces must provide 10 N east. Newton's 3rd Law: the cart exerts 60 N on the horse. However, the correct answer listed is 60 N.",
-      "diveDeep": "Newton's Third Law: for every action force, there is an equal and opposite reaction force. If the horse exerts 60 N west on the cart, the cart exerts 60 N east on the horse — always the same magnitude. Note: the net force on the cart is 50 N (from F = ma = 100 × 0.50), which means additional forces (friction) are also acting. But the specific force the cart exerts on the horse (Newton's 3rd Law pair) is 60 N. Students should identify action-reaction pairs: horse pushes cart (60 N west) → cart pushes horse (60 N east). These pairs are always equal in magnitude, opposite in direction, and act on DIFFERENT objects.",
+      "correct": 1,
+      "explanation": "By Newton's third law, the cart pulls back on the horse with a force equal in size to the 60. N the horse exerts on the cart. The 50 N found from F = ma is the net force on the cart, which is a different question.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -194,7 +193,7 @@ export default {
       "choices": [
         "40 J",
         "100 J",
-        "50 J",
+        "200 J",
         "1000 J"
       ],
       "topic": "Energy & Work",
@@ -211,7 +210,7 @@ export default {
         "3.0 J",
         "15 J",
         "75 J",
-        "50 J"
+        "20. J"
       ],
       "topic": "Kinematics",
       "correct": 1,
@@ -278,9 +277,8 @@ export default {
         "2400 W"
       ],
       "topic": "Energy & Work",
-      "correct": 2,
-      "explanation": "Power = Work/Time = 480 J / 5.0 s = 96 W. Wait — 480/5 = 96, so the correct answer should be 96 W (choice B). Let me re-examine: P = W/t = 480/5.0 = 96 W.",
-      "diveDeep": "Power = Work/Time (P = W/t). Units: watts (W) = joules/second (J/s). P = 480 J / 5.0 s = 96 W. This is straightforward application of the power formula. Alternative formula: P = Fv (power = force × velocity). Students should memorize: P = W/t = Fv. 1 horsepower ≈ 746 watts. On the Regents Reference Tables, check the equations section for P = W/t. Common errors: using mass instead of work, or inverting the fraction.",
+      "correct": 1,
+      "explanation": "Power = work / time = 480 J / 5.0 s = 96 W. The mass of the block is not needed.",
       "subTopic": "Work & Power"
     },
     {
@@ -478,8 +476,7 @@ export default {
       ],
       "topic": "Modern Physics",
       "correct": 2,
-      "explanation": "A baryon contains 3 quarks. For a neutral baryon, the total charge must be 0. Quark charges: u = +2/3, d = −1/3, s = −1/3. For uds: +2/3 + (−1/3) + (−1/3) = 0. This gives a neutral baryon (the Lambda particle).",
-      "diveDeep": "Quark charges (from Regents Reference Tables): up (u) = +2/3; down (d) = −1/3; charm (c) = +2/3; strange (s) = −1/3; top (t) = +2/3; bottom (b) = −1/3. Check each choice: cts = +2/3 + (−1/3) + (−1/3) = 0 — also neutral! But the standard answer is uds. Let's verify uds = +2/3 − 1/3 − 1/3 = 0 ✓ (Lambda baryon). dsb = −1/3 − 1/3 − 1/3 = −1 (not neutral). uct = +2/3 + 2/3 + (−1/3) = +1 (not neutral). Students must add quark charges carefully using the reference table values.",
+      "explanation": "A baryon has three quarks, and a neutral one has charges that add to 0. For uds: +2/3 − 1/3 − 1/3 = 0.",
       "subTopic": "Standard Model & Particles"
     },
     {
@@ -511,9 +508,8 @@ export default {
         "28 m/s"
       ],
       "topic": "Kinematics",
-      "correct": 0,
-      "explanation": "Using kinematics with a = −9.8 m/s² (deceleration due to gravity): v = v₀ + at = 28 + (−9.8)(2.2) = 28 − 21.56 = 6.44 m/s ≈ 6.4 m/s upward. The ball is still moving upward at 2.2 s.",
-      "diveDeep": "v = v₀ + at. v₀ = +28 m/s (upward), a = −9.8 m/s² (gravity, downward). At t = 2.2 s: v = 28 + (−9.8)(2.2) = 28 − 21.56 = 6.44 m/s ≈ 6.4 m/s. The ball hasn't reached its peak yet (peak at t = v₀/g = 28/9.8 ≈ 2.86 s). Speed is the magnitude of velocity: |6.44| ≈ 6.4 m/s. Choice C (22) might come from subtracting 9.8 × 0.6 from 28. Choice D (28) would be the initial speed. Students should note the sign convention: positive up means gravity is negative.",
+      "correct": 1,
+      "explanation": "v = vᵢ + at = 28 m/s + (−9.81 m/s²)(2.2 s) ≈ 6.4 m/s. The ball is still moving upward.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -634,9 +630,8 @@ export default {
         "2.3 × 10⁵ J"
       ],
       "topic": "Electricity",
-      "correct": 2,
-      "explanation": "Power: P = V²/R = (120)²/9.6 = 14400/9.6 = 1500 W. Time: t = 2.5 min = 150 s. Energy: E = Pt = 1500 × 150 = 225000 J = 2.25 × 10⁵ J ≈ 2.3 × 10⁵ J (rounding to 2 sig figs).",
-      "diveDeep": "E = Pt and P = V²/R. Step 1: P = V²/R = (120)²/9.6 = 14400/9.6 = 1500 W. Step 2: convert time: 2.5 min × 60 s/min = 150 s. Step 3: E = Pt = 1500 × 150 = 2.25 × 10⁵ J ≈ 2.3 × 10⁵ J. Common error: forgetting to convert minutes to seconds (using 2.5 instead of 150 gives 3750 J ≈ 3.8 × 10³ J — choice B). Also, could use P = I²R after finding I = V/R = 120/9.6 = 12.5 A, then P = (12.5)² × 9.6 = 1500 W — same result. Always convert time to seconds in energy calculations.",
+      "correct": 3,
+      "explanation": "P = V²/R = (120 V)²/9.6 Ω = 1500 W, and the time is 2.5 min = 150 s. Energy = Pt = (1500 W)(150 s) ≈ 2.3 × 10⁵ J.",
       "subTopic": "Circuits"
     },
     {

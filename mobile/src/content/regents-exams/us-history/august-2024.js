@@ -31,7 +31,7 @@ export default {
         "the use of indentured servants in the early British colonies",
         "disputes between the British and the French over land",
         "the growing numbers of enslaved Africans brought to the American colonies",
-        ""
+        "the diseases and technology brought by Europeans to the Americas"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2024/context_1_2.png",
@@ -65,7 +65,7 @@ export default {
         "They faced harsh punishments for petty criminal acts.",
         "They believed they could eventually prosper in the colonies.",
         "They could immediately pay off the debt they owed to colonial sponsors.",
-        ""
+        "They were facing severe hardship as a result of the Great Famine."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2024/context_3_4.png",
@@ -99,7 +99,7 @@ export default {
         "They closed the harbor to international trade.",
         "They censured Boston for destroying valuable British property.",
         "They ordered that citizens of Pennsylvania contribute to relief for fellow colonists.",
-        ""
+        "They aided the process of unifying the colonists in defense of traditional rights."
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2024/context_5_6.png",
@@ -133,7 +133,7 @@ export default {
         "assigning the power of judicial review to the Supreme Court",
         "giving states the ability to check the powers of Congress",
         "amending the Constitution to eliminate the elastic clause",
-        ""
+        "adding a Bill of Rights to the Constitution"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2024/context_7_8.png",
@@ -167,7 +167,7 @@ export default {
         "The Supreme Court’s decisions may be reversed by a lower court.",
         "Amending the Constitution became the sole responsibility of the judicial branch.",
         "The power of the judicial branch was expanded.",
-        ""
+        "Nominations of Supreme Court Justices had to be approved by a majority vote of Congress."
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2024/context_9_10.png",
@@ -235,7 +235,7 @@ export default {
         "contained vague wording and could not be easily enforced",
         "established fines that were considered unreasonable",
         "denied individuals their right to trial if accused of violating the act",
-        ""
+        "exempted companies that lobbied members of Congress"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2024/context_13_14.png",
@@ -269,7 +269,7 @@ export default {
         "enacted quotas to limit immigration from select nations",
         "faced severe weather conditions",
         "encouraged industrialists to reduce the pay of foreign workers",
-        ""
+        "experienced a transformation in social and cultural life"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2024/context_15_16.png",
@@ -303,7 +303,7 @@ export default {
         "It was unconstitutional for a president to negotiate a treaty.",
         "There was fear of becoming involved in another European war.",
         "There was concern over communist control of international organizations.",
-        ""
+        "The Treaty of Versailles did not punish Germany enough."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2024/context_17_18.png",
@@ -338,7 +338,7 @@ export default {
         "the Federal Housing Administration and the Tennessee Valley Authority",
         "the Federal Deposit Insurance Corporation and the Public Works Program",
         "the Social Security Administration and the Fair Labor Standards Act",
-        ""
+        "the Lend-Lease Act and the National Industrial Recovery Act"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2024/context_19_20.png",
@@ -373,7 +373,7 @@ export default {
         "occupation of Eastern Europe by the Soviet Union",
         "creation of the United Nations",
         "isolationist sentiments in the United States",
-        ""
+        "independence movements throughout Africa"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2024/context_21_22.png",
@@ -407,7 +407,7 @@ export default {
         "President Harry Truman’s integration of the armed forces",
         "General Douglas MacArthur’s military strategy in Korea",
         "President Dwight D. Eisenhower’s support for the French in Indochina",
-        ""
+        "Senator Joseph McCarthy’s unproven accusations of treason"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2024/context_23_24.png",
@@ -441,7 +441,7 @@ export default {
         "passing the Civil Rights Act of 1964",
         "the Supreme Court decision in Plessy v. Ferguson",
         "establishing Jim Crow laws",
-        ""
+        "ending affirmative action programs"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2024/context_25_26.png",
@@ -475,7 +475,7 @@ export default {
         "it increased international travel",
         "it decreased militarization",
         "it threatened civil liberties",
-        "Answers to the Short-Essay Questions (29 and 30) and the Civic Literacy Essay Question (37) are to be written in the separate essay booklet. Part II SHORT-ESSAY QUESTIONS (SEQs) These Short-Essay Questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Short-Essay Question set consists of two documents. Some of these documents have been edited for the purposes of these questions. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. SEQ Set 1 (Question 29) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Identify means “to put a name to or to name.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Types of Relationships: Cause refers to “something that contributes to the occurrence of an event, the rise of an idea, or the bringing about of a development.” Effect refers to “what happens as a consequence (result, impact, outcome) of an event, an idea, or a development.” Similarity tells how “something is alike or the same as something else.” Difference tells how “something is not alike or not the same as something else.” Turning Point is “a major event, idea, or historical development that brings about significant change. It can be local, regional, national, or global.” SEQ Set 1 Directions (Question 29): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 DEAR EDITOR: Like all true Americans, my greatest desire at this time, this crucial point of our history, is a desire for a complete victory over the forces of evil, which threaten our existence today. Behind that desire is also a desire to serve, this, my country, in the most advantageous way. Most of our leaders are suggesting that we sacrifice every other ambition to the paramount one, victory. With this I agree; but I also wonder if another victory could not be achieved at the same time. . . . Being an American of dark complexion and some 26 years, these questions flash through my mind: “Should I sacrifice my life to live half American?” “Will things be better for the next generation in the peace to follow?” “Would it be demanding too much to demand full citizenship rights in exchange for the sacrificing of my life?” “Is the kind of America I know worth defending?” “Will America be a true and pure democracy after this war?” “Will colored Americans suffer still the indignities that have been heaped upon them in the past?”. . . . I suggest that while we keep defense and victory in the forefront that we don’t lose sight of our fight for true democracy at home. The “V for Victory” sign is being displayed prominently in all so-called democratic countries which are fighting for victory over aggression, slavery and tyranny. If this V sign means that to those now engaged in this great conflict then let colored Americans adopt the double VV for a double victory: The first V for victory over our enemies from without, the second V for victory over our enemies within. For surely those who perpetrate these ugly prejudices here are seeking to destroy our democratic form of government just as surely as the Axis forces. . . . In conclusion let me say that though these questions often permeate my mind, I love America and am willing to die for the America I know will someday become a reality. JAMES G. THOMPSON. Source: James G. Thompson, letter to the editor, Pittsburgh Courier, originally printed January 31, 1942; reprinted April 11, 1942 (adapted) Go on to Document 2 [ Document 2 . . . This Nation was founded by men and women who sought these shores that they might enjoy greater freedom and greater opportunity than they had known before. The founders of the United States proclaimed to the world the American belief that all men are created equal, and that governments are instituted to secure the inalienable rights with which all men are endowed. In the Declaration of Independence and the Constitution of the United States, they eloquently expressed the aspirations of all mankind for equality and freedom. . . . Today, the American people enjoy more freedom and opportunity than ever before. Never in our history has there been better reason to hope for the complete realization of the ideals of liberty and equality. . . . Unfortunately, there still are examples—flagrant examples—of discrimination which are utterly contrary to our ideals. Not all groups of our population are free from the fear of violence. Not all groups are free to live and work where they please or to improve their conditions of life by their own efforts. Not all groups enjoy the full privileges of citizenship and participation in the government under which they live. We cannot be satisfied until all our people have equal opportunities for jobs, for homes, for education, for health, and for political expression, and until all our people have equal protection under the law. . . . I recommend, therefore, that the Congress enact legislation at this session directed toward the following specific objectives: . . . 2. Strengthening existing civil rights statutes. 3. Providing Federal protection against lynching. 4. Protecting more adequately the right to vote. 5. Establishing a Fair Employment Practice Commission to prevent unfair discrimination in employment. . . . Source: President Harry Truman, “Special message to the Congress on Civil Rights,” February 2, 1948 SEQ Set 1 (Question 29) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • SEQ Set 2 (Question 30) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Analyze means “to examine a document and determine its elements and its relationships.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Reliability is determined by how accurate and useful the information found in a source is for a specific purpose. SEQ Set 2 Directions (Question 30): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 The following excerpt was written by Hinton Rowan Helper, the son of a North Carolina farmer. . . . In our opinion, an opinion which has been formed from data obtained by assiduous [careful] researches, and comparisons, from laborious investigation, logical reasoning, and earnest reflection, the causes which have impeded [slowed] the progress and prosperity of the South, which have dwindled our commerce, and other similar pursuits, into the most contemptible insignificance; sunk a large majority of our people in galling [distressing] poverty and ignorance, rendered a small minority conceited and tyrannical, and driven the rest away from their homes; entailed [imposed] upon us a humiliating dependence on the Free States; disgraced us in the recesses of our own souls, and brought us under reproach in the eyes of all civilized and enlightened nations—may all be traced to one common source, and there find solution in the hateful and horrible word, that was ever incorporated into the vocabulary of human economy—Slavery! . . . Source: Hinton Helper, The Impending Crisis of the South: How To Meet It, 1857 Go on to Document 2 [ Document 2 Selected Resources of the North and South, 1861 Resources North South Number (approximate) Percent of National Total Number (approximate) Percent of National Total Farmland 105,817,694 acres 65% 56,832,154 acres 35% Railroad Track 21,847 miles 71% 8,947 miles 29% Value of Manufactured Goods $1,794,417,000 92% $155,531,281 8% Factories 119,500 85% 20,631 15% Workers in Industry 1,198,000 92% 110,721 8% Population 22,340,000 (includes 432,720 enslaved persons) 63% 9,103,000 (includes 3,521,043 enslaved persons) 37% Source: James West Davidson et al., The American Nation, Prentice Hall, 2000; 1860 Census, U.S. Census Bureau (adapted) SEQ Set 2 (Question 30) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Part III CIVIC LITERACY ESSAY (Questions 31–37) This Civic Literacy Essay Question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purpose of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Historical Context: Individual Rights During World War I Throughout United States history, many constitutional and civic issues have been debated by Americans. These debates have resulted in efforts by individuals, groups, and governments to address these issues. These efforts have achieved varying degrees of success. One of these constitutional and civic issues is the restriction of individual rights during World War I. Task: Read and analyze the documents. Using information from the documents and your knowledge of United States history, answer the questions that follow each document in . Your answers to the questions will help you write the essay in which you will be asked to • Describe the historical circumstances surrounding this constitutional or civic issue • Explain efforts by individuals, groups, and/or governments to address this constitutional or civic issue • Discuss the extent to which the efforts were successful In developing your answers to Part III, be sure to keep these general definitions in mind: (a) describe means “to illustrate something in words or tell about it” (b) explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationships of” (c) discuss means “to make observations about something using facts, reasoning, and argument; to present in some detail” NAME __________________________________ SCHOOL ________________________________ Civic Literacy Essay Short-Answer Questions (31–36) Directions: Analyze the documents and answer the short-answer questions that follow each document in the space provided. Document 1a Before the declaration of war in 1917, the idea of sending U.S. troops to fight the Germans and save the British was not popular with the American people. However, once Congress declared war, there was considerable pressure to stifle [quiet] dissent about the war. Elihu Root, one of President Wilson’s advisers, said in early 1917, “We must have no criticism now.” Police surveillance increased, and Americans were encouraged to report their neighbors’ “disloyal” acts. Congress enacted the Espionage Act of 1917, which made acts of insubordination and disloyalty punishable by prison terms of up to twenty years. It was the first time since the Alien and Sedition Acts (1798) early in the nation’s history that criticism of government had been criminalized. Sponsors said that tolerating disloyal public statements might undermine efforts to draft and recruit young people into military service. More than 2,000 people were prosecuted under the act. One of them was Charles Schenck, general secretary of Philadelphia’s Socialist Party. In 1917 the party directed Schenck to prepare a leaflet that would be distributed to young men conscripted in the recently enacted military draft. Source: Tony Mauro, Illustrated Great Decisions of the Supreme Court, CQ Press, 2006 Document 1b Opposition to America’s wars was not new. Antiwar movements had emerged during the War of 1812, the war against Mexico (1846–48), and the 1898 war against Spain. But World War I saw the development of a much more consequential opposition, numbering in the millions, drawing on many sectors of society, and powerful enough to inspire a massive government crackdown that included thousands of arrests, the suppression of newspapers and organizations, and a tightly coordinated public information campaign that branded dissenters as enemy agents and dangerous subversives. World War I proved pivotal for German Americans, many of whom mobilized to promote American neutrality during the years 1914–1916 only to become targets of suspicion and hatred when the US entered the war in 1917. It was pivotal too for the Socialist Party, the Industrial Workers of the World, and other radical organizations that opposed American involvement. After 1917, radicals supplied much of the energy for the antiwar movement, and radical organizations paid dearly for their dissent. The government campaign to suppress antiwar opposition turned into a generalized red scare that continued into the 1920s. The American left was never the same. Source: Pacific Northwest Labor and Civil Rights Projects, University of Washington, 2009"
+        "it expanded immigration"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2024/context_27_28.png",

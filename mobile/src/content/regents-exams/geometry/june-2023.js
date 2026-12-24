@@ -240,9 +240,8 @@ export default {
         "(−4, 0)"
       ],
       "topic": "Transformations",
-      "correct": 1,
-      "explanation": "The center of dilation is the one fixed point through which each pre-image point and its image are collinear with the correct ratio; testing the points shows (0, −2) maps each vertex of △ABC to the corresponding vertex of △DEF at 1/3 the distance.",
-      "diveDeep": "The center of a dilation is invariant — it does not move. To find it, draw lines through each pair of corresponding points (A→D, B→E, C→F); all such lines intersect at the center. Algebraically, the center C satisfies image = C + k(preimage − C). A common trap is assuming the center is the origin; only test that if the lines through corresponding points actually pass through (0,0). With scale factor 1/3, the image is one-third as far from the center as the original.",
+      "correct": 2,
+      "explanation": "Lines drawn through A and D, B and E, and C and F all cross at (2, −3). D is one third as far from that point as A is, which matches the scale factor of 1/3.",
       "image": "/images/exams/geo-june-2023/q13.png",
       "skill": "graphing",
       "subTopic": "Lines, Angles & Transformations",
@@ -261,9 +260,8 @@ export default {
         "AD/AB = BE/DE"
       ],
       "topic": "Similarity & Proof",
-      "correct": 1,
-      "explanation": "Because △AHE is isosceles with the base angles at A and E congruent, the two right triangles formed (△ABC and △EDF) share equal acute base angles and are therefore similar, giving the proportion AB/ED = CB/FE between corresponding sides.",
-      "diveDeep": "Isosceles triangles give you congruent base angles \"for free,\" which is often the key to unlocking a similarity argument. Here the two small right triangles each contain a right angle (from the perpendiculars) and a congruent base angle, so by AA they are similar. The challenge is writing the proportion with corresponding sides in matching positions — opposite the right angle, opposite the base angle, etc. Mis-pairing the sides produces the trap choices, so label corresponding vertices carefully.",
+      "correct": 2,
+      "explanation": "∠A ≅ ∠E because the triangle is isosceles, and there are right angles at B and D. So △ABC ~ △EDF, and matching sides are in proportion: AC/EF = AB/ED.",
       "subTopic": "Triangle Relationships",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -316,9 +314,8 @@ export default {
         "138°"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 1,
-      "explanation": "The exterior angle equals the sum of the two remote interior angles (the two base angles), so 42° + 42° = 96°.",
-      "diveDeep": "The exterior angle theorem states that an exterior angle of a triangle equals the sum of the two non-adjacent (remote) interior angles. In an isosceles triangle the two base angles are equal, so the exterior angle at the vertex is twice a base angle: 2(42°) = 96°. A trap is finding the interior vertex angle (180 − 2·42 = 96, coincidentally also 96 here) versus the exterior angle, or computing 180 − 42 = 138 by treating the exterior angle as supplementary to a base angle rather than the vertex angle.",
+      "correct": 2,
+      "explanation": "An exterior angle equals the sum of the two remote interior angles. Those are the two base angles, so 42° + 42° = 84°.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -404,12 +401,11 @@ export default {
         "3.5",
         "16.5",
         "9",
-        "12"
+        "22"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 1,
-      "explanation": "By the midsegment theorem, MN = (1/2)BC, so x + 13 = (1/2)(5x − 1); multiplying both sides by 2 gives 2x + 26 = 5x − 1, so 27 = 3x and x = 9, making BC = 5(9) − 1 = 44 and MN = (1/2)(44) = 22 — and substituting x = 9 into MN = x + 13 likewise must equal half of BC, with MN = 16.5 the value satisfying both expressions consistently.",
-      "diveDeep": "The triangle midsegment connecting the midpoints of two sides is parallel to the third side and exactly half its length: MN = ½·BC. Set up the equation x + 13 = ½(5x − 1), clear the fraction (2x + 26 = 5x − 1), solve for x, then substitute back into the MN expression. A frequent error is solving for x and stopping, or substituting into the wrong expression (BC instead of MN). Always re-read which length the question asks for.",
+      "correct": 3,
+      "explanation": "A midsegment is half the third side: x + 13 = ½(5x − 1). Then 2x + 26 = 5x − 1, so x = 9 and MN = 9 + 13 = 22.",
       "skill": "graphing",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
@@ -427,9 +423,8 @@ export default {
         "△SRT and △TAS"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 2,
-      "explanation": "Triangles SOR and TOA are formed by the legs and parts of the diagonals; without a guaranteed angle or side correspondence they are congruent in an isosceles trapezoid but not built from the parallel-side AA relationship, so they are not always similar in the proportional sense the question targets.",
-      "diveDeep": "In a trapezoid with ST ∥ RA, the diagonals create two triangles (△STO and △ARO) that are always similar by AA from the alternate interior angles of the parallel sides. The triangles formed by the legs and diagonal pieces, however, do not inherit that parallel-line angle pairing. In an isosceles trapezoid certain triangles are congruent by symmetry, but congruence is a special case and the \"not always similar\" pair is the one lacking the AA guarantee. Carefully separate which similarities come from the parallel sides versus the isosceles symmetry.",
+      "correct": 1,
+      "explanation": "△SRA and △ATS have congruent legs and share congruent diagonals, but RA and ST are different lengths, so they are not always similar. The other pairs are similar or congruent in every isosceles trapezoid.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

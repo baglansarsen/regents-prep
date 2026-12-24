@@ -230,15 +230,14 @@ export default {
       "text": "The graph of f(x) is shown below. The domain of this function is",
       "choices": [
         "[0, 12]",
-        "0 ≤ x ≤ 12",
+        "0 < x ≤ 12",
         "[15, 45]",
-        "15 ≤ x ≤ 45"
+        "15 < x ≤ 45"
       ],
       "topic": "Functions & Relations",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg1-june-2025/q13.png",
-      "explanation": "The domain is the set of all x-values the graph covers; the graph spans from x = 15 to x = 45, written in interval notation as [15, 45].",
-      "diveDeep": "Domain refers to all possible input (x) values, while range refers to all output (y) values — students frequently swap them. Read the domain by looking at how far the graph extends left and right (its horizontal span). Interval notation uses square brackets [ ] for included endpoints and parentheses ( ) for excluded endpoints. Here both endpoints are part of the graph, so brackets are used: [15, 45].",
+      "explanation": "The domain is the set of x-values. The graph starts at x = 0 with an open circle, so 0 is not included, and ends at x = 12 with a closed circle, so 12 is included: 0 < x ≤ 12.",
       "skill": "graphing",
       "subTopic": "Domain & Range",
       "difficulty": 3,
@@ -345,10 +344,9 @@ export default {
         "A, B, C, and D"
       ],
       "topic": "Functions & Relations",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg1-june-2025/q19.png",
-      "explanation": "A graph represents a function if it passes the vertical line test; graphs A, B, and C each have at most one y-value per x-value, while D fails (a vertical line crosses it more than once).",
-      "diveDeep": "The vertical line test is the quickest way to identify a function from a graph: if any vertical line crosses the graph more than once, that x-value maps to multiple y-values, so it is NOT a function. Sideways parabolas, circles, and other relations fail this test. The definition of a function is that each input has exactly one output — graphs like A, B, and C satisfy this, while D does not.",
+      "explanation": "A graph is a function if no vertical line crosses it more than once. The parabola (A) and the horizontal line (B) pass. The vertical line (C) and the circle (D) fail.",
       "subTopic": "Interpreting Graphs",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."

@@ -520,9 +520,8 @@ export default {
         "7.90 eV"
       ],
       "topic": "Modern Physics",
-      "correct": 0,
-      "explanation": "From the Mercury energy level diagram in the Regents reference table, energy level g is −0.20 eV below the ionization level (0 eV). The minimum energy to ionize is 0.20 eV.",
-      "diveDeep": "Ionization requires removing the electron from the atom — bringing its energy from the current level to ≥ 0 eV (the ionization threshold). From the Regents Mercury energy-level table, level g is at approximately −0.20 eV, so ionization energy = 0.20 eV (the minimum photon energy needed). Levels a (ground) through j are listed. A common mistake is reading the energy of a transition instead of the energy to ionization. The deeper the energy level, the more energy is required to ionize. Mercury energy levels are on the Regents reference table.",
+      "correct": 2,
+      "explanation": "On the mercury energy level diagram, level g is at −2.48 eV. Ionizing the atom means raising the electron to 0 eV, which takes 2.48 eV.",
       "subTopic": "Quantum & Photons"
     },
     {
@@ -605,8 +604,7 @@ export default {
       "topic": "Kinematics",
       "correct": 2,
       "image": "/images/exams/phys-june-2019/q37.png",
-      "explanation": "Acceleration = slope of the velocity-time graph = Δv/Δt. Reading from the graph: slope = (40 − (−20))/(0 − ...wait, slope = Δv/Δt). From the graph the slope yields 10. m/s².",
-      "diveDeep": "On a velocity-time graph, acceleration = slope = Δv/Δt. The graph shows velocity ranging from about −20 m/s to +40 m/s over a time interval. Reading two clear points: Δv = 40 − (−20) = 60 m/s over Δt... the scale gives Δv/Δt = 10. m/s². Choice D (20 m/s²) would come from only reading the maximum velocity as the change. Always pick two well-separated points on the line and divide the vertical change (Δv) by the horizontal change (Δt) for acceleration. The sign of the slope indicates the direction of acceleration.",
+      "explanation": "Acceleration is the slope of a velocity-time graph. The line goes from −10. m/s at 0 s to 40. m/s at 5.0 s, so the slope is 50. m/s ÷ 5.0 s = 10. m/s².",
       "skill": "data",
       "subTopic": "Kinematics & Projectile Motion"
     },
@@ -683,7 +681,7 @@ export default {
       "number": 42,
       "part": "B-1",
       "type": "multiple-choice",
-      "text": "A 2.0-kilogram toy car moves at a constant speed of 3.0 meters per second counterclockwise in a circular path with a radius of 2.0 meters. At the instant shown in the diagram [car is at the south point of the circle], the centripetal force acting on the car is",
+      "text": "A 2.0-kilogram toy car moves at a constant speed of 3.0 meters per second counterclockwise in a circular path with a radius of 2.0 meters. At the instant shown in the diagram [car is at the east side of the circle], the centripetal force acting on the car is",
       "choices": [
         "4.5 N north",
         "4.5 N west",
@@ -691,10 +689,9 @@ export default {
         "9.0 N west"
       ],
       "topic": "Kinematics",
-      "correct": 2,
+      "correct": 3,
       "image": "/images/exams/phys-june-2019/q42.png",
-      "explanation": "F_c = mv²/r = (2.0)(3.0)²/2.0 = 9.0 N. At the south point of the circle, the center is to the north, so centripetal force points north.",
-      "diveDeep": "Centripetal force magnitude: F_c = mv²/r = (2.0 kg)(3.0 m/s)²/(2.0 m) = (2.0 × 9.0)/2.0 = 9.0 N. Direction: centripetal force always points toward the center of the circle. If the car is at the southernmost point of the circle, the center is directly north, so F_c = 9.0 N north. The car moves counterclockwise, but that determines the velocity direction (east at the south point), not the force direction. A common mistake is confusing velocity direction with centripetal force direction — they are always perpendicular.",
+      "explanation": "F = mv²/r = (2.0)(3.0)²/2.0 = 9.0 N. Centripetal force points toward the center. The car is at the east side of the circle, so the center is to the west.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {

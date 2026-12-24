@@ -14,7 +14,7 @@ export default {
         "the abolition of the slave trade",
         "the growing strength of Asian states",
         "the lack of seafaring technology",
-        ""
+        "the desire for markets and raw materials"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_1_1.png",
@@ -62,10 +62,10 @@ export default {
       "part": "I",
       "text": "Based on these passages, what is a primary similarity between the Mughal and Ottoman Empires?",
       "choices": [
-        "Social confl ict did not exist in either empire.",
+        "Social conflict did not exist in either empire.",
         "Each empire experienced a period of success.",
         "Each empire lasted less than a century.",
-        "Hinduism had little infl uence in the development of either empire."
+        "Hinduism had little influence in the development of either empire."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2022/context_4_5.png",
@@ -82,8 +82,8 @@ export default {
       "choices": [
         "Mughal leaders were ineffective; Ottoman society was too interconnected.",
         "Mughal society was too secular; policies of Ottoman sultans were inconsistent.",
-        "Religious diversity in the Mughal Empire was lacking; the Ottoman Empire never worked effi ciently.",
-        "Mughal society paid little attention to the government;"
+        "Religious diversity in the Mughal Empire was lacking; the Ottoman Empire never worked efficiently.",
+        "Mughal society paid little attention to the government; Ottoman social groups were too isolated."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2022/context_4_5.png",
@@ -96,7 +96,7 @@ export default {
     {
       "number": 6,
       "part": "I",
-      "text": "Which historical development was infl uenced by Wollstonecraft’s writing?",
+      "text": "Which historical development was influenced by Wollstonecraft’s writing?",
       "choices": [
         "the rise of British nationalism",
         "the Glorious Revolution",
@@ -116,7 +116,7 @@ export default {
       "text": "According to this document, what was a contributing factor to the famine in Ireland?",
       "choices": [
         "The British government exported much of the food produced in Ireland.",
-        "The British army drafted the young farmers of Ireland to fi ght overseas.",
+        "The British army drafted the young farmers of Ireland to fight overseas.",
         "British shipments of corn and potatoes were delayed due to poor weather.",
         "Landlords evicted English families out of their houses."
       ],
@@ -135,7 +135,7 @@ export default {
         "The Irish nationalist movement grew.",
         "The Irish farmers destroyed their crops.",
         "The Irish cut off diplomatic ties with the British government.",
-        ""
+        "The Irish were forced to work in British colonies by the millions."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2022/context_7_8.png",
@@ -170,7 +170,7 @@ export default {
         "Britain’s victory in the Opium War",
         "Russia’s defeat in the Russo-Japanese War",
         "the establishment of a separate port for Dutch traders",
-        ""
+        "the collapse of the Tokugawa Shogunate"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_9_10.png",
@@ -188,7 +188,7 @@ export default {
         "Working together will bring peace back to Europe.",
         "Germany is best positioned to revive peace in Europe.",
         "The nation of Italy was not guilty of any crimes in Europe.",
-        ""
+        "There is plenty of blame to go around for the death of peace in Europe."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_11_11.png",
@@ -202,10 +202,10 @@ export default {
       "part": "I",
       "text": "What was a major result of Germany’s decision to use the Schlieffen Plan in 1914?",
       "choices": [
-        "French and Germans engaged in ongoing fi ghting across trenches.",
+        "French and Germans engaged in ongoing fighting across trenches.",
         "British submarines came to the aid of Germans to defeat France.",
         "Serbia and Austria-Hungary attacked Germany and France.",
-        ""
+        "Russia applied diplomatic pressure to achieve a peace settlement between Germany and France."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2022/context_12_12.png",
@@ -240,13 +240,12 @@ export default {
         "Industrial modernization has been delayed by gender inequality in the workplace.",
         "Women should hold positions of leadership in business and government.",
         "Government and society must return to a reliance on Confucian values.",
-        ""
+        "Consumers should choose to purchase domestically manufactured goods."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_13_14.png",
       "context": "Base your answers to questions 13 and 14 on the passage below and on your knowledge of social studies.\\\\nDescription of the experiences of Deng Yingchao, a young Chinese\\\\nwoman during the protests of 1919\\\\n\\\\nWhen the May Fourth Movement took place in 1919, I was only sixteen years old, a student at\\\\nthe Tianjin Women’s Normal College. . . . On May 4, 1919, students in Beijing held a demonstration\\\\nasking the government to refuse to sign the Versailles Peace Treaty and to punish the traitors at\\\\nhome. In their indignation [displeasure], they burned the house at Zhaojialou and beat up Lu\\\\nZhongxiang, then Chinese envoy to Japan. The following day, when the news reached Tianjin, it\\\\naroused the indignation of students there who staged their own demonstration on May 7th. They\\\\nbegan by organizing such patriotic societies as the Tianjin Student Union, the Tianjin Women’s\\\\nPatriotic Society, and the Tianjin Association of National Salvation. We had no political theory to\\\\nguide us at that time, only our strong patriotic enthusiasm. In addition to the Beijing students’\\\\nrequests, we demanded, “Abrogate [reject] the Twenty-One Demands!” “Boycott Japanese\\\\nGoods!” and “Buy Chinese-made goods!” Furthermore, we emphatically refused to become slaves\\\\nto foreign powers!. . .\\\\nSource: Patricia Buckley Ebrey, Chinese Civilization: A Sourcebook, The Free Press",
-      "explanation": "The passage highlights Chinese students' demands to abrogate the Twenty-One Demands and reject foreign domination, supporting the claim that foreign imperialism provoked a surge in Chinese nationalism.",
-      "diveDeep": "The Twenty-One Demands were a set of coercive ultimatums sent by Japan to China in 1915 that would have greatly expanded Japanese control, provoking fierce domestic opposition. Wrong choices are incorrect because the passage focuses on national sovereignty and anti-imperialism rather than gender in industrial workplaces, corporate leadership, or Confucian values. Regents exams frequently test the geopolitical consequences of the Treaty of Versailles in East Asia, showing how the betrayal of China sparked the May Fourth Movement. The key takeaway is that imperialist aggression can act as a catalyst for political awakening and mobilization among a colonized population.",
+      "explanation": "The students were protesting foreign demands on China. Choosing goods made in China over imported ones was one way to show national pride and resist foreign economic control.",
       "topic": "Document & Source Analysis"
     },
     {
@@ -256,7 +255,7 @@ export default {
       "choices": [
         "British troops seized control of trains.",
         "India became a mandate of Great Britain.",
-        "Religious and ethnic confl ict increased along the borders.",
+        "Religious and ethnic conflict increased along the borders.",
         "Pakistan installed a communist regime."
       ],
       "correct": 2,
@@ -274,7 +273,7 @@ export default {
         "He provides examples of the hostility individual Indians showed toward British soldiers.",
         "He includes details that support the British government’s position regarding the division of British India.",
         "He reports that India requested the continued help of the British military.",
-        ""
+        "He gives an eyewitness account describing what he saw on Independence Day."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_15_16.png",
@@ -340,9 +339,9 @@ export default {
       "text": "Based on this passage, how did the 1979 Iranian Revolution affect the lives of women?",
       "choices": [
         "The legal age for marriage was raised to the age of 18.",
-        "Women were fi rst granted the right to run for parliament and help create laws.",
+        "Women were first granted the right to run for parliament and help create laws.",
         "The Family Protection Law allowed women to petition for divorce.",
-        ""
+        "Women’s legal rights became more limited with the dismantling of Family Courts."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_19_20.png",
@@ -359,7 +358,7 @@ export default {
         "lead mass protests in South Africa",
         "compete for political power in South Africa",
         "maintain discrimination in South Africa",
-        "end racial confl ict in South Africa"
+        "end racial conflict in South Africa"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2022/context_21_22.png",
@@ -371,12 +370,12 @@ export default {
     {
       "number": 22,
       "part": "I",
-      "text": "Which long-standing policy infl uenced the actions and words expressed in these passages by Nelson Mandela and F. W. de Klerk?",
+      "text": "Which long-standing policy influenced the actions and words expressed in these passages by Nelson Mandela and F. W. de Klerk?",
       "choices": [
         "tribal decision-making",
         "international cooperation",
         "apartheid",
-        ""
+        "non-aggression"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2022/context_21_22.png",
@@ -411,7 +410,7 @@ export default {
         "making terrorist attacks against civilians",
         "staging non-violent protests",
         "organizing a coup d’etat against the government",
-        ""
+        "boycotting international corporations"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2022/context_23_24.png",
@@ -426,7 +425,7 @@ export default {
       "part": "I",
       "text": "Which topic best supports the information presented in this passage?",
       "choices": [
-        "effectiveness of the United Nations in solving armed confl ict",
+        "effectiveness of the United Nations in solving armed conflict",
         "roles of women in solving socio-economic issues",
         "areas of the world that are most affected by food security issues",
         "negative impacts of urbanization on the environment"
@@ -455,7 +454,7 @@ export default {
       "part": "I",
       "text": "Which policy did Mikhail Gorbachev initiate during his presidency that contributed to the situation described in this excerpt?",
       "choices": [
-        "Russifi cation",
+        "Russification",
         "collectivization",
         "glasnost",
         "nuclear rearmament"
@@ -472,16 +471,15 @@ export default {
       "part": "I",
       "text": "What is the signifi cance of Mikhail Gorbachev’s speech?",
       "choices": [
-        "providing education programs for women",
-        "establishing alternative forms of energy to combat global warming",
-        "encouraging communities to promote traditional values and beliefs",
-        "decreasing the role of non-governmental organizations in providing economic assistance to countries in need"
+        "It led to a new nuclear arms race.",
+        "It signaled the end of the Cold War.",
+        "It predicted the eventual worldwide spread of communism.",
+        "It caused new countries to become part of the Soviet Union."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2022/context_27_28.png",
       "context": "Base your answers to questions 27 and 28 on the speech excerpt below and on your knowledge of social\\\\nstudies.\\\\nDear fellow countrymen, compatriots. Due to the situation which has evolved as a result of the\\\\nformation of the Commonwealth of Independent States, I hereby discontinue my activities at the\\\\npost of President of the Union of Soviet Socialist Republics.\\\\nI am making this decision on considerations of principle. I fi rmly came out in favor of the\\\\nindependence of nations and sovereignty for the republics. At the same time, I support the\\\\npreservation of the union state and the integrity of this country.\\\\nThe developments took a different course. The policy prevailed of dismembering this country and\\\\ndisuniting the state, which is something I cannot subscribe to. . . .\\\\nSource: Mikhail Gorbachev, “Farewell Address,” New York Times, December 26, 1991\\\\n\\\\n[16]\\\\nThis page left blank intentionally.\\\\n",
-      "explanation": "The farewell address of Gorbachev marks the dissolution of the Soviet Union and the end of the Cold War. In the context of modern global challenges, the transition away from the heavy-polluting Soviet industrial economy highlights the global shift toward establishing alternative forms of energy to combat global warming.",
-      "diveDeep": "Mikhail Gorbachev's resignation on December 25, 1991, officially dissolved the Soviet Union and ended the superpower rivalry of the Cold War. Other choices in this quiz item refer to distinct modern socio-economic goals, such as empowering women through education and preserving traditional values. Regents questions typically identify the end of the Cold War as a turning point that allowed the international community to refocus resources on global environmental challenges like climate change. The key takeaway is that the collapse of the Soviet Union marked the end of the bipolar Cold War era and ushered in a period of globalization where ecological and energy crises became primary international concerns.",
+      "explanation": "Gorbachev’s resignation speech in December 1991 came as the Soviet Union was breaking apart. With one superpower gone, the Cold War was over.",
       "topic": "Themes & Review"
     },
     {
@@ -528,7 +526,7 @@ export default {
       "number": 33,
       "part": "II",
       "type": "written",
-      "text": "Based on this excerpt, Similarity—tells how something is alike or the same as something else. Difference—tells how something is not alike or not the same as something else. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a similarity or a difference in Gandhi’s and Ho Chi Minh’s responses to European colonization. b) Explain the similarity or difference you identifi ed using evidence from both documents. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may refl ect the historical context of the time in which it was created. Directions: Read and analyze each of the fi ve documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and explain an enduring issue raised by this set of documents • Argue why the issue you selected is signifi cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Explain the issue using relevant evidence from at least three documents • Argue that this is a signifi cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show logical development or relationship of something. Argue— Document 1 During the mid nineteenth century, defeating cholera [a waterborne illness] was of paramount importance to those responsible for the metropolis. Between 1831 and 1866, four separate epidemics took over forty thousand Londoners lives. Little was known about the cause of the disease at the time, as it was generally considered to be linked to London’s foul air or miasma. The miasmatists* held sway until the truth about the cause of cholera, was conclusively proven by Robert Koch with his discovery of the cholera bacillus. This further scientifi c proof reinforced the theory put forward by Dr. John Snow that the disease was spread through ingesting soiled water, rather than inhaling foul air. Although the cause of cholera was a subject of debate, it was agreed that the polluted River Thames, where the people of London drew their drinking water from, was to blame. It was clear that something had to be done to address this issue, however, the disorganized state of local government within London prevented many schemes [plans] from coming to fruition [completion]. Local government was based around church parishes and the vested interests that held sway were rarely wise enough to see beyond the narrow interests of their local parish to the wider interests of London as a city itself. The Metropolitan Commission of Sewers Act 1848, pushed through by the health reformer Edwin Chadwick, tried in a limited way to instigate a London wide system of waste management. However it was never powerful or decisive enough to implement the changes that were necessary for a London wide programme of reform. By 1850, population growth and the inception of the water closet [indoor toilet], popularized by the Great Exhibition in 1851, resulted in ineffective and overfl owing household cesspools. Water closets were responsible for households producing nearly one hundred additional gallons of waste per day on average. In 1848, in order to eliminate this problem, the Metropolis Sewers Commission mandated cesspools and house drains be connected to sewers, which emptied, unfi ltered, in to the River Thames. This worsened the problem and affectively turned London’s main waterway in to an open sewer. . . . Source: Chad Hansen, “The Big Thames Clean Up,” Westminster City Archives online * miasmatists: Document 2 . . . Nothing, however, has precipitated [caused] the water crisis more than three decades of breakneck industrial growth. China’s economic boom has, in a ruthless symmetry, fueled an equal and opposite environmental collapse. In its race to become the world’s next superpower, China is not only draining its rivers and aquifers [underground water sources] with abandon; it is also polluting what’s left so irreversibly that the World Bank warns of “catastrophic consequences for future generations.”. . . The Yellow River’s epic journey across northern China is a prism through which to see the country’s unfolding water crisis. From the Tibetan nomads leaving their ancestral lands near the river’s source to the “cancer villages” languishing [suffering] in silence near the delta, the Mother River puts a human face on the costs of environmental destruction. But it also shows how this emergency is shocking the government—and a small cadre of environmental activists—into action. The fate of the Yellow River still hangs in the balance. . . . As an employee of Green Camel Bell, an environmental group in the western city of Lanzhou, Jiang [Lin, mother of the founder] is following up on a tip that the [paper] mill is dumping untreated chemical waste into a tributary of the Yellow River. There are hundreds of such factories around Lanzhou, a former Silk Road trading post that has morphed [changed] into a petrochemical hub. In 2006 three industrial spills here made the Yellow River run red. Another turned it white. This one is tainting the tributary a toxic shade of maroon. When Jiang gets back to the offi ce, the GPS data will be emailed to Beijing and uploaded onto a Web-based “pollution map” for the whole world to see. . . . Source: Brook Larmer, “Bitter Waters: Can China save the Yellow–its Mother River?” National Geographic Magazine online, May 2008 Document 3 Lyrics and Latrines Feliciano dos Santos, lead singer of the band Massuko, is an infl uential environmentalist who worked to provide clean water to the village of Niassa, Mozambique. . . . In 2000, Santos founded a nonprofi t organization called Estamos, with the mission of providing clean water throughout Niassa by installing water pumps plus low-cost, sustainable sanitation facilities. The project is succeeding. Villagers have installed thousands of “EcoSan” portable bathrooms. These facilities are brick-lined to keep bacteria from infi ltrating the groundwater supply. After six months of composting, the contents become fertilizer that farmers can safely use in their fi elds. For the fi rst time, Niassa has a rudimentary [basic] sanitation system. In addition, Santos is using music to teach people better hygiene, or the practice of keeping clean to prevent disease. One of Massukos’s greatest hits is called “Tissambe Manja,” meaning “Wash Our Hands.” “Clean water is a basic human right, yet so many people don’t have it,” says Santos. “I’m using my music to be the voice of people who have no voice.” Source: Andrew J. Milson, Global Issues: Health, National Geographic Learning, Cengage Learning, 2014 Document 4 Grabbing Water From Future Generations Suresh Ponnusami sat back on his porch by the road south of the Indian textile town of Tirupur. He was not rich, but for the owner of a two-acre farm in the backwoods of a developing country he was doing rather well. He had a TV, a car, and a maid to bring him drinks and ensure his traditional white Indian robes were freshly laundered every morning. The source of his wealth, he said, was a large water reservoir beside his house. And as we chatted, a tanker drew up on the road. The driver dropped a large pipe from his vehicle into the reservoir and began sucking up the contents. Ponnusami explained: “I no longer grow crops, I farm water. The tankers come about ten times a day. I don’t have to do anything except keep my reservoir full.” To do that, he had drilled boreholes deep into the rocks beneath his fi elds, and inserted pumps that brought water to the surface 24 hours a day. He sold every tanker load for about four dollars. “It’s a good living, and it’s risk-free,” he said. “While the water lasts.”. . . We are emptying these giant natural reservoirs far faster than the rains can refi ll them. The water tables are falling, the wells have to be dug ever deeper, and the pumps must be ever bigger. We are mining water now that should be the birthright of future generations. In India, the water is being taken for industry, for cities, and especially for agriculture. Once a country of widespread famine, India has seen an agricultural revolution in the past half century. India now produces enough food to feed all its people; the fact that many Indians still go hungry today is an economic and political puzzle, because the country exports rice. But that may not last. Researchers estimate that a quarter of India’s food is irrigated with underground water that nature is not replacing. The revolution is living on borrowed water and borrowed time. Who will feed India when the water runs out? Nobody knows how much water is buried beneath our feet. But we do know that the reserves are being emptied. The crisis is global and growing, but remains largely out of sight and out of mind. . . . Source: Fred Pearce, “Grabbing Water From Future Generations,” When the Rivers Run Dry, Beacon Press December, 2006 Document 5 Source: UN Water Day 2013 International Year of Y Water Cooperation, United Nations Water online (adapted) r * OPTIONAL PLANNING PAGE Enduring Issues Essay Planning Page You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your fi nal score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the explanation for this issue? 1 2 3 4 5 Has this issue signifi cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 26 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
+      "text": "Based on this excerpt, Similarity—tells how something is alike or the same as something else. Difference—tells how something is not alike or not the same as something else. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a similarity or a difference in Gandhi’s and Ho Chi Minh’s responses to European colonization. b) Explain the similarity or difference you identified using evidence from both documents. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Directions: Read and analyze each of the five documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and explain an enduring issue raised by this set of documents • Argue why the issue you selected is signifi cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Explain the issue using relevant evidence from at least three documents • Argue that this is a signifi cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show logical development or relationship of something. Argue— Document 1 During the mid nineteenth century, defeating cholera [a waterborne illness] was of paramount importance to those responsible for the metropolis. Between 1831 and 1866, four separate epidemics took over forty thousand Londoners lives. Little was known about the cause of the disease at the time, as it was generally considered to be linked to London’s foul air or miasma. The miasmatists* held sway until the truth about the cause of cholera, was conclusively proven by Robert Koch with his discovery of the cholera bacillus. This further scientific proof reinforced the theory put forward by Dr. John Snow that the disease was spread through ingesting soiled water, rather than inhaling foul air. Although the cause of cholera was a subject of debate, it was agreed that the polluted River Thames, where the people of London drew their drinking water from, was to blame. It was clear that something had to be done to address this issue, however, the disorganized state of local government within London prevented many schemes [plans] from coming to fruition [completion]. Local government was based around church parishes and the vested interests that held sway were rarely wise enough to see beyond the narrow interests of their local parish to the wider interests of London as a city itself. The Metropolitan Commission of Sewers Act 1848, pushed through by the health reformer Edwin Chadwick, tried in a limited way to instigate a London wide system of waste management. However it was never powerful or decisive enough to implement the changes that were necessary for a London wide programme of reform. By 1850, population growth and the inception of the water closet [indoor toilet], popularized by the Great Exhibition in 1851, resulted in ineffective and overflowing household cesspools. Water closets were responsible for households producing nearly one hundred additional gallons of waste per day on average. In 1848, in order to eliminate this problem, the Metropolis Sewers Commission mandated cesspools and house drains be connected to sewers, which emptied, unfiltered, in to the River Thames. This worsened the problem and affectively turned London’s main waterway in to an open sewer. . . . Source: Chad Hansen, “The Big Thames Clean Up,” Westminster City Archives online * miasmatists: Document 2 . . . Nothing, however, has precipitated [caused] the water crisis more than three decades of breakneck industrial growth. China’s economic boom has, in a ruthless symmetry, fueled an equal and opposite environmental collapse. In its race to become the world’s next superpower, China is not only draining its rivers and aquifers [underground water sources] with abandon; it is also polluting what’s left so irreversibly that the World Bank warns of “catastrophic consequences for future generations.”. . . The Yellow River’s epic journey across northern China is a prism through which to see the country’s unfolding water crisis. From the Tibetan nomads leaving their ancestral lands near the river’s source to the “cancer villages” languishing [suffering] in silence near the delta, the Mother River puts a human face on the costs of environmental destruction. But it also shows how this emergency is shocking the government—and a small cadre of environmental activists—into action. The fate of the Yellow River still hangs in the balance. . . . As an employee of Green Camel Bell, an environmental group in the western city of Lanzhou, Jiang [Lin, mother of the founder] is following up on a tip that the [paper] mill is dumping untreated chemical waste into a tributary of the Yellow River. There are hundreds of such factories around Lanzhou, a former Silk Road trading post that has morphed [changed] into a petrochemical hub. In 2006 three industrial spills here made the Yellow River run red. Another turned it white. This one is tainting the tributary a toxic shade of maroon. When Jiang gets back to the offi ce, the GPS data will be emailed to Beijing and uploaded onto a Web-based “pollution map” for the whole world to see. . . . Source: Brook Larmer, “Bitter Waters: Can China save the Yellow–its Mother River?” National Geographic Magazine online, May 2008 Document 3 Lyrics and Latrines Feliciano dos Santos, lead singer of the band Massuko, is an influential environmentalist who worked to provide clean water to the village of Niassa, Mozambique. . . . In 2000, Santos founded a nonprofit organization called Estamos, with the mission of providing clean water throughout Niassa by installing water pumps plus low-cost, sustainable sanitation facilities. The project is succeeding. Villagers have installed thousands of “EcoSan” portable bathrooms. These facilities are brick-lined to keep bacteria from infi ltrating the groundwater supply. After six months of composting, the contents become fertilizer that farmers can safely use in their fields. For the first time, Niassa has a rudimentary [basic] sanitation system. In addition, Santos is using music to teach people better hygiene, or the practice of keeping clean to prevent disease. One of Massukos’s greatest hits is called “Tissambe Manja,” meaning “Wash Our Hands.” “Clean water is a basic human right, yet so many people don’t have it,” says Santos. “I’m using my music to be the voice of people who have no voice.” Source: Andrew J. Milson, Global Issues: Health, National Geographic Learning, Cengage Learning, 2014 Document 4 Grabbing Water From Future Generations Suresh Ponnusami sat back on his porch by the road south of the Indian textile town of Tirupur. He was not rich, but for the owner of a two-acre farm in the backwoods of a developing country he was doing rather well. He had a TV, a car, and a maid to bring him drinks and ensure his traditional white Indian robes were freshly laundered every morning. The source of his wealth, he said, was a large water reservoir beside his house. And as we chatted, a tanker drew up on the road. The driver dropped a large pipe from his vehicle into the reservoir and began sucking up the contents. Ponnusami explained: “I no longer grow crops, I farm water. The tankers come about ten times a day. I don’t have to do anything except keep my reservoir full.” To do that, he had drilled boreholes deep into the rocks beneath his fields, and inserted pumps that brought water to the surface 24 hours a day. He sold every tanker load for about four dollars. “It’s a good living, and it’s risk-free,” he said. “While the water lasts.”. . . We are emptying these giant natural reservoirs far faster than the rains can refi ll them. The water tables are falling, the wells have to be dug ever deeper, and the pumps must be ever bigger. We are mining water now that should be the birthright of future generations. In India, the water is being taken for industry, for cities, and especially for agriculture. Once a country of widespread famine, India has seen an agricultural revolution in the past half century. India now produces enough food to feed all its people; the fact that many Indians still go hungry today is an economic and political puzzle, because the country exports rice. But that may not last. Researchers estimate that a quarter of India’s food is irrigated with underground water that nature is not replacing. The revolution is living on borrowed water and borrowed time. Who will feed India when the water runs out? Nobody knows how much water is buried beneath our feet. But we do know that the reserves are being emptied. The crisis is global and growing, but remains largely out of sight and out of mind. . . . Source: Fred Pearce, “Grabbing Water From Future Generations,” When the Rivers Run Dry, Beacon Press December, 2006 Document 5 Source: UN Water Day 2013 International Year of Y Water Cooperation, United Nations Water online (adapted) r * OPTIONAL PLANNING PAGE Enduring Issues Essay Planning Page You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your final score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the explanation for this issue? 1 2 3 4 5 Has this issue signifi cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 26 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
       "modelAnswer": null,
       "image": "/images/exams/global-history/june-2022/context_33_33.png",
       "context": "Base your answer to question 33 on Document 2 below and on your knowledge of social studies.\\\\nDocument 2\\\\nOn December 19, 1946, Ho Chi Minh appealed to the people of Vietnam. This appeal was the\\\\nresult of the failed cease-fi re with France and the lack of response by French offi cials to Ho\\\\nChi Minh’s appeals to negotiate.\\\\nWage Resistance War!\\\\nAn Appeal to the Vietnamese People\\\\nCompatriots throughout the country!\\\\nOut of love for peace we have made concessions [sacrifi ces]. But the more\\\\nconcessions we made, the further the French colonialists went because they\\\\nare resolved to invade our country once again. No! We would rather sacrifi ce\\\\neverything than lose our country, than return to slavery.\\\\nCompatriots! Rise up!\\\\nMen and women, old and young, regardless of creeds, political parties, or\\\\nnationalities, all the Vietnamese must stand up to fi ght the French colonialists to\\\\nsave the Fatherland. Those who have rifl es will use their rifl es. Those who have\\\\nswords will use their swords. Those who have no swords will use their spades,\\\\nhoes, and sticks. Everyone must endeavor to oppose the colonialists and save his\\\\ncountry.\\\\nSoldiers, self-defense guards, militiamen!\\\\nThe hour of national liberation has struck! We must sacrifi ce to our last drop of\\\\nblood to save our country. Whatever hardships we must endure, we are ready to\\\\nendure them. With the determination to sacrifi ce, victory will be ours!\\\\nLong live an independent and unifi ed Vietnam!\\\\nLong live the victorious resistance!\\\\nSource: Truong Nhu Tang, A Vietcong Memoir, Vintage Books, 1986",

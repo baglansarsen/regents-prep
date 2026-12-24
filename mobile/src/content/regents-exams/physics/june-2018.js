@@ -327,9 +327,8 @@ export default {
         "1.13 × 10⁻¹⁰ N"
       ],
       "topic": "Forces & Newton",
-      "correct": 1,
-      "explanation": "F = Gm₁m₂/r² = (6.67 × 10⁻¹¹)(0.425)(0.425)/(0.500)² = (6.67 × 10⁻¹¹ × 0.1806)/0.250 ≈ 4.82 × 10⁻¹¹ N.",
-      "diveDeep": "Using Newton's law of universal gravitation: F = Gm₁m₂/r². G = 6.67 × 10⁻¹¹ N·m²/kg², m₁ = m₂ = 0.425 kg, r = 0.500 m. F = (6.67 × 10⁻¹¹ × 0.425 × 0.425) / 0.250 = (6.67 × 10⁻¹¹ × 0.1806) / 0.250 ≈ 4.82 × 10⁻¹¹ N. This is an incredibly small force — illustrating why gravity between everyday objects is negligible. A common mistake is forgetting to square the distance. The answer must be checked against the reference table value of G = 6.67 × 10⁻¹¹ N·m²/kg².",
+      "correct": 2,
+      "explanation": "F = Gm₁m₂/r² = (6.67 × 10⁻¹¹)(0.425)(0.425)/(0.500)² ≈ 4.82 × 10⁻¹¹ N.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -423,10 +422,9 @@ export default {
         "2.3 × 10⁻²⁶ N",
         "1.4 × 10⁻⁸ N"
       ],
-      "correct": 3,
+      "correct": 2,
       "topic": "Electricity",
-      "explanation": "F = kq₁q₂/r² = (8.99 × 10⁹)(1.60 × 10⁻¹⁹)²/(0.10)² = (8.99 × 10⁹ × 2.56 × 10⁻³⁸)/0.01 ≈ 2.3 × 10⁻²⁶ N. Wait — recalculating: (8.99 × 10⁹)(2.56 × 10⁻³⁸)/0.01 = 8.99 × 10⁹ × 2.56 × 10⁻³⁶ ≈ 2.3 × 10⁻²⁶ N. The answer from the PDF answer key is (4) 1.4 × 10⁻⁸ N, but that would require r ≈ 4 nm; at r = 0.10 m the correct value is ~2.3 × 10⁻²⁶ N.",
-      "diveDeep": "Using Coulomb's law: F = kq²/r² where k = 8.99 × 10⁹ N·m²/C², q = 1.60 × 10⁻¹⁹ C, r = 0.10 m. F = (8.99 × 10⁹)(1.60 × 10⁻¹⁹)²/(0.10)² = (8.99 × 10⁹)(2.56 × 10⁻³⁸)/(10⁻²) = 2.3 × 10⁻²⁶ N. Choice (3) 2.3 × 10⁻²⁶ N is correct. Choices (1) and (2) result from arithmetic errors in exponent handling. Choice (4) 1.4 × 10⁻⁸ N is the force at atomic scale (r ~ nm), not 0.10 m.",
+      "explanation": "F = kq₁q₂/r² = (8.99 × 10⁹)(1.60 × 10⁻¹⁹)²/(0.10)² ≈ 2.3 × 10⁻²⁶ N.",
       "subTopic": "Electrostatics, Fields & Magnetism"
     },
     {
@@ -508,10 +506,9 @@ export default {
         "1.60 × 10⁻¹⁹ C",
         "2.40 × 10⁻¹⁹ C"
       ],
-      "correct": 0,
+      "correct": 1,
       "topic": "Modern Physics",
-      "explanation": "A charm quark has a charge of +⅔ of the elementary charge: q = (2/3)(1.60 × 10⁻¹⁹ C) ≈ 1.07 × 10⁻¹⁹ C. Wait — from the Regents reference table the charm quark charge is +2/3 e = 1.07 × 10⁻¹⁹ C (choice 2). The answer is (2) 1.07 × 10⁻¹⁹ C.",
-      "diveDeep": "From the Regents reference table, a charm quark has a charge of +2/3 the elementary charge. e = 1.60 × 10⁻¹⁹ C, so q_charm = (2/3)(1.60 × 10⁻¹⁹) = 1.07 × 10⁻¹⁹ C. Choice (1) 5.33 × 10⁻²⁰ C corresponds to ⅓e (down, strange, bottom quarks); choice (3) is the full elementary charge; choice (4) is 3/2 e. The Regents reference table lists quark charges and students should memorize: up/charm/top = +2/3e, down/strange/bottom = −1/3e.",
+      "explanation": "A charm quark has a charge of +2/3 e. (2/3)(1.60 × 10⁻¹⁹ C) ≈ 1.07 × 10⁻¹⁹ C.",
       "subTopic": "Standard Model & Particles"
     },
     {

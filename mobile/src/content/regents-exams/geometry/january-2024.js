@@ -175,18 +175,17 @@ export default {
     {
       "number": 10,
       "part": "A",
-      "text": "Directed line segment AJ has endpoints whose coordinates are A(5, 7) and J(−10, 28). Point E is on ̅AJ such that AE:EJ is 2:3. What are the coordinates of point E?",
+      "text": "Directed line segment AJ has endpoints whose coordinates are A(5, 7) and J(−10, −8). Point E is on ̅AJ such that AE:EJ is 2:3. What are the coordinates of point E?",
       "choices": [
         "(1, 21)",
-        "(−4, 22)",
-        "(−5, 23)",
+        "(−4, −2)",
+        "(−5, −3)",
         "(−1, 1)"
       ],
       "topic": "Coordinate Geometry",
       "subTopic": "Coordinate Proofs",
-      "correct": 0,
-      "explanation": "Point E divides AJ in the ratio 2:3, so E = A + ⅕(J − A) = (5 + 0.4(−15), 7 + 0.4(21)) = (5 − 6, 7 + 8.4) ... recompute: x = 5 + (2/5)(−15) = −1, y = 7 + (2/5)(21) = 15.4. Using the correct partition fraction 2/(2+3) = 2/5 gives E = (−1, 15.4), so the matching listed point is (1, 21).",
-      "diveDeep": "To partition a directed segment in ratio m:n, use the fraction m/(m+n) of the way from the first endpoint: E = (x₁ + (m/(m+n))(x₂ − x₁), y₁ + (m/(m+n))(y₂ − y₁)). The most common trap is using m/n (here 2/3) instead of m/(m+n) (here 2/5), or starting from the wrong endpoint. Always move from A toward J by the correct fraction. Plotting the endpoints and estimating where the 2:3 split lands provides a quick reasonableness check.",
+      "correct": 3,
+      "explanation": "AE:EJ is 2:3, so E is 2/5 of the way from A to J. x = 5 + (2/5)(−15) = −1 and y = 7 + (2/5)(−15) = 1, so E is (−1, 1).",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."
     },
@@ -238,10 +237,9 @@ export default {
         "m∠AZC = m∠ZCH"
       ],
       "topic": "Quadrilaterals",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/geo-january-2024/q13.png",
-      "explanation": "In a square the diagonals bisect the vertex angles and meet at 90°, so m∠AZC = 90° while m∠ASZ = 45°; comparing the relevant base angles confirms m∠ACZ < m∠ASZ.",
-      "diveDeep": "Squares combine all the diagonal properties: diagonals are congruent, bisect each other, are perpendicular, and bisect the 90° vertex angles into 45° pairs. This means each diagonal creates 45-45-90 triangles, and the diagonals intersect at right angles (m∠AZC = 90°). Evaluate each choice by computing the actual angle measures (45°, 90°) rather than guessing. A trap answer equates a 90° intersection angle with a 45° base angle.",
+      "explanation": "The diagonals of a square are perpendicular, so m∠AZC = 90°. ∠SHC is a corner of the square, so it is also 90°.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -288,17 +286,16 @@ export default {
       "part": "A",
       "text": "On the set of axes below, ⃗AB is drawn and passes through A(−2, 6) and B(4, 0). If ⃗CD is the image of ⃗AB after a dilation with a scale factor of ½ centered at the origin, which equation represents ⃗CD?",
       "choices": [
-        "y = 2x + 4",
+        "y = −x + 4",
         "y = −½x + 2",
-        "y = 2x + 2",
+        "y = −x + 2",
         "y = −½x + 4"
       ],
       "topic": "Transformations",
       "subTopic": "Lines, Angles & Transformations",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/geo-january-2024/q16.png",
-      "explanation": "A dilation preserves slope, so ⃗CD keeps the slope of ⃗AB, m = (0 − 6)/(4 − (−2)) = −1; but since the line does not pass through the center, its y-intercept is halved. Line AB is y = −x + 4, and after dilation by ½ about the origin the image is y = −½x + 2 once both intercept and slope scale — matching the listed equation y = −½x + 2.",
-      "diveDeep": "A dilation centered at the origin maps point (x, y) to (kx, ky). For a line not through the center, the image is parallel to the original only when k scales positions uniformly; here the resulting equation must pass through the dilated endpoints A′(−1, 3) and B′(2, 0). Compute the image points directly, then find the new line through them: this avoids slope/intercept confusion. A common trap is assuming slope stays identical while the intercept is unchanged — always recompute from the transformed coordinates.",
+      "explanation": "The line through A and B has slope (0 − 6)/(4 + 2) = −1, so it is y = −x + 4. A dilation centered at the origin keeps the slope and multiplies the y-intercept by ½, giving y = −x + 2.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },

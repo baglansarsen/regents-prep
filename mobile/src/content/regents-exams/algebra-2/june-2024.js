@@ -252,17 +252,16 @@ export default {
     {
       "number": 14,
       "part": "A",
-      "text": "Which statements must be true about the polynomial function k(x) = 2x³ − 11x² − 12x + 9? I. (x − 3) is a factor of k(x). II. k(0) = 9. III. k(x) divided by (x − 1) has a remainder of 5.",
+      "text": "Which statements must be true about the polynomial function k(x) = −2x³ − 11x² − 12x + 9? I. (x − 3) is a factor of k(x). II. k(0) = 9. III. k(x) divided by (x + 2) has a remainder of 5.",
       "choices": [
         "II, only",
         "II and III",
         "I and II",
         "I, II, and III"
       ],
-      "correct": 0,
+      "correct": 1,
       "topic": "Polynomial Functions",
-      "explanation": "k(0) = 9 (statement II) is true; k(3) ≠ 0 so (x − 3) is not a factor, and k(1) = −12 ≠ 5, so only II holds.",
-      "diveDeep": "The Remainder Theorem says dividing k(x) by (x − a) leaves a remainder of k(a), and the Factor Theorem says (x − a) is a factor exactly when k(a) = 0. Evaluate each claim by substitution: k(0) = 9 confirms II instantly (it is just the constant term). For I, k(3) = 54 − 99 − 36 + 9 = −72 ≠ 0, so (x − 3) is not a factor. For III, k(1) = 2 − 11 − 12 + 9 = −12, not 5. Substituting the right value is faster and less error-prone than long division.",
+      "explanation": "k(0) = 9, so II is true. k(−2) = 16 − 44 + 24 + 9 = 5, so dividing by x + 2 leaves a remainder of 5 and III is true. k(3) = −180, not 0, so x − 3 is not a factor.",
       "skill": "procedure",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
@@ -421,14 +420,13 @@ export default {
       "text": "The parabola with equation 12(y + 1) = (x − 4)² has",
       "choices": [
         "a vertex at (4, 2)",
-        "a focus at (4, 2)",
+        "a focus at (4, −1)",
         "a directrix y = −4",
         "four units between the focus and vertex"
       ],
-      "correct": 1,
+      "correct": 2,
       "topic": "Conic Sections",
-      "explanation": "In form (x − 4)² = 12(y + 1), vertex is (4, −1) and 4p = 12 so p = 3; the focus is 3 units above the vertex at (4, 2).",
-      "diveDeep": "Rewrite the parabola in standard form (x − h)² = 4p(y − k) to read off the vertex (h, k) and the focal distance p, where 4p is the coefficient of the (y − k) term. Here vertex (4, −1) and 4p = 12 give p = 3, placing the focus at (4, −1 + 3) = (4, 2) and the directrix at y = −1 − 3 = −4. The trap is misreading the vertex sign from (y + 1) or confusing 4p with p. The distance from vertex to focus is p = 3, not 4.",
+      "explanation": "The vertex is (4, −1) and 4p = 12, so p = 3. The directrix is 3 units below the vertex: y = −1 − 3 = −4. The focus is 3 units above it, at (4, 2).",
       "subTopic": "Polynomial Graphs, Zeros & Conics",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -440,13 +438,12 @@ export default {
       "choices": [
         "10.989",
         "163.5",
-        "293.4",
-        "−93.609"
+        "33.417",
+        "293.609"
       ],
-      "correct": 2,
+      "correct": 3,
       "topic": "Sequences & Series",
-      "explanation": "This is a geometric series with a₁ = 10, r = 1.09, n = 15; Sₙ = 10(1 − 1.09¹⁵)/(1 − 1.09) ≈ 293.4 miles.",
-      "diveDeep": "The total of repeated percentage-growth quantities is a geometric series, summed with Sₙ = a₁(1 − rⁿ)/(1 − r). Increasing by 9% sets the common ratio r = 1.09, the first term a₁ = 10, and n = 15 terms. The trap is computing only the 15th term (about 32.6 miles) instead of the cumulative sum, or using arithmetic-series logic. Identify whether the question asks for a single term or a running total before choosing the formula.",
+      "explanation": "This is a geometric series with a₁ = 10, r = 1.09, and n = 15: S₁₅ = 10(1 − 1.09¹⁵)/(1 − 1.09) ≈ 293.609 miles.",
       "subTopic": "Sequences",
       "difficulty": 2,
       "difficultyRationale": "Basic sequence parameter determination."

@@ -317,9 +317,8 @@ export default {
         "4.3"
       ],
       "topic": "Exponential & Logarithmic",
-      "correct": 1,
-      "explanation": "Graphing y = 2log(x) and y = (x − 2)³ − 4 and finding their intersection gives x ≈ 3.9.",
-      "diveDeep": "When an equation mixes a logarithmic and a polynomial expression, there is no clean algebraic solution, so use a graphing calculator to find where the two curves intersect. Enter each side as a separate function and use the intersect feature, reading the x-coordinate to the requested precision. Estimating by plugging answer choices back in can confirm the result. The pitfall is reporting the y-value of the intersection instead of the x-value.",
+      "correct": 2,
+      "explanation": "Graph y = 2log(x) and y = (x − 2)³ − 4 and find where they meet. At x ≈ 3.7 both functions are close to 1.1, so 3.7 is the solution to the nearest tenth.",
       "subTopic": "Exponential Models",
       "difficulty": 3,
       "difficultyRationale": "Standard logarithmic equation solving.",

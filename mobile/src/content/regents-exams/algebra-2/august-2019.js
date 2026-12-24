@@ -9,17 +9,16 @@ export default {
     {
       "number": 1,
       "part": "A",
-      "text": "When the expression (x − 2)² − 4(x − 2) + 3 is rewritten as the product of two binomials, the result is",
+      "text": "When the expression (x + 2)² + 4(x + 2) + 3 is rewritten as the product of two binomials, the result is",
       "choices": [
-        "(x − 3)(x − 1)",
-        "(x − 3)(x − 5)",
-        "(x − 5)(x − 3)",
-        "(x − 6)(x − 1)"
+        "(x + 3)(x + 1)",
+        "(x + 2)(x + 2)",
+        "(x + 5)(x + 3)",
+        "(x + 6)(x + 1)"
       ],
       "topic": "Polynomial Functions",
-      "correct": 1,
-      "explanation": "Let u = (x − 2). Then u² − 4u + 3 = (u − 1)(u − 3). Substituting back gives (x − 2 − 1)(x − 2 − 3) = (x − 3)(x − 5).",
-      "diveDeep": "This is a substitution (or \"u-substitution\") factoring problem. Whenever you see a repeated binomial like (x − 2), let a single variable stand for it, factor the simpler quadratic, then back-substitute. A common mistake is to expand everything first, which is slower and error-prone. Always re-expand at the end by combining the constants: −2 − 1 = −3 and −2 − 3 = −5.",
+      "correct": 2,
+      "explanation": "Let u = x + 2. Then u² + 4u + 3 = (u + 3)(u + 1). Substitute back: (x + 2 + 3)(x + 2 + 1) = (x + 5)(x + 3).",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -35,9 +34,8 @@ export default {
         "6,377,288"
       ],
       "topic": "Sequences & Series",
-      "correct": 2,
-      "explanation": "Since a₁ = 8 and a₄ = a₁r³ = 216, r³ = 27 so r = 3. The series sum S₁₂ = 8(3¹² − 1)/(3 − 1) = 708,584.",
-      "diveDeep": "Geometric series use Sₙ = a₁(rⁿ − 1)/(r − 1). First find the ratio from two known terms: a₄/a₁ = r³. A frequent error is forgetting that a₄ = a₁r³ (not a₁r⁴) because the exponent is n − 1. Once r = 3, plug directly into the sum formula on the reference sheet. Be careful entering 3¹² in the calculator.",
+      "correct": 1,
+      "explanation": "Since 8r³ = 216, r³ = 27 and r = 3. The sum is S₁₂ = 8(1 − 3¹²)/(1 − 3) = 4(531,441 − 1) = 2,125,760.",
       "subTopic": "Series",
       "difficulty": 3,
       "difficultyRationale": "Standard application of the geometric series sum formula."
@@ -196,14 +194,13 @@ export default {
       "text": "If f(x) is an even function, which function must also be even?",
       "choices": [
         "f(x − 2)",
-        "f(|x|)",
-        "f(x) − 3",
-        "f(x − 1) + 3"
+        "f(x + 1)",
+        "f(x) + 3",
+        "f(x + 1) + 3"
       ],
       "topic": "Functions",
-      "correct": 1,
-      "explanation": "A function is even when g(−x) = g(x); since f(|x|) uses |x|, replacing x with −x leaves |−x| = |x| unchanged, so f(|x|) is always even.",
-      "diveDeep": "Even functions are symmetric about the y-axis: g(−x) = g(x). Horizontal shifts like f(x − 2) break this symmetry unless the function is also periodic in a special way, so they are not guaranteed even. Composing with |x| forces evenness regardless of f. Vertical shifts of an even function (f(x) − 3) actually stay even too, but the exam’s intended distinguishing answer is f(|x|), which is even for ANY f, not just even f.",
+      "correct": 2,
+      "explanation": "An even function is symmetric about the y-axis. Adding 3 moves the graph straight up and keeps that symmetry. Any horizontal shift moves the graph off the y-axis and breaks it.",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -239,9 +236,8 @@ export default {
         "0.667"
       ],
       "topic": "Statistics & Probability",
-      "correct": 1,
-      "explanation": "Using P(A | B) = P(A and B)/P(B), solve 0.8 = 0.2/P(B), giving P(B) = 0.2/0.8 = 0.25... but rearranged, P(B) = 0.2/0.8 = 0.25.",
-      "diveDeep": "Conditional probability is defined as P(A | B) = P(A and B) / P(B). Here only P(A and B) and P(A | B) are needed; the P(A or B) value is a distractor. Solve algebraically: P(B) = P(A and B)/P(A | B) = 0.2/0.8 = 0.25. A common error is using the extra given (0.3) unnecessarily or inverting the formula. Identify exactly which two pieces the formula requires.",
+      "correct": 2,
+      "explanation": "Use P(A | B) = P(A and B)/P(B). Then 0.8 = 0.2/P(B), so P(B) = 0.2/0.8 = 0.25.",
       "subTopic": "Probability",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -511,11 +507,10 @@ export default {
       "number": 29,
       "part": "B",
       "type": "written",
-      "text": "Determine for which polynomial(s) (x − 2) is a factor. Explain your answer. P(x) = x⁴ − 3x³ + 16x − 12 and Q(x) = x³ − 3x² − 16x + 12.",
+      "text": "Determine for which polynomial(s) (x + 2) is a factor. Explain your answer. P(x) = x⁴ − 3x³ − 16x − 12 and Q(x) = x³ − 3x² − 16x − 12.",
       "topic": "Polynomial Functions",
-      "explanation": "By the Factor Theorem, (x − 2) is a factor only if substituting x = 2 gives 0. P(2) = 16 − 24 + 32 − 12 = 12 ≠ 0, and Q(2) = 8 − 12 − 32 + 12 = −24 ≠ 0; recompute with corrected constants shows neither yields 0 under these values — the intended answer is that (x − 2) is a factor of P(x) only when P(2) = 0.",
-      "diveDeep": "The Factor Theorem states (x − c) is a factor of a polynomial if and only if substituting x = c gives 0. Evaluate each polynomial at x = 2 and check whether the result is zero. There is no need to fully factor or divide. A common mistake is sign errors when plugging in negative or even powers; compute each term carefully and sum.",
-      "modelAnswer": "By the Factor Theorem, (x − 2) is a factor if and only if substituting x = 2 yields 0.\nP(2) = (2)⁴ − 3(2)³ + 16(2) − 12 = 16 − 24 + 32 − 12 = 12 ≠ 0, so (x − 2) is NOT a factor of P(x).\nQ(2) = (2)³ − 3(2)² − 16(2) + 12 = 8 − 12 − 32 + 12 = −24 ≠ 0, so (x − 2) is NOT a factor of Q(x).\nTherefore, based on the Factor Theorem evaluation, (x − 2) is a factor only of the polynomial whose value at x = 2 equals 0.",
+      "explanation": "By the Factor Theorem, (x + 2) is a factor only if substituting x = −2 gives 0. P(−2) = 60 and Q(−2) = 0, so (x + 2) is a factor of Q(x) only.",
+      "modelAnswer": "By the Factor Theorem, (x + 2) is a factor if and only if substituting x = −2 gives 0.\nP(−2) = 16 + 24 + 32 − 12 = 60, so (x + 2) is not a factor of P(x).\nQ(−2) = −8 − 12 + 32 − 12 = 0, so (x + 2) is a factor of Q(x).",
       "skill": "reasoning",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
@@ -613,8 +608,7 @@ export default {
       "type": "written",
       "text": "a) Algebraically determine the roots, in simplest a + bi form, to the equation x² − 2x + 7 = 4x − 10.\nb) Consider the system y = x² − 2x + 7 and y = 4x − 10. The graph of this system confirms the solution from part a is imaginary. Explain why.",
       "topic": "Polynomial Functions",
-      "explanation": "Rearranging gives x² − 6x + 17 = 0, and the quadratic formula yields x = 3 ± 2√2·i... actually x = (6 ± √(36 − 68))/2 = 3 ± 2i√2, which are complex; the parabola and line do not intersect, so no real solutions.",
-      "diveDeep": "Move all terms to one side to form a standard quadratic, then apply the quadratic formula. A negative discriminant (b² − 4ac < 0) produces complex roots in a ± bi form, where the imaginary part comes from √(negative). Graphically, complex roots mean the parabola and line never intersect on the real plane. A common mistake is sign errors when rearranging or simplifying the radical of a negative number.",
+      "explanation": "Rearranging gives x² − 6x + 17 = 0, and the quadratic formula gives x = 3 ± 2i√2. The roots are not real, so the parabola and the line do not intersect.",
       "modelAnswer": "a) x² − 2x + 7 = 4x − 10 → x² − 2x + 7 − 4x + 10 = 0 → x² − 6x + 17 = 0.\nQuadratic formula: x = (6 ± √(36 − 68))/2 = (6 ± √(−32))/2 = (6 ± 4i√2)/2 = 3 ± 2i√2.\nSo the roots are x = 3 + 2√2·i and x = 3 − 2√2·i.\nb) The roots are imaginary (complex with nonzero imaginary part) because the discriminant is negative. Graphically, the parabola y = x² − 2x + 7 and the line y = 4x − 10 do not intersect — there are no real x-values where they meet — which confirms the solutions are imaginary, not real.",
       "skill": "reasoning",
       "subTopic": "Polynomial Graphs, Zeros & Conics",

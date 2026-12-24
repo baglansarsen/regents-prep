@@ -93,9 +93,8 @@ export default {
       number: 11, part: 'A',
       text: 'An amoeba, a one-celled organism, can move, ingest, and transport materials within the cell, because it has',
       choices: ['organs', 'tissues', 'organelles', 'systems'],
-      topic: 'Cell Biology', correct: 1,
-      explanation: 'Wait — the correct answer index is 2 (organelles); organelles are specialized structures within a cell that carry out specific functions, analogous to organs in multicellular organisms.',
-      diveDeep: 'Organelles like the mitochondria (energy production), vacuoles (storage and digestion), the nucleus (genetic control), and the cell membrane (movement/transport) allow a single cell to perform all life functions. Tissues and organs are structures found only in multicellular organisms; they are composed of many cells working together. Organ systems are also exclusive to multicellular organisms. The concept that organelles are to cells what organs are to bodies — a hierarchy of organization — is a foundational LE biology concept tested frequently.'
+      topic: 'Cell Biology', correct: 2,
+      explanation: 'An amoeba is a single cell, so it has no tissues, organs, or systems. Organelles, such as vacuoles and mitochondria, do these jobs inside the cell.'
     },
     {
       number: 12, part: 'A',

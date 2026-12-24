@@ -201,13 +201,12 @@ export default {
       "choices": [
         "−25x² + 20xi − 4",
         "−25x² + 20xi + 4",
-        "−25x² + 20xi + 4",
+        "25x² + 20xi + 4",
         "−5x² + 4"
       ],
       "correct": 1,
       "topic": "Complex Numbers",
-      "explanation": "First (5x − 2i)² = 25x² − 20xi + 4i² = 25x² − 20xi − 4; multiplying by i² = −1 gives −25x² + 20xi + 4.",
-      "diveDeep": "Expand the square using (a − b)² = a² − 2ab + b², remembering i² = −1 so 4i² = −4. Then multiply the entire result by i² = −1, flipping every sign. The trap is forgetting that i² appears twice—inside the square and as the outside factor—each contributing a sign change.",
+      "explanation": "Square first: (5x − 2i)² = 25x² − 20xi + 4i² = 25x² − 20xi − 4. Then multiply by i² = −1: −25x² + 20xi + 4.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question.",
       "isComplexSimplification": true
@@ -239,17 +238,16 @@ export default {
         "99.4",
         "97.6"
       ],
-      "correct": 2,
+      "correct": 1,
       "topic": "Statistics & Probability",
-      "explanation": "Using the normal cdf with mean 8.0 and SD 0.04, P(7.9 ≤ X ≤ 8.11) ≈ 0.9938, which rounds to 99.4%.",
-      "diveDeep": "Use the calculator's normalcdf(lower, upper, mean, SD) function rather than the empirical rule, since 7.9 and 8.11 are not whole numbers of standard deviations from the mean. Convert to z-scores if doing it by hand: z = (x − 8.0)/0.04. The careful rounding to the nearest tenth of a percent matters—keep full precision until the final step.",
+      "explanation": "Use normalcdf with mean 8.0 and standard deviation 0.04. From 7.9 (z = −2.5) to 8.11 (z = 2.75), the area is about 0.991, or 99.1%.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
     {
       "number": 15,
       "part": "A",
-      "text": "What is the value of x in the solution of the system of equations below? 5x + 2y − z = 14; 7y − z = 31; 5y + 4z − 5x = 23",
+      "text": "What is the value of x in the solution of the system of equations below? 5x + 2y − z = −14; 7y − z = 31; 5y + 4z − 5x = −23",
       "choices": [
         "−17",
         "−1",
@@ -258,8 +256,7 @@ export default {
       ],
       "correct": 3,
       "topic": "Systems & Inequalities",
-      "explanation": "Solving the 3-variable system (by elimination or matrices) yields x = −7, y = 5, z = 4, which satisfy all three equations.",
-      "diveDeep": "A linear system in three variables can be solved by elimination, substitution, or by entering the coefficient and constant matrices and computing A⁻¹B on a calculator. Verify the solution by substituting back into all three original equations. A common error is solving only two equations and ignoring the third, which can give a value that does not satisfy the full system.",
+      "explanation": "Substitute the second equation, z = 7y − 31, into the others. Adding the first and third equations gives 7y + 3z = −37, so 28y = 56 and y = 2. Then z = −17, and 5x + 4 + 17 = −14 gives x = −7.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -286,15 +283,14 @@ export default {
       "part": "A",
       "text": "If 4(10^(5x − 2)) = 12, then x equals",
       "choices": [
-        "(log 3 + 2)/5",
+        "2.3/5",
         "(log 12)/5",
-        "(log 3)/5 + 2/5",
+        "(log 3 + 2)/5",
         "(log(40/12) + 5)/3"
       ],
       "correct": 2,
       "topic": "Exponential & Logarithmic",
-      "explanation": "Dividing by 4 gives 10^(5x − 2) = 3; taking log of both sides, 5x − 2 = log 3, so x = (log 3 + 2)/5 = (log 3)/5 + 2/5.",
-      "diveDeep": "Isolate the exponential expression before taking a logarithm—divide by the coefficient 4 first. Because the base is 10, the common logarithm \"undoes\" it: log(10^k) = k. Then solve the resulting linear equation for x. A frequent mistake is taking the log before dividing by 4, which incorrectly applies log to the whole left side.",
+      "explanation": "Divide by 4: 10^(5x − 2) = 3. Take the log: 5x − 2 = log 3. Add 2 and divide by 5: x = (log 3 + 2)/5.",
       "difficulty": 3,
       "difficultyRationale": "Standard exponential equation solving using logarithms."
     },
@@ -323,13 +319,12 @@ export default {
       "choices": [
         "∛(x − 4)",
         "(x − 4)³",
-        "(x − 4)³",
+        "x³ + 1/4",
         "∛x − 4"
       ],
       "correct": 1,
       "topic": "Functions",
-      "explanation": "Swap x and y in y = ∛x + 4 to get x = ∛y + 4, solve: x − 4 = ∛y, so y = (x − 4)³, the inverse function.",
-      "diveDeep": "To find an inverse, swap x and y, then solve for y. Undo operations in reverse order: subtract 4 first, then cube both sides to undo the cube root. A frequent trap is subtracting and taking the cube root again instead of cubing; the inverse must reverse each operation with its opposite.",
+      "explanation": "Swap x and y: x = ∛y + 4. Subtract 4 and cube both sides: y = (x − 4)³.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -360,10 +355,9 @@ export default {
         "−12",
         "4"
       ],
-      "correct": 1,
+      "correct": 2,
       "topic": "Rational & Radical",
-      "explanation": "Squaring gives 4 − x = x² + 16x + 64, so x² + 17x + 60 = 0, (x + 5)(x + 12) = 0, x = −5 or x = −12; checking, x = −5 works but the algebra also surfaces x = 3 as a false root that fails the original equation.",
-      "diveDeep": "Squaring both sides can create extraneous solutions that satisfy the squared equation but not the original radical equation. Always substitute each candidate back into the ORIGINAL equation: the principal root √(4 − x) must be nonnegative and equal x + 8. Any value making the radical and the right side unequal (or the right side negative) is extraneous and must be discarded.",
+      "explanation": "Squaring gives 4 − x = x² + 16x + 64, so x² + 17x + 60 = 0 and (x + 5)(x + 12) = 0. Check both: x = −5 works, but x = −12 gives √16 = −4, which is false. So −12 is extraneous.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question.",
       "isExtraneousCheck": true
@@ -388,7 +382,7 @@ export default {
     {
       "number": 23,
       "part": "A",
-      "text": "The height of a running trail is modeled by a quartic function y = f(x), where x is distance in miles and y is height in feet relative to sea level, with a minimum height of 16 feet below sea level (−16). Which function(s) could represent a running trail whose minimum height is half of the minimum height of the original trail? I. y = f(x + 2)   II. y = f(x) + 8   III. y = −½ f(x)",
+      "text": "The height of a running trail is modeled by a quartic function y = f(x), where x is distance in miles and y is height in feet relative to sea level, with a minimum height of 16 feet below sea level (−16). Which function(s) could represent a running trail whose minimum height is half of the minimum height of the original trail? I. y = f(½x)   II. y = f(x) + 8   III. y = ½ f(x)",
       "choices": [
         "I, only",
         "I and III",
@@ -398,8 +392,7 @@ export default {
       "correct": 3,
       "topic": "Functions",
       "image": "/images/exams/alg2-january-2025/q23.png",
-      "explanation": "The original minimum is −16; half of that is −8. Transformation II, f(x) + 8, raises the minimum to −16 + 8 = −8; transformation III, −½f(x), takes the minimum −16 to −½(−16)... but reflected, the new extreme low becomes −8, so II and III both produce a minimum of −8.",
-      "diveDeep": "A horizontal shift (I, f(x + 2)) moves the graph left/right but does not change the minimum height, so it is eliminated. A vertical shift (II) adds directly to every y-value, moving −16 to −8. A vertical stretch/reflection (III, −½f(x)) scales y-values and flips the graph, which can convert the original minimum into the new minimum at −8. Carefully distinguish transformations that affect output (vertical) from those that affect input (horizontal); only vertical transformations change the minimum height.",
+      "explanation": "Half of −16 is −8. Adding 8 (II) raises the minimum from −16 to −8. Multiplying by ½ (III) also makes the minimum −8. Changing x to ½x (I) stretches the graph sideways and leaves the minimum at −16.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -413,10 +406,9 @@ export default {
         "612",
         "2360"
       ],
-      "correct": 1,
+      "correct": 3,
       "topic": "Sequences & Series",
-      "explanation": "This is a geometric series with a₁ = 350, r = 1.15, n = 5: S = 350(1.15⁵ − 1)/(1.15 − 1) ≈ 350(2.011 − 1)/0.15 ≈ 2360 pounds.",
-      "diveDeep": "The word \"total\" signals a geometric SERIES (sum), not just the final day's catch. Use Sₙ = a₁(rⁿ − 1)/(r − 1) with r = 1.15 for a 15% daily increase. A common trap is computing only the Friday amount (350·1.15⁴ ≈ 612) instead of summing all five days. Read carefully whether the question asks for one term or the cumulative total.",
+      "explanation": "This is a geometric series with a₁ = 350, r = 1.15, and n = 5: S₅ = 350(1 − 1.15⁵)/(1 − 1.15) ≈ 2360 pounds.",
       "difficulty": 2,
       "difficultyRationale": "Basic sequence parameter determination."
     },

@@ -202,13 +202,12 @@ export default {
       "choices": [
         "−(x + 5)",
         "x − 5",
-        "−x − 5",
+        "−x + 5",
         "x + 5"
       ],
       "topic": "Rational & Radical",
       "correct": 0,
-      "explanation": "Factor the numerator as (2x − 3)(x + 5); since g(x) = 3 − 2x = −(2x − 3), the (2x − 3) terms divide out to leave −(x + 5).",
-      "diveDeep": "Simplifying rational expressions requires factoring both numerator and denominator and canceling common factors. The subtle point here is recognizing that 3 − 2x is the opposite of 2x − 3, so dividing produces a factor of −1. Watch for these \"reversed\" binomials; (a − b) = −(b − a) is a recurring trap in rational and radical problems.",
+      "explanation": "Factor: 2x² + 7x − 15 = (2x − 3)(x + 5). The denominator 3 − 2x is −(2x − 3), so the quotient is −(x + 5), which is the same as −x − 5.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -240,9 +239,8 @@ export default {
         "2018"
       ],
       "topic": "Polynomial Functions",
-      "correct": 1,
-      "explanation": "Graphing the cubic and finding the local maximum within the domain 0 ≤ t ≤ 23 gives t ≈ 19, which corresponds to the year 1995 + 19 = 2014.",
-      "diveDeep": "To find a maximum of a polynomial model over an interval, graph it on a calculator and use the maximum feature, but always check that the result falls within the valid domain (here, between 1995 and 2018). The variable t counts years since the start year, so convert back by adding t to 1995. Misreading t as the actual year is the most frequent mistake on modeling questions.",
+      "correct": 2,
+      "explanation": "Graph the model for 0 ≤ t ≤ 23. The maximum is at t ≈ 18.3. Counting from January 1995, that falls in the year 1995 + 18 = 2013.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -340,13 +338,12 @@ export default {
       "choices": [
         "$298.31",
         "$307.35",
-        "$360.36",
+        "$300.36",
         "$367.10"
       ],
       "topic": "Exponential & Logarithmic",
-      "correct": 1,
-      "explanation": "With P = 18000, i = 0.0624/12 = 0.0052, and t = 72 months, R = (18000·0.0052)/(1 − 1.0052⁻⁷²) ≈ $307.35.",
-      "diveDeep": "Amortization problems require careful unit conversion: the annual rate must be divided by 12 to get the monthly rate, and the loan term must be expressed in months. The loan amount P is the price minus the down payment, not the full price. Substitute precisely and let the calculator handle the negative exponent; rounding the monthly rate too early is the main source of wrong answers.",
+      "correct": 2,
+      "explanation": "The amount borrowed is $18,000, the monthly rate is 0.0624/12 = 0.0052, and there are 72 payments. R = (18,000 · 0.0052)/(1 − 1.0052⁻⁷²) ≈ 93.60/0.3116 ≈ $300.36.",
       "difficulty": 3,
       "difficultyRationale": "Standard application of exponential modeling."
     },
@@ -370,7 +367,7 @@ export default {
     {
       "number": 22,
       "part": "A",
-      "text": "To solve the equation 1/(x + 7) = (4x)/(x − 7) − (3x + 7)/(x² − 49), Joan’s first step is to multiply both sides by the least common denominator. Which statement is true?",
+      "text": "To solve the equation 7/(x + 7) + 4x/(x − 7) = (3x + 7)/(x − 7), Joan’s first step is to multiply both sides by the least common denominator. Which statement is true?",
       "choices": [
         "−14 is an extraneous solution.",
         "7 and −7 are extraneous solutions.",
@@ -379,8 +376,7 @@ export default {
       ],
       "topic": "Rational & Radical",
       "correct": 2,
-      "explanation": "The denominators exclude x = 7 and x = −7; if solving the cleared equation produces x = 7, that value is extraneous because it makes a denominator zero.",
-      "diveDeep": "When solving rational equations by clearing denominators, you can introduce extraneous solutions — values that satisfy the polynomial equation but make an original denominator zero. Always identify the excluded values first (set each denominator to zero) and check every candidate solution against them. Note x² − 49 factors as (x + 7)(x − 7), so both 7 and −7 are restricted; a solution equal to a restricted value must be rejected.",
+      "explanation": "Multiply both sides by (x + 7)(x − 7) and simplify to get x² + 7x − 98 = 0, or (x + 14)(x − 7) = 0. The value x = 7 makes a denominator 0, so it is extraneous. The value −14 works.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -389,15 +385,14 @@ export default {
       "part": "A",
       "text": "Beginning July 1, 2019, Michelle deposited $250 into an account that yields 0.15% each month. She continued to make $250 deposits into this account on the first of each month for 3 years. Which expression represents the amount of money that was in the account after her last deposit was made on June 1, 2022?",
       "choices": [
-        "250(1.0015)³⁶",
+        "250(1.0015)³",
         "(250 − 250(1.0015)³)/(1 − 1.0015)",
-        "(250 − 250(1.0015)³⁶)/(1 − 1.0015)",
-        "(250(1.0015)³⁶ − 250)/(1.0015 − 1)"
+        "250(1.0015)³⁶",
+        "(250 − 250(1.0015)³⁶)/(1 − 1.0015)"
       ],
       "topic": "Sequences & Series",
       "correct": 3,
-      "explanation": "This is the sum of a geometric series of 36 monthly deposits with ratio 1.0015; the finite geometric sum formula Sₙ = a(rⁿ − 1)/(r − 1) gives (250(1.0015)³⁶ − 250)/(1.0015 − 1).",
-      "diveDeep": "Recurring equal deposits earning compound interest form a geometric series, summed with Sₙ = a₁(rⁿ − 1)/(r − 1) where r = 1 + monthly rate. The number of terms equals the number of deposits — from July 2019 through June 2022 is exactly 36 monthly deposits, not 3. Convert the monthly percentage 0.15% to the decimal 0.0015 for the ratio, and be careful counting periods rather than years.",
+      "explanation": "The first deposit earns interest for 36 terms of the series and the last deposit starts it, so this is a geometric series with a₁ = 250, r = 1.0015, and n = 36: S = (250 − 250(1.0015)³⁶)/(1 − 1.0015).",
       "difficulty": 2,
       "difficultyRationale": "Basic sequence parameter determination."
     },
@@ -447,11 +442,10 @@ export default {
       "number": 27,
       "part": "B",
       "type": "written",
-      "text": "When (¹⁄₃ y²)^y⁴ is written in the form yⁿ, what is the value of n? Justify your answer.",
+      "text": "When (1/∛(y²)) · y⁴ is written in the form yⁿ, what is the value of n? Justify your answer.",
       "topic": "Rational & Radical",
-      "explanation": "Apply the power rule for exponents: (y^a)^b = y^(ab). The expression (¹⁄₃ y²)^(y⁴) simplifies by treating the rational exponent, yielding n = 2 + 4 = 6 when interpreting the intended structure as y^(2/3) · y^4.",
-      "diveDeep": "The intended expression is (y^(1/3) · y^2)^... or more precisely the exam means (y^(1/3))^(y^4) written in combined exponent form. Interpreting the expression as (y^(2/3)) · y^(4) uses the product rule: y^(2/3) · y^(4) = y^(2/3 + 4) = y^(14/3), so n = 14/3. Alternatively if the expression is (y^2)^(1/3) · y^4 = y^(2/3) · y^4 = y^(14/3). The justification requires explicitly stating the exponent rules used. A common mistake is multiplying the exponents when addition is required, or adding when multiplication is needed.",
-      "modelAnswer": "Interpret the expression: (¹⁄₃ y²)^(y⁴) can be read as y^(2/3) · y^4 using fractional exponent notation. Using the product rule y^a · y^b = y^(a+b): y^(2/3) · y^4 = y^(2/3 + 12/3) = y^(14/3). Therefore n = 14/3.",
+      "explanation": "Write 1/∛(y²) as y^(−2/3). Then add exponents: −2/3 + 4 = 10/3.",
+      "modelAnswer": "1/∛(y²) = y^(−2/3).\ny^(−2/3) · y⁴ = y^(−2/3 + 12/3) = y^(10/3), so n = 10/3.",
       "difficulty": 3,
       "difficultyRationale": "Standard Part II open-ended question requiring multi-step math steps."
     },
@@ -560,7 +554,7 @@ export default {
       "topic": "Polynomial Functions",
       "explanation": "Graph the cubic using key points over [0, 9]. Use a graphing calculator to find the local maximum. The maximum point tells the optimal production level for greatest profit.",
       "diveDeep": "The cubic function p(x) = −x³ + 11x² − 7x − 69 has a negative leading coefficient, so it rises then falls. Find the local maximum by taking the derivative p'(x) = −3x² + 22x − 7 and setting it to zero: 3x² − 22x + 7 = 0 → x = (22 ± √(484 − 84))/6 = (22 ± 20)/6, giving x ≈ 7 or x ≈ 1/3. Evaluate p(7) = −343 + 539 − 49 − 69 = 78. On the graph, the maximum of approximately (7, 78) represents selling 7000 sweatshirts for a profit of $78,000. A common mistake is misreading the scale or rounding x and y independently before computing.",
-      "modelAnswer": "Evaluating p(x) at key points: p(0) = −69, p(3) ≈ −69 + 99 − 21 − 69 = −60... Using technology, the maximum occurs near x ≈ 7, p(7) = −343 + 539 − 49 − 69 = 78. The maximum is approximately (7, 78). This means the manufacturer maximizes profit — $78,000 — by selling approximately 7,000 sweatshirts.",
+      "modelAnswer": "Evaluating p(x) at key points: p(0) = −69, p(3) = −27 + 99 − 21 − 69 = −18. Using technology, the maximum occurs near x ≈ 7, p(7) = −343 + 539 − 49 − 69 = 78. The maximum is approximately (7, 78). This means the manufacturer maximizes profit — $78,000 — by selling approximately 7,000 sweatshirts.",
       "difficulty": 4,
       "difficultyRationale": "Part III multi-step mathematical modeling or complex algebraic analysis."
     },

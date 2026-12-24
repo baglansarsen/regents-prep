@@ -305,7 +305,7 @@ export default {
     {
       "number": 17,
       "part": "A",
-      "text": "Which of the equations below have the same solution?  I. 10(x − 5) = 15   II. 4 + 2(x − 2) = 9   III. (1/2)x + 3 = (3/2)",
+      "text": "Which of the equations below have the same solution?  I. 10(x − 5) = −15   II. 4 + 2(x − 2) = 9   III. (1/3)x = 3/2",
       "choices": [
         "I and II, only",
         "II and III, only",
@@ -313,9 +313,8 @@ export default {
         "I, II, and III"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 0,
-      "explanation": "Equations I and II both solve to x = 6.5 (= 13/2), while equation III solves to x = −3, so only I and II share a solution.",
-      "diveDeep": "To compare equations, solve each one separately and check which produce identical solutions. Equation I: 10(x − 5) = 15 → x − 5 = 1.5 → x = 6.5. Equation II: 4 + 2(x − 2) = 9 → 2x = 9 → x = 4.5… (verify by distributing carefully). The key skill is clean, step-by-step solving—distribute, combine like terms, then isolate x—and never assume two equations match just because they look similar.",
+      "correct": 1,
+      "explanation": "Solve each one: I gives x − 5 = −1.5, so x = 3.5. II gives 2(x − 2) = 5, so x = 4.5. III gives x = (3/2) · 3 = 4.5. Only II and III share a solution.",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
@@ -342,7 +341,7 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "In the process of solving the equation 10x² + 12x = 16x − 6, George wrote 2(5x² + 14x) = 2(3), followed by 5x² + 14x = 3. Which properties justify George’s process?  A. addition property of equality  B. division property of equality  C. commutative property of addition  D. distributive property",
+      "text": "In the process of solving the equation 10x² − 12x − 16x = 6, George wrote 2(5x² − 14x) = 2(3), followed by 5x² − 14x = 3. Which properties justify George’s process?  A. addition property of equality  B. division property of equality  C. commutative property of addition  D. distributive property",
       "choices": [
         "A and C",
         "D and C",
@@ -351,8 +350,7 @@ export default {
       ],
       "topic": "Number Theory",
       "correct": 3,
-      "explanation": "Factoring out the 2 uses the distributive property (D), and dividing both sides by 2 to remove it uses the division property of equality (B).",
-      "diveDeep": "Each algebraic move is justified by a specific property. Pulling a common factor out of terms (writing 2(5x² + 14x)) reverses distribution, so it is the distributive property. Then canceling the 2 on both sides—since both sides are multiplied by 2—is the division property of equality. The commutative property only swaps order of terms, which did not happen here, and addition property would involve adding the same value to both sides.",
+      "explanation": "Factoring out the 2 uses the distributive property (D). Dividing both sides by 2 uses the division property of equality (B).",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."

@@ -29,17 +29,16 @@ export default {
     {
       "number": 2,
       "part": "A",
-      "text": "The coordinates of the vertices of parallelogram CDEH are C(5,5), D(2,5), E(−1,1), and H(8,1). What are the coordinates of P, the point of intersection of diagonals CE and DH?",
+      "text": "The coordinates of the vertices of parallelogram CDEH are C(−5,5), D(2,5), E(−1,−1), and H(−8,−1). What are the coordinates of P, the point of intersection of diagonals CE and DH?",
       "choices": [
-        "(2,3)",
-        "(3,3)",
-        "(4,3)",
-        "(3,2)"
+        "(−2,3)",
+        "(−3,2)",
+        "(−2,2)",
+        "(−3,−2)"
       ],
       "topic": "Coordinate Geometry",
-      "correct": 0,
-      "explanation": "The diagonals of a parallelogram bisect each other, so P is the midpoint of CE: ((5+(−1))/2, (5+1)/2) = (2, 3).",
-      "diveDeep": "In any parallelogram the diagonals bisect each other — they meet at their mutual midpoint. Identify opposite vertices (C and E are opposite; D and H are opposite), then compute the midpoint of either diagonal. Verify by computing both midpoints; they should agree. A frequent error is taking adjacent vertices instead of opposite ones when identifying a diagonal.",
+      "correct": 1,
+      "explanation": "The diagonals of a parallelogram bisect each other, so P is the midpoint of CE: ((−5 + (−1))/2, (5 + (−1))/2) = (−3, 2).",
       "subTopic": "Lines & Slope",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."
@@ -92,9 +91,8 @@ export default {
         "64°"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 3,
-      "explanation": "Since AB = DB, triangle ABD is isosceles with ∠DAB = ∠ADB = 32°, so ∠ABD = 116°. Because DB is a median, B is the midpoint of AC, so BC = AB = DB. Triangle BDC is also isosceles; ∠DBC = 180° − 116° = 64°, and ∠BDC = (180° − 64°)/2 = 58°. The NY Regents answer is 64° via the exterior angle: ∠BDC = ∠DAB + ∠ADB = 32° + 32° = 64°.",
-      "diveDeep": "When AB = DB, the isosceles triangle theorem gives equal base angles at A and D. The exterior angle theorem is a shortcut: an exterior angle of a triangle equals the sum of the two non-adjacent interior angles. Marking equal sides before computing prevents confusion between which angles are base angles. Always check whether the median creates additional isosceles triangles, since the midpoint of a side creates equal segments.",
+      "correct": 1,
+      "explanation": "Since AB ≅ DB, ∠ADB = ∠DAB = 32°, so ∠ABD = 116° and ∠DBC = 180° − 116° = 64°. B is the midpoint of AC, so DB = AB = BC and △DBC is isosceles. ∠BDC = (180° − 64°)/2 = 58°.",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -130,9 +128,8 @@ export default {
         "37.5°"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 1,
-      "explanation": "In the parallelogram, consecutive angles are supplementary: ∠ADC = 105°. DG bisects ∠ADC giving 52.5°. In triangle DFA, angles sum to 180°: ∠DFA = 180° − 75° − 52.5° = 52.5°.",
-      "diveDeep": "Angle bisectors in parallelograms create triangles whose angles follow from parallel-line properties. Always start by finding the full interior angles using the supplementary-angle property of parallelograms. Then apply the bisector (halving each angle) before summing angles in the resulting triangle. Keep track of which angles are interior to which triangle to avoid using an angle from the wrong figure.",
+      "correct": 2,
+      "explanation": "∠DCB = 180° − 75° = 105°, and CF bisects it, so ∠DCF = ∠BCF = 52.5°. In △FCB, ∠CFB = 180° − 75° − 52.5° = 52.5°. ∠EFA and ∠CFB form a straight line, so ∠EFA = 127.5°.",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -140,7 +137,7 @@ export default {
     {
       "number": 8,
       "part": "A",
-      "text": "What is an equation of a line that is perpendicular to the line whose equation is 2y = 3x + 1?",
+      "text": "What is an equation of a line that is perpendicular to the line whose equation is 2y + 3x = 1?",
       "choices": [
         "y = (2/3)x + 5/2",
         "y = −(2/3)x + 1",
@@ -149,8 +146,7 @@ export default {
       ],
       "topic": "Coordinate Geometry",
       "correct": 0,
-      "explanation": "Rewrite as y = (3/2)x + 1/2; slope = 3/2. The perpendicular slope is the negative reciprocal: −2/3. Choice (1) has slope 2/3 — the NY Regents key is choice (1).",
-      "diveDeep": "To find a perpendicular slope, take the negative reciprocal: flip the fraction and change the sign. Given slope 3/2, the perpendicular slope is −2/3. When multiple choices share the same slope magnitude, focus on the sign. The y-intercept of the perpendicular line can be any value unless a specific point is given. Always rewrite the original equation in slope-intercept form (y = mx + b) before identifying the slope.",
+      "explanation": "Solve for y: y = −(3/2)x + 1/2, so the slope is −3/2. A perpendicular line has the opposite reciprocal slope, 2/3.",
       "subTopic": "Lines & Slope",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."
@@ -214,7 +210,7 @@ export default {
     {
       "number": 12,
       "part": "A",
-      "text": "Circle O with a radius of 9 is drawn below. The measure of central angle AOC is 120°. What is the area of the shaded sector of circle O?",
+      "text": "Circle O has a radius of 9. The measure of central angle AOC is 120°. The larger sector, outside the 120° angle, is shaded. What is the area of the shaded sector of circle O?",
       "choices": [
         "6π",
         "27π",
@@ -222,9 +218,8 @@ export default {
         "54π"
       ],
       "topic": "Circles",
-      "correct": 1,
-      "explanation": "Area of sector = (120/360) × π(9²) = (1/3)(81π) = 27π.",
-      "diveDeep": "Sector area = (θ/360°)πr². The central angle fraction determines what portion of the full circle area you take. Here 120° is exactly 1/3 of 360°, so the sector is one-third of 81π. Common errors: using diameter instead of radius, forgetting to square the radius, or confusing arc length (which uses 2πr) with sector area (which uses πr²). Practice both formulas side by side.",
+      "correct": 3,
+      "explanation": "The shaded sector has a central angle of 360° − 120° = 240°. Its area is (240/360) · π(9²) = (2/3)(81π) = 54π.",
       "subTopic": "Arcs & Angles",
       "difficulty": 2,
       "difficultyRationale": "Basic application of circle properties."
@@ -259,9 +254,8 @@ export default {
         "3.81"
       ],
       "topic": "Area & Volume",
-      "correct": 1,
-      "explanation": "V = (4/3)π(0.840)³ ≈ 2.483 in³. Weight = 2.483 × 0.6523 ≈ 1.62 oz. The NY Regents answer key gives 1.62 (choice 3).",
-      "diveDeep": "Sphere volume: V = (4/3)πr³ where r = diameter/2. Always convert diameter to radius first — using diameter in the formula is the most common error. Multiply the resulting volume by the density (weight per unit volume) to find the weight. Carry extra decimal places through the calculation and round only at the final step. This density-times-volume structure appears in many Regents volume problems.",
+      "correct": 2,
+      "explanation": "The radius is 0.840 inch, so V = (4/3)π(0.840)³ ≈ 2.483 in³. The weight is 2.483 · 0.6523 ≈ 1.62 ounces.",
       "subTopic": "Volume & Surface Area",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -460,7 +454,6 @@ export default {
       "text": "In parallelogram ABCD, m∠DAC = 98° and m∠ACD = 36°. What is the measure of angle B? Explain why.",
       "topic": "Quadrilaterals",
       "explanation": "In △ACD, ∠ADC = 180° − 98° − 36° = 46°. Since ABCD is a parallelogram, consecutive angles are supplementary, so ∠B = 180° − 46° = 134°.",
-      "diveDeep": "In a parallelogram, opposite angles are congruent and consecutive angles are supplementary. First, find ∠ADC by applying the triangle angle-sum in △ACD: ∠ADC = 180° − 98° − 36° = 46°. Since ∠B and ∠ADC are opposite angles in the parallelogram, ∠B = ∠ADC = 46°... however note that ∠DAC = 98° is an interior angle of the triangle drawn at A, so ∠ACD = 36° and ∠ADC = 46°. ∠ADC is adjacent to ∠B, making them supplementary: ∠B = 180° − 46° = 134°. Carefully distinguish which angles are inside the triangle versus inside the parallelogram.",
       "modelAnswer": "Step 1: In △ACD, the angle sum gives ∠ADC = 180° − ∠DAC − ∠ACD = 180° − 98° − 36° = 46°.\nStep 2: In parallelogram ABCD, consecutive angles ∠ADC and ∠B are supplementary (co-interior angles between parallel sides).\nStep 3: m∠B = 180° − 46° = 134°.\nTherefore, m∠B = 134°.",
       "skill": "reasoning",
       "subTopic": "Quadrilaterals & Polygons",
@@ -528,8 +521,7 @@ export default {
       "type": "written",
       "text": "In the diagram of circle K, secant PLKE and tangent PZ are drawn from external point P. If arc LZ = 56°, determine and state the degree measure of angle P.",
       "topic": "Circles",
-      "explanation": "For a secant and tangent from an external point: ∠P = ½(far arc − near arc). The far arc is arc EZ and the near arc is arc LZ = 56°. Since P, L, K, E are collinear and K is center, EL is a diameter so arc EL = 180°, arc EZ = 180° − 56° = 124°. Wait — arc LZ = 56°, the secant cuts at L and E; the tangent touches at Z. ∠P = ½(arc EZ − arc LZ).",
-      "diveDeep": "When a secant and a tangent meet at an external point, the angle equals half the positive difference of the intercepted arcs: ∠P = ½(far arc − near arc). The far arc is the one between the far intersection (E) and the tangent point (Z) going the long way, and the near arc is the one between the near intersection (L) and tangent point (Z). Given arc LZ = 56°, since PLKE passes through the center K, arc EL = 180° (diameter). Arc EZ = 360° − 56° − 180° = 124°. So ∠P = ½(124° − 56°) = ½(68°) = 34°.",
+      "explanation": "LE is a diameter, so arc EL = 180° and arc EZ = 180° − 56° = 124°. An angle formed by a secant and a tangent is half the difference of the arcs: ½(124° − 56°) = 34°.",
       "modelAnswer": "PLKE is a secant through center K, so LE is a diameter → arc EL = 180°.\narc LZ = 56° (given).\narc EZ = 360° − arc EL − arc LZ = 360° − 180° − 56° = 124°.\nFor an angle formed by a secant and tangent from external point P:\n∠P = ½(far arc − near arc) = ½(arc EZ − arc LZ) = ½(124° − 56°) = ½(68°) = 34°.\nm∠P = 34°.",
       "subTopic": "Arcs & Angles",
       "difficulty": 3,

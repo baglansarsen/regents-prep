@@ -31,7 +31,7 @@ export default {
         "leaving their land and becoming hunters and gatherers",
         "relocating west of the Appalachian Mountains",
         "forming alliances to fight the colonial settlers",
-        ""
+        "making peace agreements with English settlers"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/january-2024/context_1_2.png",
@@ -100,7 +100,7 @@ export default {
         "It supplied a labor force to the rest of the nation.",
         "It depended on foreign trade for its economic prosperity.",
         "It formed the northern border with British Canada.",
-        ""
+        "It produced more agricultural goods than any other section of the nation."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/january-2024/context_5_6.png",
@@ -134,7 +134,7 @@ export default {
         "enactment of the Missouri Compromise",
         "war between the United States and Mexico",
         "passage of the Kansas-Nebraska Act",
-        ""
+        "ruling in the Gibbons v. Ogden case"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/january-2024/context_7_8.png",
@@ -168,7 +168,7 @@ export default {
         "conservationists",
         "abolitionists",
         "industrialists",
-        ""
+        "nativists"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/january-2024/context_9_10.png",
@@ -202,7 +202,7 @@ export default {
         "The Senate had already repealed the Prohibition amendment.",
         "The country was dealing with public outrage over government corruption.",
         "President Wilson did not include women’s demands in his Fourteen Points.",
-        ""
+        "Suffragists were picketing while German submarines were attacking American ships."
       ],
       "correct": 3,
       "image": "/images/exams/us-history/january-2024/context_11_12.png",
@@ -236,7 +236,7 @@ export default {
         "Transcendentalism",
         "Social Darwinism",
         "the Lost Generation",
-        ""
+        "the Harlem Renaissance"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/january-2024/context_13_14.png",
@@ -270,7 +270,7 @@ export default {
         "the country’s demands that the United States follow a more open policy of immigration",
         "the belief that the United States needed to become more culturally diverse",
         "the growing number of immigrants arriving from Southern and Eastern Europe",
-        ""
+        "the demands by leaders of organized labor for more workers"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/january-2024/context_15_16.png",
@@ -304,7 +304,7 @@ export default {
         "The Securities and Exchange Commission limited stock speculation.",
         "The Civilian Conservation Corps implemented reforestation projects.",
         "The Social Security Act provided old age pensions.",
-        ""
+        "The Federal Deposit Insurance Corporation protected bank savings accounts."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/january-2024/context_17_18.png",
@@ -355,7 +355,7 @@ export default {
         "checks and balances",
         "federalism",
         "popular sovereignty",
-        ""
+        "limited government"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/january-2024/context_20_21.png",
@@ -389,7 +389,7 @@ export default {
         "isolationism",
         "containment",
         "imperialism",
-        ""
+        "disarmament"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/january-2024/context_22_23.png",
@@ -423,7 +423,7 @@ export default {
         "sending federal troops to protect African American students in Arkansas",
         "signing the Voting Rights Act passed by Congress",
         "forcing the resignation of Arkansas Governor Orval Faubus",
-        ""
+        "desegregating all southern schools"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/january-2024/context_24_25.png",
@@ -440,7 +440,7 @@ export default {
         "Political support for an incumbent president increased.",
         "The debate over American intervention abroad intensified.",
         "The United Nations gained influence over American foreign policy.",
-        ""
+        "Expenditures on domestic programs increased."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/january-2024/context_26_26.png",
@@ -475,7 +475,7 @@ export default {
         "President Johnson favored policies to deregulate industry.",
         "American consumption of poultry was declining.",
         "The federal government should take ownership of meatpacking plants.",
-        "Answers to the Short-Essay Questions (29 and 30) and the Civic Literacy Essay Question (37) are to be written in the separate essay booklet. Part II SHORT-ESSAY QUESTIONS (SEQs) These Short-Essay Questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Short-Essay Question set consists of two documents. Some of these documents have been edited for the purposes of these questions. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. SEQ Set 1 (Question 29) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Identify means “to put a name to or to name.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Types of Relationships: Cause refers to “something that contributes to the occurrence of an event, the rise of an idea, or the bringing about of a development.” Effect refers to “what happens as a consequence (result, impact, outcome) of an event, an idea, or a development.” Similarity tells how “something is alike or the same as something else.” Difference tells how “something is not alike or not the same as something else.” Turning Point is “a major event, idea, or historical development that brings about significant change. It can be local, regional, national, or global.” SEQ Set 1 Directions (Question 29): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 . . . The great rule of conduct for us in regard to foreign nations is, in extending our commercial relations to have with them as little political connection as possible. So far as we have already formed engagements let them be fulfilled with perfect good faith. Here let us stop. Europe has a set of primary interests which to us have none or a very remote relation. Hence she must be engaged in frequent controversies, the causes of which are essentially foreign to our concerns. Hence, therefore, it must be unwise in us to implicate ourselves by artificial ties in the ordinary vicissitudes [shifts] of her politics or the ordinary combinations and collisions of her friendships or enmities. Our detached and distant situation invites and enables us to pursue a different course. If we remain one people, under an efficient government, the period is not far off when we may defy material injury from external annoyance; when we may take such an attitude as will cause the neutrality we may at any time resolve upon to be scrupulously [completely] respected; when belligerent nations, under the impossibility of making acquisitions upon us, will not lightly hazard the giving us provocation; when we may choose peace or war, as our interest, guided by justice, shall counsel. . . . Source: President George Washington, Farewell Address, September 19, 1796 Go on to Document 2 [ Document 2 . . . The citizens of the United States cherish sentiments the most friendly in favor of the liberty and happiness of their fellow-men on that side [the European side] of the Atlantic. In the wars of the European powers in matters relating to themselves we have never taken any part, nor does it comport [accord] with our policy so to do. It is only when our rights are invaded or seriously menaced that we resent injuries or make preparation for our defense. With the movements in this hemisphere we are of necessity more immediately connected, and by causes which must be obvious to all enlightened and impartial observers. . . . We owe it, therefore, to candor [honesty] and to the amicable [friendly] relations existing between the United States and those powers to declare that we should consider any attempt on their part to extend their system to any portion of this hemisphere as dangerous to our peace and safety. With the existing colonies or dependencies of any European power we have not interfered and shall not interfere. But with the Governments who have declared their independence and maintained it, and whose independence we have, on great consideration and on just principles, acknowledged, we could not view any interposition [interference] for the purpose of oppressing them, or controlling in any other manner their destiny, by any European power in any other light than as the manifestation of an unfriendly disposition toward the United States. . . . Source: James Monroe, message to Congress outlining what became known as the Monroe Doctrine, December 2, 1823 SEQ Set 1 (Question 29) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • SEQ Set 2 (Question 30) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Analyze means “to examine a document and determine its elements and its relationships.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” SEQ Set 2 Directions (Question 30): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 Source: Udo J. Keppler, Puck, September 7, 1904 (adapted) State Houses White House S t a n d ar d O i l Capitol Next! Document 2 To know every detail of the oil trade, to be able to reach at any moment its remotest point, to control even its weakest factor—this was John D. Rockefeller’s ideal of doing business. It seemed to be an intellectual necessity for him to be able to direct the course of any particular gallon of oil from the moment it gushed from the earth until it went into the lamp of a housewife. There must be nothing—nothing in his great machine he did not know to be working right. It was to complete this ideal, to satisfy this necessity, that he undertook, late in the seventies [1870s], to organize the oil markets of the world, as he had already organized oil refining and oil transporting. Mr. Rockefeller was driven to this new task of organization not only by his own curious intellect; he was driven to it by that thing so abhorrent [appalling] to his mind—competition. If, as he claimed, the oil business belonged to him, and if, as he had announced, he was prepared to refine all the oil that men would consume, it followed as a corollary [conclusion] that the markets of the world belonged to him. . . . Source: Ida Tarbell, The History of the Standard Oil Company, 1904 SEQ Set 2 (Question 30) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Part III CIVIC LITERACY ESSAY (Questions 31–37) This Civic Literacy Essay Question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purpose of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Historical Context: African American Voting Rights Throughout United States history, many constitutional and civic issues have been debated by Americans. These debates have resulted in efforts by individuals, groups, and governments to address these issues. These efforts have achieved varying degrees of success. One of these constitutional and civic issues issues is African American voting rights. Task: Read and analyze the documents in . Using information from the documents and your knowledge of United States history, answer the questions that follow each document in . Your answers to the questions will help you write the essay in which you will be asked to • Describe the historical circumstances surrounding this constitutional or civic issue • Explain efforts by individuals, groups, and/or governments to address this constitutional or civic issue • Discuss the extent to which the efforts were successful In developing your answers to Part III, be sure to keep these general definitions in mind: (a) describe means “to illustrate something in words or tell about it” (b) explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationships of” (c) discuss means “to make observations about something using facts, reasoning, and argument; to present in some detail” NAME __________________________________ SCHOOL ________________________________ Civic Literacy Essay Short-Answer Questions (31–36) Directions: Analyze the documents and answer the short-answer questions that follow each document in the space provided. Document 1 . . . The result [of state efforts] was the virtual elimination of black voting in the South. And although sympathetic election officials often allowed whites who did not meet the new qualifications to register, the number of eligible white voters declined as well. Louisiana, for example, reduced the number of black voters from one hundred thirty thousand to one thousand. But eighty thousand white voters also lost the franchise. In 1898, the Supreme Court encouraged the disenfranchisement movement by ruling, in Williams v. Mississippi, that the suffrage provisions of the state’s 1890 constitution did not violate the Fifteenth Amendment, since they did not “on their face discriminate between the races.” The elimination of almost all black and many white voters not only reversed the long nineteenth-century trend toward universal suffrage, but also transformed much of the South into a series of rotten boroughs [districts with few voters relative to the size of the population], whose representatives in Congress would long wield far greater power on the national scene than their tiny electorates warranted. The Fourteenth Amendment provided that if any state deprived a group of male citizens of the franchise, it would lose part of its representation in Congress. But like much of the federal Constitution, this provision became a dead letter [broken promise] so far as African Americans were concerned. . . . Source: Eric Foner, Forever Free: The Story of Emancipation and Reconstruction, Vintage Books, 2005"
+        "President Johnson supported the expansion of consumer protection."
       ],
       "correct": 3,
       "image": "/images/exams/us-history/january-2024/context_27_28.png",

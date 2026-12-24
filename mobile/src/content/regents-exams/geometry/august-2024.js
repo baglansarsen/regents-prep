@@ -216,7 +216,7 @@ export default {
     {
       "number": 12,
       "part": "A",
-      "text": "On the set of axes below, AB, CD, EF, GH, and IJ are drawn. Which segment is the image of AB after a dilation with a scale factor of ½ centered at (−2, 1)?",
+      "text": "On the set of axes below, AB, CD, EF, GH, and IJ are drawn. Which segment is the image of AB after a dilation with a scale factor of 2 centered at (−2, −1)?",
       "choices": [
         "CD",
         "GH",
@@ -224,10 +224,9 @@ export default {
         "IJ"
       ],
       "topic": "Similarity & Proof",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/geo-august-2024/q12.png",
-      "explanation": "A dilation of scale factor ½ centered at (−2, 1) maps AB to the segment that is half its length and half its distance from the center, which is GH.",
-      "diveDeep": "A dilation centered at point P maps each point so that its distance from P is multiplied by the scale factor, along the ray from P through the point. A scale factor of ½ produces an image half the size, lying on the line connecting each original point to the center. Lines through the center map to themselves, and segments not through the center map to parallel segments. The trap is choosing a segment of the right length but wrong position — the image must lie along the rays from (−2, 1), so verify both size and location.",
+      "explanation": "Double the distance from the center (−2, −1) to each endpoint. A(−4, 3) is 2 left and 4 up from the center, so its image is 4 left and 8 up, at (−6, 7), which is E. B maps to F the same way, so the image is EF.",
       "skill": "graphing",
       "subTopic": "Similarity",
       "difficulty": 2,

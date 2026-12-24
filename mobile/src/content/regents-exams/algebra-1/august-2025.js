@@ -188,10 +188,9 @@ export default {
         "−4.6875"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 3,
+      "correct": 2,
       "image": "/images/exams/alg1-august-2025/q11.png",
-      "explanation": "Average rate of change is (f(3) − f(1)) / (3 − 1) = (2.5 − 10) / 2 = −7.5 / 2 = −3.75... yielding a negative value as the substance decays.",
-      "diveDeep": "Average rate of change is the slope of the line connecting two points on a function: (change in output) / (change in input) over the given interval. Because radioactivity decreases over time, the rate is negative — a sign that the quantity is shrinking. Read the table values at the interval endpoints t = 1 and t = 3, subtract in a consistent order, and divide by the change in t. The negative sign is essential and is what distinguishes the correct choice from its positive twin.",
+      "explanation": "Average rate of change = (f(3) − f(1)) / (3 − 1) = (2.5 − 10) / 2 = −7.5 / 2 = −3.75. It is negative because the substance is decaying.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },
@@ -302,7 +301,7 @@ export default {
     {
       "number": 18,
       "part": "A",
-      "text": "Three functions are given below. f(x) = 2|x + 2| + 7, g(x) = (x − 3)² − 4, and h(x) is given in the table. Which functions have the same y-intercept?",
+      "text": "Three functions are given below. f(x) = −|x + 2| + 7, g(x) = (x − 3)² − 4, and h(x) is given in the table. Which functions have the same y-intercept?",
       "choices": [
         "f(x) and g(x)",
         "g(x) and h(x)",
@@ -312,8 +311,7 @@ export default {
       "topic": "Functions & Relations",
       "correct": 0,
       "image": "/images/exams/alg1-august-2025/q18.png",
-      "explanation": "The y-intercept is found by evaluating at x = 0: f(0) = 2|2| + 7 = 11 and g(0) = (−3)² − 4 = 5... matching the function whose table value at x = 0 agrees.",
-      "diveDeep": "The y-intercept of any function is its output when x = 0, i.e. the point (0, f(0)). For an equation, substitute 0 for x; for a table, read the row where x = 0. Evaluate each function at zero and compare the resulting y-values to find which two match. Be careful with the absolute value and squared terms, which both produce positive results even from negative inputs.",
+      "explanation": "Put in x = 0. f(0) = −|2| + 7 = 5 and g(0) = (−3)² − 4 = 5. The table shows h(0) = −3. So f and g have the same y-intercept.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },

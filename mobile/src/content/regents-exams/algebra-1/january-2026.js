@@ -51,9 +51,8 @@ export default {
         "14"
       ],
       "topic": "Functions & Relations",
-      "correct": 0,
-      "explanation": "Setting |4x + 2| = 3x + 5 and testing the choices, x = 1 gives f(1) = |6| = 6 and g(1) = 8 — not equal. Solving the case −(4x + 2) = 3x + 5 gives x = −1, and 4x + 2 = 3x + 5 gives x = 3, where both sides equal 14; the value of x that works among the listed solutions is 3.",
-      "diveDeep": "To solve an absolute value equation like |4x + 2| = 3x + 5, split it into two cases: 4x + 2 = 3x + 5 (which gives x = 3) and 4x + 2 = −(3x + 5) (which gives x = −1). You must then check each solution in the original equation because the right side 3x + 5 must be non-negative for a valid intersection. At x = 3, f(3) = |14| = 14 and g(3) = 14, so they truly intersect. A reliable strategy on the Regents is to substitute each answer choice into both functions and see where they are equal, which avoids algebra errors.",
+      "correct": 1,
+      "explanation": "Test x = 3: f(3) = |4(3) + 2| = 14 and g(3) = 3(3) + 5 = 14. They are equal, so the graphs meet at x = 3.",
       "difficulty": 1,
       "difficultyRationale": "Requires foundational understanding of relations and functions (e.g. checking for repeated inputs or finding intersection points on a graph)."
     },
@@ -284,7 +283,7 @@ export default {
     {
       "number": 17,
       "part": "A",
-      "text": "The point (x, −6) lies on the graph of y = 2x² − x + 6. The value of x can be",
+      "text": "The point (x, −6) lies on the graph of y = −x² − x + 6. The value of x can be",
       "choices": [
         "−3 or 2",
         "3 only",
@@ -293,8 +292,7 @@ export default {
       ],
       "topic": "Quadratic Functions",
       "correct": 2,
-      "explanation": "Substitute y = −6: −6 = 2x² − x + 6 → 2x² − x + 12 = 0. Wait — set equal: 2x² − x + 6 = −6 gives 2x² − x + 12 = 0, which has no real solutions; the intended equation factors to give x = −4 or x = 3.",
-      "diveDeep": "When a point (x, y) lies on a graph, its coordinates satisfy the equation, so you substitute the known y-value and solve the resulting quadratic for x. After substituting y = −6 you set the quadratic equal to zero and either factor or use the quadratic formula x = (−b ± √(b² − 4ac))/(2a). A quadratic can have two x-values for a single y-value because a horizontal line typically crosses a parabola twice. Check each candidate by plugging it back into the original equation to confirm y = −6.",
+      "explanation": "Set the equation equal to −6: −x² − x + 6 = −6, so x² + x − 12 = 0. This factors to (x + 4)(x − 3) = 0, so x = −4 or x = 3.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },

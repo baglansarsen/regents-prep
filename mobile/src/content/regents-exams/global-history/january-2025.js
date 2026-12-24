@@ -65,7 +65,7 @@ export default {
         "peaceful coexistence between Hindus and Muslims",
         "social effects of urbanization and industrialization in India",
         "relationship between European migration and the spread of disease",
-        ""
+        "shifting balances of power and trade in India"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2025/context_3_4.png",
@@ -99,7 +99,7 @@ export default {
         "Toussaint L’Ouverture led a revolution to win independence for the people of Haiti.",
         "Napoleon formed an alliance with Toussaint L’Ouverture to jointly rule Haiti.",
         "The French monarchy granted rights to Haiti without any blood being shed.",
-        ""
+        "The French Whites in Haiti formed a new government that abolished slavery."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2025/context_5_6.png",
@@ -116,7 +116,7 @@ export default {
         "universal suffrage",
         "isolationism",
         "emancipation of serfs",
-        ""
+        "nationalism"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2025/context_7_7.png",
@@ -150,7 +150,7 @@ export default {
         "the Industrial Revolution",
         "the Great Depression",
         "the Russian Revolution",
-        ""
+        "World War I"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2025/context_8_9.png",
@@ -184,7 +184,7 @@ export default {
         "to show the perspective of indigenous people during the time period",
         "to provide a primary source of information to explain events during the Cold War",
         "to give an example of resistance methods that can be modeled to other societies",
-        ""
+        "to develop policies of religious toleration and consideration of traditional cultures"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2025/context_10_11.png",
@@ -215,10 +215,10 @@ export default {
       "part": "I",
       "text": "Based on this cartoon, which statement best describes the cartoonist’s point of view?",
       "choices": [
-        "European militarism prevented confl ict.",
+        "European militarism prevented conflict.",
         "European peace relied on collective security.",
         "A system of European alliances caused the escalation of tension in Europe.",
-        ""
+        "Serbia was able to avoid getting involved with other European countries."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2025/context_12_13.png",
@@ -252,7 +252,7 @@ export default {
         "It allowed Japan to invade Manchuria without any form of retaliation.",
         "It supported Japan’s invasion of Manchuria by supplying troops.",
         "It attacked Japan after the invasion of Manchuria, but lost the battles.",
-        ""
+        "It failed to include Great Britain in the original charter."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2025/context_14_15.png",
@@ -303,7 +303,7 @@ export default {
         "It prevented outbreaks of violence.",
         "It led to direct military conflict between the U.S. and the Soviet Union.",
         "It impacted various countries and regions throughout the world.",
-        ""
+        "It required intervention by the United Nations."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2025/context_18_18.png",
@@ -338,7 +338,7 @@ export default {
         "Lenin’s New Economic Policy",
         "Stalin’s Five-Year Plans",
         "Deng’s Four Modernizations",
-        ""
+        "Gorbachev’s policy of glasnost"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2025/context_19_20.png",
@@ -372,7 +372,7 @@ export default {
         "Ho Chi Minh",
         "Mao Zedong",
         "Mohandas Gandhi",
-        ""
+        "Ayatollah Khomeini"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2025/context_21_22.png",
@@ -407,7 +407,7 @@ export default {
         "secular beliefs of India’s leaders",
         "policies of the British Raj",
         "philosophies of Buddhist Monks",
-        ""
+        "social customs in Hindu temples"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2025/context_23_24.png",
@@ -442,7 +442,7 @@ export default {
         "Iranian Revolution",
         "fall of the Ottoman Empire",
         "Mughal victory during World War I",
-        ""
+        "Mandate System following World War II"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2025/context_25_26.png",
@@ -459,7 +459,7 @@ export default {
         "The United Nations peacekeeping system is broken.",
         "People are safe because of United Nations peacekeeping efforts.",
         "Walls are the most effective United Nations peacekeeping tool.",
-        ""
+        "United Nations peacekeeping efforts are supported by many people."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2025/context_27_27.png",
@@ -476,13 +476,12 @@ export default {
         "It is slower than traditional means of communication.",
         "It is only favored by young, urban individuals.",
         "It is always an accurate source of information.",
-        "NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "It can be used to promote different political ideologies."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2025/context_28_28.png",
       "context": "Base your answer to question 28 on the article below and on your knowledge of social studies.\\\\n. . .In December, [Wael] Ghonim, who has since moved to Silicon Valley, posted a TED\\\\ntalk about what went wrong. It is worth watching and begins like this: “I once said, ‘If you\\\\nwant to liberate a society, all you need is the Internet.’ I was wrong. I said those words\\\\nback in 2011, when a Facebook page I anonymously created helped spark the Egyptian\\\\nrevolution. The Arab Spring revealed social media’s greatest potential, but it also exposed\\\\nits greatest shortcoming. The same tool that united us to topple dictators eventually tore\\\\nus apart.”. . .\\\\nSource: Thomas L. Friedman, “Social Media: Destroyer or Creator?,” New York Times, February 3, 2016",
-      "explanation": "The article quote explains that social media has the potential to unite people to topple dictators, but also has the shortcoming of tearing society apart, showing it has both positive and negative effects.",
-      "diveDeep": "The Arab Spring of 2011 demonstrated the power of digital media to organize mass protests, but subsequent years showed how the same platforms can spread misinformation, fuel polarization, and assist authoritarian surveillance. Incorrect choices are wrong because the internet is much faster than traditional communication, is used by diverse demographics, and is frequently a source of misinformation rather than always accurate. Regents questions on modern technology and globalization often address the dual nature of social media as a tool for democracy and a source of societal division. The key takeaway is that communication technologies are double-edged swords whose societal impacts depend on how they are used and regulated.",
+      "explanation": "The article explains that social media can bring people together to challenge dictators, but can also tear a society apart. In other words, it can be used to promote very different political ideas.",
       "topic": "Themes & Review",
       "subTopic": "Ancient & Classical"
     },

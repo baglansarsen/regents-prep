@@ -129,7 +129,6 @@ export default {
       "topic": "Number Theory",
       "correct": 3,
       "explanation": "√3 · √3 = 3, −⅔ + ¼, and 5 · √81 = 45 are all rational; only ⅓ + √3 (rational plus irrational) is irrational.",
-      "diveDeep": "A rational plus an irrational is always irrational, while products like √3 · √3 = 3 and √5 · √81 = 9√5... note √81 = 9 is rational but √5 is irrational, so check carefully. Sums and products of two rationals (like ¼ + ⅔) stay rational. The key rule: rational ± irrational = irrational. Watch for perfect-square radicals (√81 = 9) that quietly simplify to rational numbers.",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 2,
       "difficultyRationale": "Requires basic application of algebraic formulas, function evaluation, or solving simple equations."
@@ -183,10 +182,9 @@ export default {
         "2.00"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg1-august-2024/q10.png",
       "explanation": "Average rate of change = (425 − 50) / (350 − 100) = 375 / 250 = 1.50 dollars per book.",
-      "diveDeep": "The average rate of change between two points is the slope: (change in output) / (change in input). Use only the endpoints of the interval (100, $50) and (350, $425), not the values in between. Compute Δprofit ÷ Δbooks = 375 ÷ 250 = 1.5. A common mistake is to use intermediate data points or to invert the fraction (books over dollars).",
       "skill": "modeling",
       "subTopic": "Linear Functions & Graphing",
       "difficulty": 3,
@@ -259,10 +257,9 @@ export default {
         "68"
       ],
       "topic": "Statistics & Probability",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg1-august-2024/q14.png",
-      "explanation": "Total Broadway = 68 girls + 79 boys = 147; girls are 68/147 ≈ 0.463 ≈ 46%... rounding gives about 46–47%, and 68/147 = 46.3% rounds to 46%.",
-      "diveDeep": "This is a conditional percentage from a two-way table: \"percentage of Broadway choosers who were girls\" means girls who chose Broadway divided by the TOTAL who chose Broadway. The denominator is the column total (68 + 79 = 147), not the grand total of all students. Compute 68 ÷ 147 ≈ 46.3%. A common mistake is dividing by the wrong total (all girls, or all students) instead of the Broadway column.",
+      "explanation": "The total who chose Broadway is 68 girls + 79 boys = 147. Girls are 68/147 ≈ 0.463, which is about 46%.",
       "subTopic": "Data & Distributions",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."

@@ -31,7 +31,7 @@ export default {
         "due process",
         "equal protection",
         "elastic clause",
-        "rule of law U.S. Hist. & Gov’t. (Framework)"
+        "rule of law"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2023/context_1_2.png",
@@ -65,7 +65,7 @@ export default {
         "establishing a two-term limit",
         "raising the minimum age",
         "requiring four years of college",
-        "ending the residency clause U.S. Hist. & Gov’t. (Framework)"
+        "ending the residency clause"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2023/context_3_4.png",
@@ -99,7 +99,7 @@ export default {
         "trade agreements",
         "permanent political alliances",
         "foreign travel",
-        "industrial development U.S. Hist. & Gov’t. (Framework)"
+        "industrial development"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2023/context_5_6.png",
@@ -133,7 +133,7 @@ export default {
         "Territorial expansion during the 1800s was achieved through a variety of methods.",
         "Colonial goals had been realized once the Louisiana Purchase was complete.",
         "The annexation of Texas was an effort to avoid war with Mexico.",
-        "The Great Plains was the last area settled. U.S. Hist. & Gov’t. (Framework)"
+        "The Great Plains was the last area settled."
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2023/context_7_8.png",
@@ -168,7 +168,7 @@ export default {
         "the 13th amendment",
         "the Plessy v. Ferguson decision",
         "the Schenck v. United States decision",
-        "the 19th amendment U.S. Hist. & Gov’t. (Framework)"
+        "the 19th amendment"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2023/context_9_10.png",
@@ -203,7 +203,7 @@ export default {
         "It was a contributing factor to the Civil War.",
         "It illustrated the political influence of the Midwest.",
         "It reflected the impact of nationalism on territorial expansion.",
-        "It resulted in a decline in sectional tensions. U.S. Hist. & Gov’t. (Framework)"
+        "It resulted in a decline in sectional tensions."
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2023/context_11_12.png",
@@ -271,7 +271,7 @@ export default {
         "oppose independence movements in Latin America",
         "remain neutral in the affairs of Latin America",
         "become the protector of the Western Hemisphere",
-        "annex the countries of the Western Hemisphere U.S. Hist. & Gov’t. (Framework)"
+        "annex the countries of the Western Hemisphere"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2023/context_16_16.png",
@@ -305,7 +305,7 @@ export default {
         "creation of the Civilian Conservation Corps (CCC)",
         "passage of the Social Security Administration (SSA)",
         "creation of the Federal Communications Commission (FCC)",
-        "passage of the National Labor Relations Act (Wagner Act) U.S. Hist. & Gov’t. (Framework)"
+        "passage of the National Labor Relations Act (Wagner Act)"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2023/context_17_18.png",
@@ -340,7 +340,7 @@ export default {
         "rejection of the Treaty of Versailles",
         "establishment of the Lend-Lease program",
         "nonintervention in the Spanish Civil War",
-        "announcement of the Good Neighbor policy U.S. Hist. & Gov’t. (Framework)"
+        "announcement of the Good Neighbor policy"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2023/context_19_20.png",
@@ -375,7 +375,7 @@ export default {
         "punish Germany as a result of World War II",
         "contain the spread of communism in Europe",
         "increase immigration to the United States",
-        "improve economic relations with the Soviet Union U.S. Hist. & Gov’t. (Framework)"
+        "improve economic relations with the Soviet Union"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2023/context_21_22.png",
@@ -409,7 +409,7 @@ export default {
         "to desegregate the buses and bus terminals in the South",
         "to maintain racial segregation in public transportation",
         "to improve bus safety features throughout the nation",
-        "to protest the United States Supreme Court decision U.S. Hist. & Gov’t. (Framework)"
+        "to protest the United States Supreme Court decision"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2023/context_23_24.png",
@@ -460,7 +460,7 @@ export default {
         "defending human rights",
         "obtaining supplies of natural resources",
         "acquiring new territories",
-        "establishing a military alliance U.S. Hist. & Gov’t. (Framework)"
+        "establishing a military alliance"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2023/context_26_27.png",
@@ -477,7 +477,7 @@ export default {
         "failure of the Berlin airlift",
         "dissatisfaction of East Germans with United States policy",
         "end of the Cold War with the Soviet Union",
-        "Allied victory in World War II U.S. Hist. & Gov’t. (Framework) Answers to the Short-Essay Questions (29 and 30) and the Civic Literacy Essay Question (37) are to be written in the separate essay booklet. Part II SHORT-ESSAY QUESTIONS (SEQs) These Short-Essay Questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Short-Essay Question set consists of two documents. Some of these documents have been edited for the purposes of these questions. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. SEQ Set 1 (Question 29) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Identify means “to put a name to or to name.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Types of Relationships: Cause refers to “something that contributes to the occurrence of an event, the rise of an idea, or the bringing about of a development.” Effect refers to “what happens as a consequence (result, impact, outcome) of an event, an idea, or a development.” Similarity tells how “something is alike or the same as something else.” Difference tells how “something is not alike or not the same as something else.” Turning Point is “a major event, idea, or historical development that brings about significant change. It can be local, regional, national, or global.” U.S. Hist. & Gov’t. (Framework) SEQ Set 1 Directions (Question 29): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 . . . This is not an issue as to whether the people are going hungry or cold in the United States. It is solely a question of the best method by which hunger and cold can be prevented. It is a question as to whether the American people on the one hand will maintain the spirit of charity and of mutual self-help through voluntary giving and the responsibility of local government as distinguished on the other hand from appropriations out of the Federal Treasury for such purposes. My own conviction is strongly that if we break down this sense of responsibility, of individual generosity to individual, and mutual self-help in the country in times of national difficulty and if we start appropriations of this character we have not only impaired something infinitely valuable in the life of the American people but have struck at the roots of self-government. Once this has happened it is not the cost of a few score millions, but we are faced with the abyss of reliance [trap of relying] in [the] future upon Government charity in some form or other. The money involved is indeed the least of the costs to American ideals and American institutions. . . . Source: President Herbert Hoover, Press Statement, February 3, 1931 U.S. Hist. & Gov’t. (Framework) Document 2 . . . More important, a host of unemployed citizens face the grim problem of existence, and an equally great number toil with little return. Only a foolish optimist can deny the dark realities of the moment. . . . Our greatest primary task is to put people to work. This is no unsolvable problem if we face it wisely and courageously. It can be accomplished in part by direct recruiting by the Government itself, treating the task as we would treat the emergency of a war, but at the same time, through this employment, accomplishing greatly needed projects to stimulate and reorganize the use of our natural resources. . . . Source: Franklin D. Roosevelt, Inaugural Address, March 4, 1933 SEQ Set 1 (Question 29) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Support the task with relevant facts and examples You are not required to include a separate introduction or conclusion in your short essay of two or three paragraphs. U.S. Hist. & Gov’t. (Framework) This page left blank intentionally. U.S. Hist. & Gov’t. (Framework) SEQ Set 2 (Question 30) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 2 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Analyze means “to examine a document and determine its elements and its relationships.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Reliability is determined by how accurate and useful the information found in a source is for a specific purpose. U.S. Hist. & Gov’t. (Framework) SEQ Set 2 Directions (Question 30): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 Interrupting the Ceremony Source: Carey Orr, Chicago Daily Tribune, December 27, 1918 (adapted) League of Nations Constitutional Rights U.S. Hist. & Gov’t. (Framework) Document 2 The following is an excerpt from a Senate speech given by Senator Robert La Follette opposing United States membership in the League of Nations. . . . We have already paid a fearful price for our participation in the late war. It has cost us the lives of more than 50,000 of our finest young men slain in battle, and over 200,000 maimed and wounded, and many thousands of others who lost their lives through disease growing out of the war. It has cost us some thirty billions of dollars, most of which still remains to be wrung from our people—principal and interest—by heartbreaking taxes which must be paid by this and succeeding generations. . . . But, sir, there is one thing which is now demanded of us that we did not bargain for when we entered this war, and that is the surrender of our right to control our own destiny as a Nation. After all, . . . that is what membership in this proposed league of nations is to cost us. Up until the present time we are still free to travel the road which the founders of our Government intended us to travel. We are still free to fulfill the destiny for which we are fitted by the genius of our people, the character of our institutions, our great resources, and our fortunate geographical position. All this we are asked to surrender in order to become a member of this league of nations. . . . We are asked to depart from the traditional policy which our position on the American Continent has enabled us to pursue of keeping free from entangling alliances of European politics, and to become a party to every political scheme that may be hatched in the capitals of Europe or elsewhere in this world of ours. . . . Source: United States Senator Robert M. La Follette, Speech on the League of Nations, November 13, 1919 SEQ Set 2 (Question 30) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 2 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Support the task with relevant facts and examples You are not required to include a separate introduction or conclusion in your short essay of two or three paragraphs. U.S. Hist. & Gov’t. (Framework) Part III CIVIC LITERACY ESSAY (Questions 31–37) This Civic Literacy Essay Question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purpose of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Historical Context: Rights of Native Americans Throughout United States history, many constitutional and civic issues have been debated by Americans. These debates have resulted in efforts by individuals, groups, and governments to address these issues. These efforts have achieved varying degrees of success. One of these constitutional and civic issues is the rights of Native Americans. Task: Read and analyze the documents in . Using information from the documents and your knowledge of United States history, answer the questions that follow each document in . Your answers to the questions will help you write the essay in which you will be asked to • Describe the historical circumstances surrounding this constitutional or civic issue • Explain efforts by individuals, groups, and/or governments to address this constitutional or civic issue • Discuss the impact of the efforts on the United States and/or on American society In developing your answers to Part III, be sure to keep these general definitions in mind: (a) describe means “to illustrate something in words or tell about it” (b) explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationships of” (c) discuss means “to make observations about something using facts, reasoning, and argument; to present in some detail” NAME __________________________________ SCHOOL ________________________________ U.S. Hist. & Gov’t. (Framework) Civic Literacy Essay Short-Answer Questions (31–36) Directions: Analyze the documents and answer the short-answer questions that follow each document in the space provided. Document 1 U.S.–Native American Treaties Virtually all inhabitable land in North America was occupied by Native Americans when Europeans arrived. By the 1990s, Indian [Native American] reservations in the United States represented about 2.5 percent of the country. A study of treaties reveals the changing nature of Indian and white relations. . . . Between 1778 and the early 1800s, federal power over Indians expanded dramatically, especially in the eastern states. Eventually all tribes came to be regarded as quasi-sovereign peoples, not national equals. This view led to diminished tribal control over their destiny, their increasing exploitation, and federal paternalism. Tribes came to be regarded as dependent nations, and treaties were considered in the same light as other statutes of the U.S. Congress. It may come as a surprise that, despite military conflicts between the federal government and various tribes, the United States never formally declared war on hostile Indians. Treaties with Indians were negotiated by the president of the United States and were binding when approved by the Indians and two-thirds of the U.S. Senate. It is important to note that a treaty could not provide funds for Indians; monetary commitments required separate congressional action. Nearly 400 treaties were negotiated. The greatest number, nearly 260, were arranged during the great westward expansion of white settlers following the War of 1812. The majority of these treaties, 230, involved Indian lands. A block of 76 treaties called for Indian removal from their lands and resettlement on other lands. Two tribes, the Potawatomi and Ojibwa (Chippewa), negotiated 42 treaties each, a record number. . . . Source: Wendell H. Oswalt, This Land Was Theirs: A Study of Native North Americans, Eighth Edition, 2006"
+        "Allied victory in World War II"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2023/context_28_28.png",

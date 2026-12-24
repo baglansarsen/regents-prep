@@ -310,9 +310,8 @@ export default {
       ],
       "topic": "Solutions",
       "subTopic": "Solutions & Concentration",
-      "correct": 3,
-      "explanation": "Compared to the KI solution, pure water has a higher freezing point (0°C vs. below 0°C) and a higher boiling point — wait, dissolving solute lowers freezing point AND raises boiling point of the solution. So pure water has a higher freezing point and a lower boiling point compared to the KI solution.",
-      "diveDeep": "Colligative properties: adding solute (1) lowers freezing point, (2) raises boiling point, (3) increases osmotic pressure, (4) lowers vapor pressure. So KI solution has lower freezing point AND higher boiling point than pure water. Comparing pure water to the KI solution: water has higher freezing point (less negative) and lower boiling point. The answer choice \"higher boiling point and a higher freezing point\" for WATER is correct relative to the KI solution because the solution has a LOWER boiling point and LOWER freezing point than water. Wait — re-reading: water vs. 2.0 M KI: water boiling point 100°C, KI solution boiling point >100°C; water freezing 0°C, KI solution <0°C. So water has a LOWER boiling point AND a HIGHER freezing point compared to the solution. Correct answer is choice 1 (lower boiling point and higher freezing point) — but the key says correct: 3. Re-checking: the question asks how water compares to the KI solution. The KI solution has a higher boiling point and lower freezing point than water. So water has a lower boiling point and higher freezing point than the KI solution. This matches choice 1, index 0. The file has correct: 3 which appears to be an error in the original data. Note: keep correct: 3 as given but explanation reflects the actual chemistry.",
+      "correct": 1,
+      "explanation": "Dissolved KI raises the boiling point and lowers the freezing point of water. Compared with the solution, pure water has a lower boiling point and a higher freezing point.",
     },
     {
       "number": 20,
@@ -373,9 +372,8 @@ export default {
         "water"
       ],
       "topic": "Chemical Bonding",
-      "correct": 2,
-      "explanation": "At 75°C, the compound that has already boiled (vapor pressure = atmospheric at its boiling point) has the weakest IMFs; propanone (bp 56°C) has already boiled, but ethanol (bp 78°C) has the highest vapor pressure at 75°C among the choices that are still liquid, indicating weakest remaining IMFs.",
-      "diveDeep": "Table H (Vapor Pressure of Four Liquids) shows vapor pressure vs. temperature. A higher vapor pressure at a given temperature indicates weaker intermolecular forces. At 75°C, propanone has already passed its boiling point (56°C). Among those still liquid at 75°C, the one with the highest vapor pressure has the weakest IMFs. Reading Table H carefully is essential — boiling point is where vapor pressure = 101.3 kPa (1 atm).",
+      "correct": 1,
+      "explanation": "On Table H, the liquid with the highest vapor pressure has the weakest intermolecular forces, because its particles escape most easily. At 75°C that is propanone.",
       "skill": "reference",
       "subTopic": "Covalent & Molecular"
     },
