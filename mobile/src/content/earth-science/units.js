@@ -1,5 +1,6 @@
 import { TOPICS, TOPIC_ICONS } from './questions'
 import { makeLessonApi } from '../_shared/lessonEngine'
+import { pickForLesson } from '../_shared/lessonPick'
 import { orderByDifficulty } from '../_shared/difficulty'
 import { learnLessonQuestions } from '../_shared/learnLesson'
 import { getLearnLesson } from './learn'
@@ -182,7 +183,7 @@ function sliceMixedReviewLessons(pool, lessonIndex, lessonCount) {
   const chunkSize = Math.ceil(pool.length / lessonCount)
   const start = lessonIndex * chunkSize
   const slice = pool.slice(start, start + chunkSize)
-  return orderByDifficulty([...slice].sort(() => Math.random() - 0.5).slice(0, LESSON_SIZE))
+  return orderByDifficulty(pickForLesson(slice, LESSON_SIZE))
 }
 
 // Route each unit to its pool: sub-topic split, skill pool, mixed review, or whole topic.

@@ -24,7 +24,7 @@ try {
  * file sharing is unavailable (e.g. web).
  *
  * Usage:
- *   const { cardRef, sharing, shareCard } = useShareCard()
+ *   const { cardRef, sharing, shareCard, shareText } = useShareCard()
  *   <View ref={cardRef} collapsable={false}><ShareCard ... /></View>
  *   <Button onPress={() => shareCard({ message: 'I scored 92%!' })} />
  */
@@ -65,5 +65,16 @@ export function useShareCard() {
     }
   }, [sharing])
 
-  return { cardRef, sharing, shareCard }
+  // Text on its own, so the link in it can be tapped (an image's can't).
+  const shareText = useCallback(async (message) => {
+    try {
+      const { action } = await Share.share({ message })
+      return action !== Share.dismissedAction
+    } catch (e) {
+      console.warn('[useShareCard] share failed:', e?.message)
+      return false
+    }
+  }, [])
+
+  return { cardRef, sharing, shareCard, shareText }
 }
