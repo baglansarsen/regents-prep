@@ -1,6 +1,6 @@
-import React, { useMemo } from 'react'
+import React, { useId, useMemo } from 'react'
 import { SvgXml } from 'react-native-svg'
-import { reggie, avatar as reggieAvatar, POSES } from './reggie/reggieCharacter'
+import { reggie, avatar as reggieAvatar, POSES, withGradientId } from './reggie/reggieCharacter'
 
 /**
  * Reggie the Dino — the full in-app mascot system (ported from the Regentify
@@ -22,11 +22,12 @@ import { reggie, avatar as reggieAvatar, POSES } from './reggie/reggieCharacter'
 export const BLINKABLE_EYES = ['open', 'look_up', 'sad', 'sparkle', undefined]
 
 export default function ReggieMascot({ pose = 'idle', size = 120, avatar = false, blink = false, style }) {
+  const id = useId()
   const xml = useMemo(() => {
     const base = POSES[pose] || POSES.idle
     const opts = blink && BLINKABLE_EYES.includes(base.eye) ? { ...base, eye: 'blink' } : base
-    return avatar ? reggieAvatar(opts) : reggie(opts)
-  }, [pose, avatar, blink])
+    return withGradientId(avatar ? reggieAvatar(opts) : reggie(opts), id)
+  }, [pose, avatar, blink, id])
 
   return <SvgXml xml={xml} width={size} height={size} style={style} />
 }

@@ -4,6 +4,7 @@ import { PETS } from '../data/petConfig'
 import { useTheme } from '../context/ThemeContext'
 import { PETS_ENABLED } from '../config/features'
 import AnimatedReggie from '../motion/AnimatedReggie'
+import { useReducedMotion } from '../motion/useReducedMotion'
 
 const IDLE_MESSAGES = [
   "You've got this! 💪",
@@ -22,6 +23,8 @@ export default function StudyBuddyCompanion({
   onPress,
 }) {
   const { C } = useTheme()
+  const reduced = useReducedMotion()
+  const mascot  = !PETS_ENABLED   // Reggie moves on his own; the bounce and float below are for pets
   const [bubble, setBubble] = useState(null)
   const bubbleOpacity = useRef(new Animated.Value(0)).current
   const bounceY       = useRef(new Animated.Value(0)).current
@@ -40,6 +43,7 @@ export default function StudyBuddyCompanion({
   }
 
   function bounce() {
+    if (mascot || reduced) return
     Animated.sequence([
       Animated.spring(bounceY, { toValue: -14, useNativeDriver: true, tension: 420, friction: 5 }),
       Animated.spring(bounceY, { toValue: -6,  useNativeDriver: true, tension: 300, friction: 5 }),
@@ -54,6 +58,7 @@ export default function StudyBuddyCompanion({
 
   // Idle gentle float
   useEffect(() => {
+    if (mascot || reduced) return
     const float = Animated.loop(
       Animated.sequence([
         Animated.timing(bounceY, { toValue: -4, duration: 1800, useNativeDriver: true }),
@@ -62,7 +67,7 @@ export default function StudyBuddyCompanion({
     )
     float.start()
     return () => float.stop()
-  }, [])
+  }, [reduced])
 
   // React to milestone messages from parent
   useEffect(() => {
@@ -74,7 +79,6 @@ export default function StudyBuddyCompanion({
 
   // Guard after all hooks. In mascot mode (pets hidden) we render Reggie even
   // without a pet config, so skip the config guard then.
-  const mascot = !PETS_ENABLED
   if (!mascot && (!config || !petType)) return null
 
   const hat = accessories.includes('graduationCap') ? '🎓'
@@ -84,6 +88,27 @@ export default function StudyBuddyCompanion({
             : null
 
   const s = makeStyles(C)
+
+  function onTap() {
+    bounce()
+    showBubble(IDLE_MESSAGES[Math.floor(Math.random() * IDLE_MESSAGES.length)])
+    onPress?.()
+  }
+
+  const character = (
+    <Animated.View style={[s.petWrap, { transform: [{ translateY: bounceY }, { scale: scaleAnim }] }]}>
+      {mascot ? (
+        <AnimatedReggie size={64} pose={bubble && pose === 'idle' ? 'encourage' : pose} saying={bubble} onPress={onTap} />
+      ) : (
+        <>
+          {hat && <Text style={s.hat}>{hat}</Text>}
+          <Text style={s.emoji}>{config.emoji}</Text>
+        </>
+      )}
+      {accessories.includes('sunglasses') && <Text style={s.sunglasses}>🕶️</Text>}
+      {accessories.includes('tinyBackpack') && <Text style={s.backpack}>🎒</Text>}
+    </Animated.View>
+  )
 
   return (
     <View style={s.container} pointerEvents="box-none">
@@ -96,28 +121,7 @@ export default function StudyBuddyCompanion({
         </Animated.View>
       )}
 
-      <TouchableOpacity
-        activeOpacity={0.85}
-        onPress={() => {
-          bounce()
-          const idx = Math.floor(Math.random() * IDLE_MESSAGES.length)
-          showBubble(IDLE_MESSAGES[idx])
-          onPress?.()
-        }}
-      >
-        <Animated.View style={[s.petWrap, { transform: [{ translateY: bounceY }, { scale: scaleAnim }] }]}>
-          {mascot ? (
-            <AnimatedReggie size={64} pose={pose} />
-          ) : (
-            <>
-              {hat && <Text style={s.hat}>{hat}</Text>}
-              <Text style={s.emoji}>{config.emoji}</Text>
-            </>
-          )}
-          {accessories.includes('sunglasses') && <Text style={s.sunglasses}>🕶️</Text>}
-          {accessories.includes('tinyBackpack') && <Text style={s.backpack}>🎒</Text>}
-        </Animated.View>
-      </TouchableOpacity>
+      {mascot ? character : <TouchableOpacity activeOpacity={0.85} onPress={onTap}>{character}</TouchableOpacity>}
     </View>
   )
 }
