@@ -1,48 +1,22 @@
-import React, { useEffect, useRef } from 'react'
-import { Animated } from 'react-native'
+import React, { useEffect, useState } from 'react'
 import AnimatedReggie from './AnimatedReggie'
-import { NATIVE_DRIVER, SPRING } from './tokens'
-import { useReducedMotion } from './useReducedMotion'
+
+const SETTLE_MS = 1700
 
 /**
- * Reggie with a one-shot reaction when he appears:
- *   encourage / celebrate → hop with a squash-and-stretch landing
- *   oops                  → droop (sink + tilt), then settle
- * Remount (or change `pose`) to react again. Static under Reduce Motion.
+ * Reggie's one-shot reaction to an answer or a result, then the pose he holds
+ * afterwards (`settleTo`): after a miss he moves on to working it out instead
+ * of staying sad. Remount to react again. Other props go to <AnimatedReggie>.
  */
-export default function ReactingReggie({ pose = 'idle', size = 48, style }) {
-  const reduced = useReducedMotion()
-  const y = useRef(new Animated.Value(0)).current
-  const sy = useRef(new Animated.Value(1)).current
-  const tilt = useRef(new Animated.Value(0)).current
+export default function ReactingReggie({ pose = 'idle', settleTo, look, size = 48, ...rest }) {
+  const [settled, setSettled] = useState(false)
 
   useEffect(() => {
-    if (reduced) return
-    const sp = (v, to, cfg = SPRING.bouncy) => Animated.spring(v, { toValue: to, ...cfg, useNativeDriver: NATIVE_DRIVER })
-    const tm = (v, to, d) => Animated.timing(v, { toValue: to, duration: d, useNativeDriver: NATIVE_DRIVER })
-    let a
-    if (pose === 'encourage' || pose === 'celebrate') {
-      y.setValue(0); sy.setValue(1)
-      a = Animated.sequence([
-        tm(sy, 0.88, 70),                                        // crouch
-        Animated.parallel([tm(y, -12, 160), tm(sy, 1.06, 160)]), // spring up, stretch
-        Animated.parallel([sp(y, 0), sp(sy, 1)]),                // land, settle
-      ])
-    } else if (pose === 'oops') {
-      a = Animated.sequence([
-        Animated.parallel([tm(y, 4, 160), tm(tilt, -1, 160)]),
-        Animated.parallel([sp(y, 0, SPRING.gentle), sp(tilt, 0, SPRING.gentle)]),
-      ])
-    }
-    a?.start()
-    return () => a?.stop()
-  }, [pose, reduced])
+    setSettled(false)
+    if (!settleTo) return
+    const timer = setTimeout(() => setSettled(true), SETTLE_MS)
+    return () => clearTimeout(timer)
+  }, [pose, settleTo])
 
-  const rotate = tilt.interpolate({ inputRange: [-1, 0], outputRange: ['-8deg', '0deg'] })
-
-  return (
-    <Animated.View style={[style, { transform: [{ translateY: y }, { rotate }, { scaleY: sy }] }]}>
-      <AnimatedReggie pose={pose} size={size} />
-    </Animated.View>
-  )
+  return <AnimatedReggie pose={settled ? settleTo : pose} look={settled ? look : undefined} size={size} {...rest} />
 }

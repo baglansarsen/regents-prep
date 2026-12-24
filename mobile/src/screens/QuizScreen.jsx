@@ -36,6 +36,9 @@ import PressableDuo from '../motion/PressableDuo'
 import ProgressBar from '../motion/ProgressBar'
 import AnswerChoice, { verdictFor } from '../motion/AnswerChoice'
 import ReactingReggie from '../motion/ReactingReggie'
+import { PETS_ENABLED } from '../config/features'
+import { readingMs } from '../components/PathReggie'
+import { DIZZY_LINE, quizTips } from '../utils/reggieLines'
 import { useReducedMotion } from '../motion/useReducedMotion'
 import { logActivity } from '../utils/activityLogger'
 import { skipUnlocksKey } from '../utils/storageKeys'
@@ -44,6 +47,8 @@ import { getEasier as easierFromPool } from '../content/_shared/difficulty'
 import ExamImage from '../components/ExamImage'
 
 const LETTERS = ['A', 'B', 'C', 'D']
+const STUCK_MS = 30000
+const READING = { x: -1, y: 0.8 }   // Reggie's eye on the question, below and left of him
 const LETTER_COLORS = ['#34B3F1', '#7C5CFC', '#FF9600', '#FF5A5F']
 
 const getTutorHint = (q) => {
@@ -113,12 +118,20 @@ export default function QuizScreen({ route, navigation }) {
   const [repeatIntro,   setRepeatIntro]   = useState(false)  // full-screen Reggie before the repeat round
   const [endGateParams, setEndGateParams] = useState(null)   // Results nav params, held while the end-of-lesson refill gate shows
 
-  // Reggie says something in the speech bubble for ~2.4s.
+  // Reggie says something in the speech bubble for as long as it takes to read.
+  const bubbleTimer = useRef(null)
+  const hushReggie = useCallback(() => {
+    clearTimeout(bubbleTimer.current)
+    setShowBubble(false)
+    setPetSay(null)
+  }, [])
   const dinoSay = useCallback((msg) => {
+    clearTimeout(bubbleTimer.current)
     setPetSay(msg)
     setShowBubble(true)
-    setTimeout(() => { setShowBubble(false); setPetSay(null) }, 2400)
+    bubbleTimer.current = setTimeout(hushReggie, readingMs(msg))
   }, [])
+  useEffect(() => () => clearTimeout(bubbleTimer.current), [])
 
   // ── Study time session tracking ───────────────────────────────────────────
   const sessionSecondsRef = useRef(0)
@@ -174,6 +187,36 @@ export default function QuizScreen({ route, navigation }) {
     getEasier: easyPool.length && !isDailyTrap ? getEasier : null,
   })
 
+  // ── Reggie in the top bar: a tap gets a tip ─────────────
+  // The challenge and the checkup measure what a student knows, so no tips there.
+  const tips    = useMemo(() => (isChallenge || isCheckup ? [] : quizTips(subject, topic, lessonIndex)), [subject, topic, lessonIndex, isChallenge, isCheckup])
+  const nextTip = useRef(0)
+  const tapReggie = (kind) => {
+    if (kind === 'dizzy') dinoSay(DIZZY_LINE)
+    else if (tips.length) dinoSay(tips[nextTip.current++ % tips.length])
+    else dinoSay('No tip for this one. Read it twice, then rule out what can’t be right.')
+  }
+
+  // A tip is for the question on screen: it goes once that is answered.
+  useEffect(() => { if (phase !== 'answering') hushReggie() }, [phase])
+
+  // No answer picked for a while → he starts thinking too, and once per lesson
+  // mentions that he has tips. Nothing is timed or taken away.
+  const [stuck, setStuck] = useState(false)
+  const offeredTip = useRef(false)
+  useEffect(() => {
+    setStuck(false)
+    if (phase !== 'answering' || selected !== null || isWritten) return
+    const timer = setTimeout(() => {
+      setStuck(true)
+      if (tips.length && !offeredTip.current) {
+        offeredTip.current = true
+        dinoSay('Stuck? Tap me for a tip.')
+      }
+    }, STUCK_MS)
+    return () => clearTimeout(timer)
+  }, [index, inRepeat, repeatIndex, phase, selected, isWritten])
+
   const scrollRef  = useRef(null)
   const slideAnim  = useRef(new Animated.Value(300)).current
   const pulseAnim  = useRef(new Animated.Value(1)).current
@@ -185,7 +228,7 @@ export default function QuizScreen({ route, navigation }) {
   const petScale   = useRef(new Animated.Value(1)).current
 
   function animatePetCorrect() {
-    if (reducedMotion) return
+    if (reducedMotion || !PETS_ENABLED) return   // Reggie reacts in the feedback panel
     Animated.sequence([
       Animated.spring(petBounceY, { toValue: -14, useNativeDriver: true, tension: 400, friction: 6 }),
       Animated.spring(petBounceY, { toValue: -6,  useNativeDriver: true, tension: 300, friction: 5 }),
@@ -199,7 +242,7 @@ export default function QuizScreen({ route, navigation }) {
   }
 
   function animatePetIncorrect() {
-    if (reducedMotion) return
+    if (reducedMotion || !PETS_ENABLED) return
     Animated.sequence([
       Animated.timing(petShakeX, { toValue:  8, duration: 50, useNativeDriver: true }),
       Animated.timing(petShakeX, { toValue: -8, duration: 50, useNativeDriver: true }),
@@ -489,12 +532,24 @@ export default function QuizScreen({ route, navigation }) {
                 { scale: petScale },
               ],
             }}>
-              <TouchableOpacity
-                onPress={() => { setShowBubble(true); setTimeout(() => setShowBubble(false), 2200) }}
-                activeOpacity={0.85}
-              >
-                <PetWidget mini size={44} />
-              </TouchableOpacity>
+              {PETS_ENABLED ? (
+                <TouchableOpacity
+                  onPress={() => { setShowBubble(true); setTimeout(() => setShowBubble(false), 2200) }}
+                  activeOpacity={0.85}
+                >
+                  <PetWidget mini size={44} />
+                </TouchableOpacity>
+              ) : (
+                <AnimatedReggie
+                  size={48}
+                  breathe={false}
+                  pose={stuck ? 'think' : 'idle'}
+                  look={READING}
+                  saying={showBubble ? petSay : null}
+                  onPress={tapReggie}
+                  accessibilityHint={tips.length ? 'Gives a tip' : undefined}
+                />
+              )}
             </Animated.View>
             <View style={s.scoreChip}>
               <Text style={[T.body, { color: C.warn }]}>⭐ {score}</Text>
@@ -644,7 +699,14 @@ export default function QuizScreen({ route, navigation }) {
           {/* Header row: Reggie reacts + result + combo badge */}
           <View style={s.feedbackHeader}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-              <ReactingReggie key={`reggie-${index}`} size={48} pose={isCorrect ? 'encourage' : 'oops'} />
+              <ReactingReggie
+                key={`reggie-${index}-${repeatIndex}`}
+                size={64}
+                breathe={false}
+                // Five in a row earns the cap toss; after a miss he turns to the explanation.
+                pose={!isCorrect ? 'oops' : streak >= 5 ? 'celebrate' : 'encourage'}
+                settleTo={isCorrect ? 'encourage' : 'think'}
+              />
               <Text style={[T.h2, { color: isCorrect ? C.correct : C.wrong }]}>
                 {isCorrect ? '🎉 Correct!' : '❌ Incorrect'}
               </Text>
@@ -708,13 +770,12 @@ export default function QuizScreen({ route, navigation }) {
         </Animated.View>
       )}
 
-      {/* Speech bubble from top-bar pet tap */}
+      {/* Speech bubble from top-bar pet tap; it can cover the question, so a tap closes it */}
       {showBubble && (
-        <View style={[s.bubble, { backgroundColor: C.surface }]} pointerEvents="none">
-          <Text style={[s.bubbleText, { color: C.text }]}>{petSay ?? getPetMessage() ?? 'You got this! 💪'}</Text>
-        </View>
+        <TouchableOpacity style={[s.bubble, { backgroundColor: C.surface }]} onPress={hushReggie} activeOpacity={0.85} accessibilityHint="Closes this message">
+          <Text style={[s.bubbleText, { color: C.text }]} accessibilityLiveRegion="polite">{petSay ?? getPetMessage() ?? 'You got this! 💪'}</Text>
+        </TouchableOpacity>
       )}
-
 
       {/* ── Out of energy: a non-blocking banner during the lesson. The student
             finishes uninterrupted (wrong answers already cost nothing at 0); the
@@ -1203,7 +1264,7 @@ function makeStyles(C, insets) {
       right:        16,
       borderRadius: 12,
       padding:      10,
-      maxWidth:     180,
+      maxWidth:     250,
       borderWidth:  1,
       borderColor:  C.border,
       shadowColor:  '#000',
@@ -1212,7 +1273,7 @@ function makeStyles(C, insets) {
       elevation:    6,
       zIndex:       60,
     },
-    bubbleText: { fontSize: 12, color: C.text, lineHeight: 16 },
+    bubbleText: { ...T.small, fontSize: 14, color: C.text, lineHeight: 19 },
 
     feedbackPanel: {
       position:             'absolute',

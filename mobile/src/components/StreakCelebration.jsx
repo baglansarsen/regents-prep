@@ -209,7 +209,7 @@ export default function StreakCelebration({ event, onClose, weekDays, streak, rp
 
           {/* Pet cheering along */}
           <View style={s.petRow}>
-            <PetWidget size={84} />
+            <PetWidget size={84} pose={isBroken ? 'encourage' : 'celebrate'} />
           </View>
 
           {/* Freeze status chip (positive states) */}

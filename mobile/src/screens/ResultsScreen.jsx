@@ -253,7 +253,7 @@ export default function ResultsScreen({ route, navigation }) {
         <View style={{ width: 120, height: 120, marginBottom: 8 }}>
           {at('reggie') && (
             <Reveal shown from="pop">
-              <ReactingReggie size={120} pose={passed ? 'celebrate' : 'encourage'} />
+              <ReactingReggie size={120} pose={passed ? 'celebrate' : 'encourage'} onPress={() => {}} />
             </Reveal>
           )}
         </View>

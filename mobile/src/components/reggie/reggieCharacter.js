@@ -141,4 +141,64 @@ export const POSES = {
   sleep:     { eye: 'sleep',   mouth: 'small', armL: 'tuck_l',  armR: 'tuck_r',  pose: 'sleep', props: ['zzz'] },
 }
 
+// ─── Layers ───────────────────────────────────────────────────────────────────
+// The same artwork cut into parts, so motion/ReggieRig.jsx can move an arm, the
+// tail, the cap or the pupil on its own. Every layer keeps the full 512 viewBox:
+// stacked with no transforms, they draw exactly what reggie() draws.
+
+const OPEN_EYES = {
+  open:    { pupil: [8, 6, 26],  glints: [[18, -4, 9], [-2, 14, 5]] },
+  sparkle: { pupil: [8, 4, 25],  glints: [[18, -6, 9], [-2, 12, 5]] },
+  look_up: { pupil: [6, -16, 24], glints: [[15, -24, 8]] },
+  sad:     { pupil: [2, 10, 24], glints: [[10, 3, 7]] },
+}
+
+export const isOpenEye = (key) => !!OPEN_EYES[key]
+
+function pupil(key) {
+  const { pupil: [x, y, r], glints } = OPEN_EYES[key]
+  const dot = ([dx, dy, rad], fill) => `<circle cx="${298 + dx}" cy="${226 + dy}" r="${rad}" fill="${fill}"/>`
+  return dot([x, y, r], C.ink) + glints.map((g) => dot(g, C.white)).join('')
+}
+
+function eyeWhite(key) {
+  const brow = key === 'sad' ? `<path d="M262 196 Q286 186 312 198" fill="none" stroke="${C.deep}" stroke-width="9" stroke-linecap="round"/>` : ''
+  return `<circle cx="298" cy="226" r="50" fill="${C.white}"/>${brow}`
+}
+
+const LAYERS = {
+  tail,
+  spikes,
+  body: () => bodyShape() + belly() + snout(),
+  feet,
+  arm,
+  cap: () => cap(0),
+  eyeWhite,
+  pupil,
+  eyeClosed: eye,
+  mouth,
+  prop: (key) => props([key]),
+}
+
+const layerCache = {}
+
+/** One part of Reggie as an SVG string, e.g. reggieLayer('arm', 'wave_r'). */
+export function reggieLayer(part, key) {
+  const id = `${part}:${key ?? ''}`
+  if (!layerCache[id]) {
+    const defs = part === 'body'
+      ? `<defs><linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.bodyTop}"/><stop offset="1" stop-color="${C.bodyBot}"/></linearGradient></defs>`
+      : ''
+    layerCache[id] = `<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">${defs}${LAYERS[part](key)}</svg>`
+  }
+  return layerCache[id]
+}
+
+/**
+ * Browsers resolve url(#bodyG) to the first match in the page. When that first
+ * Reggie is on a hidden screen, every other Reggie loses his body color, so
+ * each one needs its own gradient id (pass React's useId()).
+ */
+export const withGradientId = (xml, id) => xml.replaceAll('bodyG', `bodyG${id.replace(/\W/g, '')}`)
+
 export const REGGIE_COLORS = C

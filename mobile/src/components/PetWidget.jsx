@@ -18,7 +18,26 @@ const PARTICLE_POSITIONS = [
   { bottom: 10, right: 5  },
 ]
 
-export default function PetWidget({ size = 120, onPress, onLongPress, mini = false, isSpeaking = false }) {
+// Reggie's pose for each pet reaction, while pets are hidden.
+const REGGIE_REACTIONS = {
+  cheer:        'encourage',
+  root_for_you: 'encourage',
+  sympathetic:  'encourage',
+  happy_dance:  'celebrate',
+  sad:          'oops',
+}
+
+/** The study buddy: the chosen pet, or Reggie (in `pose` between reactions) while pets are hidden. */
+export default function PetWidget(props) {
+  return PETS_ENABLED ? <Pet {...props} /> : <ReggieWidget {...props} />
+}
+
+function ReggieWidget({ size = 120, pose = 'idle', onPress, mini = false }) {
+  const { activeReaction } = usePetContext()
+  return <AnimatedReggie size={size} pose={REGGIE_REACTIONS[activeReaction] ?? pose} breathe={!mini} onPress={onPress} />
+}
+
+function Pet({ size = 120, onPress, onLongPress, mini = false, isSpeaking = false }) {
   const { pet, activeReaction, activeFloatMessage, petPet } = usePetContext()
   const config = PETS.find((p) => p.id === pet.petType)
 
@@ -186,34 +205,6 @@ export default function PetWidget({ size = 120, onPress, onLongPress, mini = fal
       idleRef.current?.start()
     })
   }, [activeReaction])
-
-  // ── Mascot mode (pets hidden) — render Reggie, still reacting to cheer/sad ──
-  // Reuses the shared animation values above (driven by the activeReaction
-  // effect and, in the quiz, by the parent's wrapper), so the buddy keeps its
-  // bounce/shake without the pet engine.
-  if (!PETS_ENABLED) {
-    const reggie = (
-      <Animated.View
-        style={{
-          opacity,
-          transform: [
-            { translateX },
-            { translateY },
-            { scale },
-            { rotate: rotateZ.interpolate({ inputRange: [-1, 1], outputRange: ['-60deg', '60deg'] }) },
-          ],
-        }}
-      >
-        <AnimatedReggie size={size} breathe={!mini} />
-      </Animated.View>
-    )
-    if (!onPress && !onLongPress) return reggie
-    return (
-      <TouchableOpacity onPress={onPress} onLongPress={onLongPress} activeOpacity={0.85}>
-        {reggie}
-      </TouchableOpacity>
-    )
-  }
 
   if (!pet.chosen || !config) return null
 

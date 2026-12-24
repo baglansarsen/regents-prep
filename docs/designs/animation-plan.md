@@ -16,6 +16,7 @@ Scope: `mobile/` only. Native, web PWA and iPhone Duo must all work.
 | 3 Home path | ✅ | StartCallout, UnlockPop, PressScale, scroll-to-node, animated unit bars |
 | 4 Rewards travel | ✅ | RewardFlight (RP → top bar), streak flicker, LevelUpCelebration |
 | 5 Reggie alive | ✅ code-only | AnimatedReggie (breathe/blink/pose cross-fade), useReggieReaction. **Rive version still needs art.** |
+| 7 Reggie, jointed | ✅ code-only | ReggieRig: the same SVG cut into layers, so arms, tail, cap, pupil, lids and mouth move on their own (`reggieMoves.js` holds the choreography). He answers taps, stands by the current lesson on Home, coaches the "Learn it first" question, and gives tips in a lesson. Not yet measured on an older phone. |
 | 6 Guardrails | ✅ | Reduce Motion verified on every surface (web, `prefers-reduced-motion`); fold/unfold mid-celebration responsive at Duo sizes; Home idle ≈61 commits/s on web (same as before the work) |
 
 In-app toggles shipped (§5.4): Profile → Settings → **Sound Effects** and **Reduce Animations** (device-level; the OS Reduce Motion setting still wins and locks the switch on).

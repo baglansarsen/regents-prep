@@ -6,12 +6,14 @@ import { T } from '../styles/duo'
 import LessonFigure from '../components/LessonFigure'
 import PressableDuo from '../motion/PressableDuo'
 import AnswerChoice from '../motion/AnswerChoice'
+import ReactingReggie from '../motion/ReactingReggie'
+import SpeechBubble from '../motion/SpeechBubble'
 import { hapticSuccess, hapticTick } from '../utils/haptics'
 
 /**
  * "Learn it first": the idea, one worked example and one guided question,
- * shown before a lesson's exam questions. The guided question is not scored,
- * costs no energy, and can be retried until it is right.
+ * shown before a lesson's exam questions. Reggie coaches the guided question,
+ * which is not scored, costs no energy, and can be retried until it is right.
  */
 export default function LearnScreen({ route, navigation }) {
   const { lesson, quizParams } = route.params
@@ -23,6 +25,9 @@ export default function LearnScreen({ route, navigation }) {
   const [picked, setPicked] = useState(null)
   const solved = picked === tryIt.correct
   const count = quizParams.questionSet.length
+  const coachLine = picked == null
+    ? 'Your turn. This one isn’t scored, so take a guess if you’re not sure.'
+    : `${tryIt.feedback[picked]}${solved ? '' : ' Try again.'}`
 
   function pick(i) {
     if (solved) return
@@ -51,7 +56,7 @@ export default function LearnScreen({ route, navigation }) {
         ref={scrollRef}
         contentContainerStyle={s.scroll}
         showsVerticalScrollIndicator={false}
-        // Feedback appears under the last choice; keep it in view.
+        // Reggie answers under the last choice; keep him in view.
         onContentSizeChange={() => { if (picked != null) scrollRef.current?.scrollToEnd({ animated: true }) }}
         onLayout={() => { if (solved) scrollRef.current?.scrollToEnd({ animated: true }) }}
       >
@@ -108,11 +113,20 @@ export default function LearnScreen({ route, navigation }) {
               </AnswerChoice>
             )
           })}
-          {picked != null && (
-            <Text style={s.feedback} accessibilityLiveRegion="polite">
-              {tryIt.feedback[picked]}{solved ? '' : ' Try again.'}
-            </Text>
-          )}
+          <View style={s.coach}>
+            <ReactingReggie
+              key={picked ?? 'intro'}
+              size={76}
+              pose={picked == null ? 'idle' : solved ? 'celebrate' : 'oops'}
+              settleTo={picked == null ? undefined : solved ? 'encourage' : 'think'}
+              saying={coachLine}
+            />
+            <SpeechBubble
+              text={coachLine}
+              tone={picked == null ? undefined : solved ? C.correct : C.wrong}
+              style={s.coachBubble}
+            />
+          </View>
         </View>
       </ScrollView>
 
@@ -154,7 +168,8 @@ function makeStyles(C) {
 
     choice:  { borderWidth: 2, borderColor: C.border, borderRadius: 14, paddingVertical: 13, paddingHorizontal: 16, marginBottom: 10 },
     choiceText: { ...T.body, fontSize: 16, color: C.text },
-    feedback: { ...T.body, color: C.text, marginTop: 4 },
+    coach:   { flexDirection: 'row', alignItems: 'flex-end', gap: 12, marginTop: 8, marginLeft: -6 },
+    coachBubble: { flex: 1, marginBottom: 14 },
 
     footer:  { paddingHorizontal: 20, paddingTop: 10, paddingBottom: 14, borderTopWidth: 1, borderTopColor: C.border, backgroundColor: C.bg },
   })

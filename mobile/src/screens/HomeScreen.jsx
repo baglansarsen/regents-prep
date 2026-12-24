@@ -67,6 +67,8 @@ import { mistakeLabelOf, stickiestTopicOf } from '../utils/reviewQueue'
 import { useDailyTrap } from '../hooks/useDailyTrap'
 import { useLayout } from '../hooks/useLayout'
 import StartCallout from '../motion/StartCallout'
+import PathReggie from '../components/PathReggie'
+import { homeLines } from '../utils/reggieLines'
 import UnlockPop, { newlyUnlocked } from '../motion/UnlockPop'
 import PressScale from '../motion/PressScale'
 import Burst from '../motion/Burst'
@@ -1101,6 +1103,13 @@ export default function HomeScreen({ navigation }) {
                 {isFirstActive && !justUnlocked.includes(nodeKey) && (
                   <StartCallout color={unit.color ?? C.brand} style={s.startCallout} />
                 )}
+                {isFirstActive && !PETS_ENABLED && (
+                  <PathReggie
+                    side={offsetX < 0 ? 'right' : 'left'}
+                    nodeSize={NODE_SIZE}
+                    lines={homeLines({ subject, unit, lessonIndex, streak, studiedToday })}
+                  />
+                )}
                 <UnlockPop active={justUnlocked.includes(nodeKey)}>
                 <PressScale
                   accessibilityLabel={`${label}${lessonLocked ? ', locked' : done ? ', completed' : ''}`}
@@ -1165,32 +1174,20 @@ export default function HomeScreen({ navigation }) {
 
         {/* Pet companion — compact; the full buddy hub (feed, play, dig, shop,
             trivia) now lives on its own Pet screen so home stays lesson-focused. */}
-        {pet.chosen && (
-          PETS_ENABLED ? (
-            <TouchableOpacity
-              style={[s.goalCard, elevatedCard(C), glassStyle]}
-              onPress={() => navigation.navigate('Pet')}
-              activeOpacity={0.85}
-            >
-              <PetWidget size={56} onPress={() => navigation.navigate('Pet')} />
-              <View style={{ flex: 1, marginLeft: 14 }}>
-                <Text style={[T.h3, { color: C.text }]}>{pet.name ?? 'Your buddy'}</Text>
-                <Text style={[T.small, { color: C.textMuted, marginTop: 2 }]}>Tap to feed, play & dig</Text>
-              </View>
-              <Text style={[T.label, { color: C.textDim }]}>{'VISIT\n›'}</Text>
-            </TouchableOpacity>
-          ) : (
-            /* Pets hidden — show Reggie as a non-interactive study buddy */
-            <View style={[s.goalCard, elevatedCard(C), glassStyle]}>
-              <PetWidget size={56} />
-              <View style={{ flex: 1, marginLeft: 14 }}>
-                <Text style={[T.h3, { color: C.text }]}>Reggie</Text>
-                <Text style={[T.small, { color: C.textMuted, marginTop: 2 }]}>Your study buddy — keep going! 🦕</Text>
-              </View>
+        {PETS_ENABLED && pet.chosen && (
+          <TouchableOpacity
+            style={[s.goalCard, elevatedCard(C), glassStyle]}
+            onPress={() => navigation.navigate('Pet')}
+            activeOpacity={0.85}
+          >
+            <PetWidget size={56} onPress={() => navigation.navigate('Pet')} />
+            <View style={{ flex: 1, marginLeft: 14 }}>
+              <Text style={[T.h3, { color: C.text }]}>{pet.name ?? 'Your buddy'}</Text>
+              <Text style={[T.small, { color: C.textMuted, marginTop: 2 }]}>Tap to feed, play & dig</Text>
             </View>
-          )
+            <Text style={[T.label, { color: C.textDim }]}>{'VISIT\n›'}</Text>
+          </TouchableOpacity>
         )}
-
 
         {/* Daily quest card — tapping a topic-focus quest starts that quiz */}
         {questData && pet.chosen && (
