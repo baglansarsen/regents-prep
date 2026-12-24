@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { View, Text, TouchableOpacity, ScrollView, StyleSheet } from 'react-native'
+import { Ionicons } from '@expo/vector-icons'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
@@ -55,7 +56,7 @@ export default function ProfileScreen({ navigation }) {
           <View style={{ flex: 1, marginLeft: 16 }}>
             <Text style={[T.h2, { color: C.text }]} numberOfLines={1}>{displayName}</Text>
             <Text style={[T.small, { color: C.textMuted, marginTop: 1 }]} numberOfLines={1}>
-              {user?.email ?? 'Guest Account'}
+              {user?.isAnonymous ? 'Guest account' : user?.email ?? user?.providerData?.[0]?.email ?? 'Signed in'}
             </Text>
             <View style={s.metaRow}>
               <Text style={[T.small, { color: C.brand }]}>⭐ Lv {level.level}</Text>
@@ -66,6 +67,23 @@ export default function ProfileScreen({ navigation }) {
             </View>
           </View>
         </View>
+
+        {user?.isAnonymous && (
+          <TouchableOpacity
+            style={s.save}
+            onPress={() => navigation.navigate('SaveProgress')}
+            activeOpacity={0.8}
+            accessibilityRole="button"
+          >
+            <View style={{ flex: 1 }}>
+              <Text style={[T.h3, { color: C.text }]}>Save your progress</Text>
+              <Text style={[T.small, { color: C.textMuted, marginTop: 2 }]}>
+                It’s only on this phone. Add an account to keep it.
+              </Text>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={C.brand} />
+          </TouchableOpacity>
+        )}
 
         {/* ── Progress | Settings segmented control ── */}
         <View style={s.segment}>
@@ -107,6 +125,11 @@ function makeStyles(C) {
     avatarRing: { width: 76, height: 76, borderRadius: 38, borderWidth: 3, alignItems: 'center', justifyContent: 'center' },
     avatar:     { width: 66, height: 66, borderRadius: 33, alignItems: 'center', justifyContent: 'center' },
     metaRow:    { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 8 },
+
+    save: {
+      flexDirection: 'row', alignItems: 'center', gap: 12, marginHorizontal: 16, marginBottom: 12, padding: 16,
+      borderRadius: 16, borderWidth: 2, borderColor: C.brand, backgroundColor: C.brandBg,
+    },
 
     segment: { flexDirection: 'row', gap: 10, marginHorizontal: 16, marginBottom: 12 },
     segPill: { flex: 1, alignItems: 'center' },

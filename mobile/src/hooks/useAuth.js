@@ -115,12 +115,6 @@ export function useAuth() {
     await signInAnonymously(auth)
   }
 
-  async function linkEmailToGuest(email, password, displayName) {
-    const credential = EmailAuthProvider.credential(email, password)
-    const cred = await linkWithCredential(auth.currentUser, credential)
-    if (displayName) await updateProfile(cred.user, { displayName })
-  }
-
   async function signInWithGoogle() {
     if (Platform.OS === 'web') {
       const { signInWithPopup } = require('firebase/auth')
@@ -147,6 +141,22 @@ export function useAuth() {
       const name = [fullName.givenName, fullName.familyName].filter(Boolean).join(' ')
       if (name) await updateProfile(userCred.user, { displayName: name })
     }
+  }
+
+  // Turns the guest into a real account. The uid stays the same, so everything
+  // saved under it stays theirs. method: 'google' | 'apple' | 'email'.
+  async function linkGuest(method, { email, password } = {}) {
+    if (method === 'google' && Platform.OS === 'web') {
+      const { linkWithPopup } = require('firebase/auth')
+      const { googleProvider } = require('../firebase')
+      await linkWithPopup(auth.currentUser, googleProvider)
+      return
+    }
+    const credential =
+      method === 'google' ? await getGoogleCredentialNative()
+      : method === 'apple' ? (await getAppleCredential()).credential
+      : EmailAuthProvider.credential(email, password)
+    await linkWithCredential(auth.currentUser, credential)
   }
 
   async function logOut() {
@@ -209,7 +219,7 @@ export function useAuth() {
     signInWithEmail,
     signUpWithEmail,
     signInAsGuest,
-    linkEmailToGuest,
+    linkGuest,
     signInWithGoogle,
     signInWithApple,
     logOut,
