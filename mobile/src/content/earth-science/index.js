@@ -3,6 +3,7 @@ export { flashcards, FLASHCARD_TOPIC_LIST } from './flashcards'
 export { ACHIEVEMENTS as achievements } from './achievements'
 export { UNITS, getLessonQuestions, getByTopic, buildDiagnosticSet, getWritten, getBySkill } from './units'
 export { STRATEGIES as strategies } from './strategies'
+export { getLearnLesson } from './learn'
 
 import { TOPICS } from './questions'
 import { allQuestions, getByTopic, ES_EXAMS, ES_TOPIC_MAP } from './units'
@@ -11,6 +12,7 @@ import { visibleQuestions } from '../regents-exams/hiddenQuestions'
 export const questions = allQuestions()
 
 export const TOPIC_ORDER = [
+  TOPICS.STARS_BIG_BANG,
   TOPICS.ROCKS,
   TOPICS.SCIENCE_PRACTICES,
   TOPICS.SURFACE_PROCESSES,
@@ -41,9 +43,10 @@ export const TOPIC_ORDER = [
 export function getExamContextQuestions(topic) {
   const normTopic = Object.values(TOPICS).includes(topic) ? topic : ES_TOPIC_MAP[topic]
   const all = ES_EXAMS.flatMap(visibleQuestions)
+  // Past-exam questions only: the app presents this mode as Regents material.
   // Match the sub-topic units (Geology/Astronomy split) by subTopic; everything
   // else by the normalized topic map. Skill units (Science Practices) get none.
-  const filtered = all.filter((q) => q.context && (q.subTopic === normTopic || ES_TOPIC_MAP[q.topic] === normTopic))
+  const filtered = all.filter((q) => q.context && !q.original && (q.subTopic === normTopic || ES_TOPIC_MAP[q.topic] === normTopic))
 
   const groups = {}
   filtered.forEach((q) => {

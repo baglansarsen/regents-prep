@@ -523,6 +523,9 @@ export default function QuizScreen({ route, navigation }) {
             </View>
           )}
           <Animated.View style={[s.questionCard, cardShadow(C.shadow), { transform: [{ scale: pulseAnim }] }]}>
+            {currentQuestion.original ? (
+              <Text style={[T.small, { color: C.textMuted, marginBottom: 8 }]}>Practice question, not from a past exam</Text>
+            ) : null}
             {currentQuestion.context ? (
               <Text style={[T.small, { color: C.textMuted, marginBottom: 8, fontStyle: 'italic', lineHeight: 18 }]}>
                 {currentQuestion.context}

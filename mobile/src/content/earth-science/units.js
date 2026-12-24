@@ -1,6 +1,8 @@
 import { TOPICS, TOPIC_ICONS } from './questions'
 import { makeLessonApi } from '../_shared/lessonEngine'
 import { orderByDifficulty } from '../_shared/difficulty'
+import { learnLessonQuestions } from '../_shared/learnLesson'
+import { getLearnLesson } from './learn'
 import esAug2018 from '../regents-exams/earth-science/august-2018'
 import esAug2019 from '../regents-exams/earth-science/august-2019'
 import esAug2021 from '../regents-exams/earth-science/august-2021'
@@ -22,6 +24,10 @@ import esJan2025 from '../regents-exams/earth-science/january-2025'
 import esJan2026 from '../regents-exams/earth-science/january-2026'
 import esJun2026 from '../regents-exams/earth-science/june-2026'
 import { hazardsExam, climateChangeExam } from './authored/ess3'
+import { starsExam } from './authored/stars'
+
+// Flags questions we wrote ourselves, so the quiz can say they are not from a past exam.
+const markOriginal = (exam) => ({ ...exam, questions: exam.questions.map((q) => ({ ...q, original: true })) })
 
 // Every posted NYSED Earth Science / Earth and Space Sciences exam we have on
 // disk. august-2021 has no `topic` tags yet (pre-enrichment) so it currently
@@ -36,10 +42,10 @@ export const ES_EXAMS = [
   esAug2024, esJun2024, esJan2024,
   esAug2025, esJun2025, esJan2025,
   esJan2026, esJun2026,
-  // Authored, not NYSED — see authored/ess3.js. Kept in a separate append
+  // Authored, not NYSED — see authored/ess3.js and authored/stars.js. Kept in a separate append
   // rather than interleaved above so "every posted NYSED exam" stays literally
   // true of the block above it.
-  hazardsExam, climateChangeExam,
+  ...[hazardsExam, climateChangeExam, starsExam].map(markOriginal),
 ]
 
 // Exported so index.js's Stimulus Practice pool can share this instead of
@@ -69,6 +75,7 @@ export const ES_TOPIC_MAP = {
   // exam-topic string to normalize), so these map to themselves.
   [TOPICS.HAZARDS]:        TOPICS.HAZARDS,
   [TOPICS.CLIMATE_CHANGE]: TOPICS.CLIMATE_CHANGE,
+  [TOPICS.STARS_BIG_BANG]: TOPICS.STARS_BIG_BANG,
 }
 
 const LESSON_SIZE = 20
@@ -112,6 +119,11 @@ const SP_SKILLS = ['data', 'map', 'reference', 'experiment']
 // not just array position, so this list's ORDER is presentation only — the
 // dependency chain below is what actually gates progression.
 export const UNITS = [
+  // ── Taught first: Space Systems opens the state's test blueprint, and every
+  //    Earth and Space Sciences exam released so far (June 2025 to August 2026)
+  //    asks about stars or the Big Bang. No unit lists this as a prereq, so
+  //    adding it locks nothing for existing students. ──
+  { id: 'es-stars',   title: 'Stars & Big Bang',                 icon: TOPIC_ICONS[TOPICS.STARS_BIG_BANG],    color: '#6366f1', darkColor: '#4f46e5', topic: TOPICS.STARS_BIG_BANG,    lessonCount: 3, strand: 'ESS1', essCodes: ['HS-ESS1-1', 'HS-ESS1-2', 'HS-ESS1-3'], examWeight: null, prereqs: [] },
   // ── Geology, split ──
   { id: 'es-rocks',   title: 'Rocks & the Rock Cycle',           icon: TOPIC_ICONS[TOPICS.ROCKS],             color: '#92400e', darkColor: '#78350f', topic: TOPICS.ROCKS,             lessonCount: 3, strand: 'ESS2', essCodes: ['HS-ESS2-1'],              examWeight: 0.136, prereqs: [] },
   // ── Science practices early: data/map/reference reading recurs across every unit ──
@@ -175,6 +187,8 @@ function sliceMixedReviewLessons(pool, lessonIndex, lessonCount) {
 
 // Route each unit to its pool: sub-topic split, skill pool, mixed review, or whole topic.
 export function getLessonQuestions(topic, lessonIndex, lessonCount) {
+  const learn = getLearnLesson(topic, lessonIndex)
+  if (learn) return learnLessonQuestions(learn, getByTopic(topic), _api.getWritten())
   if (topic === TOPICS.SCIENCE_PRACTICES) return _api.getSkillLessonQuestions(SP_SKILLS, lessonIndex, lessonCount)
   if (SUBTOPIC_UNITS.includes(topic))     return _api.getSubTopicLessonQuestions(topic, lessonIndex, lessonCount)
   if (topic === TOPICS.MIXED_REVIEW)      return sliceMixedReviewLessons(getMixedReviewPool(), lessonIndex, lessonCount)

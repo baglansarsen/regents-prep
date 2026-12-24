@@ -1,4 +1,12 @@
 export const flashcards = [
+  // ── Stars & the Big Bang ─────────────────────────────────────────────────────
+  { id: 'es-fc-st1', topic: 'Stars & the Big Bang', term: 'Nuclear fusion', definition: 'Small nuclei join to make a larger one. In a star’s core, hydrogen becomes helium, and a little mass becomes energy.' },
+  { id: 'es-fc-st2', topic: 'Stars & the Big Bang', term: 'Main sequence', definition: 'The long stage when a star fuses hydrogen into helium in its core. The Sun is in this stage.' },
+  { id: 'es-fc-st3', topic: 'Stars & the Big Bang', term: 'Star mass and lifetime', definition: 'The more mass a star has, the faster its fusion and the shorter its life.' },
+  { id: 'es-fc-st4', topic: 'Stars & the Big Bang', term: 'Supernova', definition: 'The explosion that ends the life of a massive star. It spreads elements into space and leaves a neutron star or black hole.' },
+  { id: 'es-fc-st5', topic: 'Stars & the Big Bang', term: 'Redshift', definition: 'Light shifted to longer wavelengths. It shows that a galaxy is moving away. Farther galaxies have larger redshifts.' },
+  { id: 'es-fc-st6', topic: 'Stars & the Big Bang', term: 'Cosmic microwave background', definition: 'Radiation left over from the hot, early universe. It reaches us from every direction and is evidence for the Big Bang.' },
+
   // ── Geology & Rocks ──────────────────────────────────────────────────────────
   {
     id: 'es-fc-001',

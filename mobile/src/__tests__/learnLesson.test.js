@@ -3,13 +3,15 @@ import { render, screen, fireEvent } from '@testing-library/react-native'
 import LearnScreen from '../screens/LearnScreen'
 import { LEARN } from '../content/algebra-1/learn'
 import { LEARN as GEO_LEARN } from '../content/geometry/learn'
+import { LEARN as ESS_LEARN } from '../content/earth-science/learn'
 import * as algebra1 from '../content/algebra-1/index'
 import * as geometry from '../content/geometry/index'
+import * as earthScience from '../content/earth-science/index'
 import { lessonRoute } from '../utils/openLesson'
 
 jest.mock('../context/ThemeContext', () => ({ useTheme: () => ({ C: new Proxy({}, { get: () => '#000000' }) }) }))
 
-const units = [[algebra1, LEARN], [geometry, GEO_LEARN]].flatMap(([subject, learn]) =>
+const units = [[algebra1, LEARN], [geometry, GEO_LEARN], [earthScience, ESS_LEARN]].flatMap(([subject, learn]) =>
   Object.entries(learn).map(([topic, list]) => [topic, subject, list, subject.UNITS.find((u) => u.topic === topic)]))
 const lessons = units.flatMap(([, subject, list, unit]) => list.map((lesson, i) => [lesson.title, subject, unit, i, lesson]))
 
@@ -27,6 +29,25 @@ describe('"Learn it first" content', () => {
   it.each(lessons)('%s: the guided question has one feedback line per choice', (_, subject, unit, i, { tryIt }) => {
     expect(tryIt.feedback).toHaveLength(tryIt.choices.length)
     expect(tryIt.choices[tryIt.correct]).toBeTruthy()
+  })
+})
+
+describe('Earth and Space Sciences lessons', () => {
+  const [topic] = Object.keys(ESS_LEARN)
+
+  it('teaches and asks every question in the unit exactly once', () => {
+    const asked = ESS_LEARN[topic].flatMap((_, i) => earthScience.getLessonQuestions(topic, i, 3)).map((q) => q.text)
+    const unit = [...earthScience.getByTopic(topic), ...earthScience.getWritten(topic)].map((q) => q.text)
+    expect([...asked].sort()).toEqual([...unit].sort())
+  })
+
+  it('marks questions we wrote, and only those, as not from a past exam', () => {
+    const { STARS_BIG_BANG, HAZARDS, CLIMATE_CHANGE, ROCKS } = earthScience.TOPICS
+    for (const t of [STARS_BIG_BANG, HAZARDS, CLIMATE_CHANGE]) {
+      expect(earthScience.getByTopic(t).every((q) => q.original)).toBe(true)
+    }
+    expect(earthScience.getByTopic(ROCKS).some((q) => q.original)).toBe(false)
+    expect(earthScience.getExamContextQuestions(STARS_BIG_BANG)).toEqual([])
   })
 })
 

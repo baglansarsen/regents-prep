@@ -42,6 +42,8 @@ export const TOPICS = {
   // this strand, so unlike every other topic here these have no real NYSED
   // exam bank behind them yet.
   HAZARDS:        'Natural Hazards & Risk',
+  // Authored too (authored/stars.js), with "Learn it first" lessons in learn.js.
+  STARS_BIG_BANG: 'Stars & the Big Bang',
   CLIMATE_CHANGE: 'Global Climate Change',
 }
 
@@ -74,6 +76,7 @@ export const TOPIC_ICONS = {
   [TOPICS.GROUNDWATER]:        '🪣',
   [TOPICS.CLIMATE_FACTORS]:    '🌍',
   [TOPICS.HAZARDS]:           '⚠️',
+  [TOPICS.STARS_BIG_BANG]:    '✨',
   [TOPICS.CLIMATE_CHANGE]:    '🌡️',
 }
 
