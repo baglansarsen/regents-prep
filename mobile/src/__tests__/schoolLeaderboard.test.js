@@ -3,6 +3,7 @@
  * weekly school leaderboard (hooks/useLeaderboard.js).
  */
 import { normalizeSchoolName, rankSchoolWeekly } from '../utils/schoolLeaderboard'
+import { nicknameFor } from '../utils/nickname'
 
 const WEEK = '2026-W27'
 
@@ -51,13 +52,13 @@ describe('rankSchoolWeekly', () => {
     expect(rows.map((r) => r.uid)).toEqual(['highTotal', 'lowTotal'])
   })
 
-  test('caps the result and defaults missing names', () => {
+  test('caps the result and names everyone by nickname', () => {
     const docs = Array.from({ length: 40 }, (_, i) => ({
       uid: `u${i}`, weeklyXP: i, weekKey: WEEK, xp: 0,
     }))
     const rows = rankSchoolWeekly(docs, WEEK, 25)
     expect(rows).toHaveLength(25)
-    expect(rows[0].displayName).toBe('Student')
+    expect(rows[0].displayName).toBe(nicknameFor('u39'))
   })
 
   test('exposes only display-safe fields (no platform/subscription/tier leak)', () => {

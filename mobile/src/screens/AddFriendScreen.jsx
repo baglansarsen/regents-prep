@@ -11,7 +11,7 @@ import { T } from '../styles/duo'
 export default function AddFriendScreen({ navigation }) {
   const { C } = useTheme()
   const { user } = useAuthContext()
-  const { addByCode, addError } = useFriends(user?.uid, user)
+  const { addByCode, addError } = useFriends(user?.uid)
   const [code, setCode]       = useState('')
   const [loading, setLoading] = useState(false)
   const [sent, setSent]       = useState(false)

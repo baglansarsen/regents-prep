@@ -134,6 +134,11 @@ export default function LoginScreen({ navigation }) {
                 />
               </View>
             )}
+            {mode === 'signup' && (
+              <Text style={[T.small, { color: C.textMuted }]}>
+                Other students see a made-up nickname, not your name.
+              </Text>
+            )}
             <View style={[s.inputWrap, focusedField === 'email' && { borderColor: C.brand }]}>
               <Ionicons name="mail-outline" size={18} color={C.textMuted} style={s.inputIcon} />
               <TextInput

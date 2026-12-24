@@ -1,3 +1,16 @@
+diff --git a/node_modules/react-native-google-mobile-ads/ios/RNGoogleMobileAds/RNGoogleMobileAdsModule.mm b/node_modules/react-native-google-mobile-ads/ios/RNGoogleMobileAds/RNGoogleMobileAdsModule.mm
+index 8f04dde..f487437 100644
+--- a/node_modules/react-native-google-mobile-ads/ios/RNGoogleMobileAds/RNGoogleMobileAdsModule.mm
++++ b/node_modules/react-native-google-mobile-ads/ios/RNGoogleMobileAds/RNGoogleMobileAdsModule.mm
+@@ -92,6 +92,8 @@ RCT_EXPORT_METHOD(setAppMuted : (BOOL)muted) {
+ 
+ - (void)initialize:(RCTPromiseResolveBlock)resolve reject:(RCTPromiseRejectBlock)reject {
+ #if !TARGET_OS_MACCATALYST
++  // Regentify: students get no personalized ads, so no first-party ad ID either.
++  [GADMobileAds.sharedInstance.requestConfiguration setPublisherFirstPartyIDEnabled:NO];
+   [[GADMobileAds sharedInstance]
+       startWithCompletionHandler:^(GADInitializationStatus *_Nonnull status) {
+         NSDictionary *adapterStatuses = [status adapterStatusesByClassName];
 diff --git a/node_modules/react-native-google-mobile-ads/src/specs/modules/NativeAppModule.ts b/node_modules/react-native-google-mobile-ads/src/specs/modules/NativeAppModule.ts
 index f315f05..4e4b30c 100644
 --- a/node_modules/react-native-google-mobile-ads/src/specs/modules/NativeAppModule.ts
