@@ -135,7 +135,7 @@ export default {
         "fascist goals",
         "containment concerns",
         "nationalistic feelings",
-        ""
+        "appeasement policies"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2024/context_7_8.png",
@@ -170,7 +170,7 @@ export default {
         "expanding its trade networks by water from Asia to the Western Hemisphere",
         "matching the technological and industrial advancements of the Western nations",
         "gaining worldwide recognition for its large empire",
-        ""
+        "decreasing its cultural and economic ties throughout Asia"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2024/context_9_10.png",
@@ -239,7 +239,7 @@ export default {
         "westernization",
         "theocracy",
         "socialism",
-        ""
+        "nonalignment"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2024/context_13_14.png",
@@ -308,13 +308,12 @@ export default {
         "the expansion of World War II into Asia",
         "Hiroshima’s emergence as an important center for trade",
         "an international agreement banning chemical weapons",
-        ""
+        "the development of a new type of arms race"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2024/context_17_18.png",
       "context": "Base your answers to questions 17 and 18 on the passage below and on your knowledge of social studies.\\\\n. . . From the mound, Mr. Tanimoto saw an astonishing panorama. Not just a patch of Koi,\\\\nas he had expected, but as much of Hiroshima as he could see through the clouded air\\\\nwas giving off a thick, dreadful miasma [fog]. Clumps of smoke, near and far, had begun\\\\nto push up through the general dust. He wondered how such extensive damage could have\\\\nbeen dealt out of a silent sky; even a few planes, far up, would have been audible. Houses\\\\nnearby were burning, and when huge drops of water the size of marbles began to fall,\\\\nhe half thought that they must be coming from the hoses of firemen fighting the blazes.\\\\n(They were actually drops of condensed moisture falling from the turbulent tower of dust,\\\\nheat, and fission fragments that had already risen miles into the sky above Hiroshima.). . . .\\\\nSource: John Hersey, Hiroshima, Alfred A. Knopf, 1946",
-      "explanation": "The atomic bombings of Hiroshima and Nagasaki, combined with the Soviet Union's declaration of war, forced Japan to surrender unconditionally to the Allies, ending World War II.",
-      "diveDeep": "Emperor Hirohito announced Japan's surrender on August 15, 1945, leading to the formal signing of surrender documents on September 2, 1945, aboard the USS Missouri. Wrong choices are incorrect because the bombing ended (rather than expanded) the war, devastated Hiroshima (preventing it from immediately becoming a trade center), and nuclear weapons are distinct from chemical weapons. Regents exams frequently test the immediate consequence of the atomic bomb as the end of WWII. The key takeaway is that the deployment of atomic weapons forced an immediate end to World War II, ushering in the nuclear age.",
+      "explanation": "The passage describes the atomic bombing of Japan. Nuclear weapons changed warfare, and after World War II the United States and the Soviet Union raced to build more powerful ones.",
       "topic": "Causation & Turning Points"
     },
     {
@@ -376,7 +375,7 @@ export default {
         "construction of the Berlin Wall",
         "formation of the United Nations",
         "independence movements in Africa",
-        ""
+        "collapse of the Soviet Union"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2024/context_21_22.png",
@@ -444,7 +443,7 @@ export default {
         "the establishment of a classless society",
         "ethnic rivalries promoted by colonial favoritism",
         "famine caused by environmental disaster",
-        ""
+        "a large influx of refugees"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2024/context_25_26.png",
@@ -479,7 +478,7 @@ export default {
         "Infrastructure projects create jobs essential for development.",
         "Modernization benefits some but presents challenges to others.",
         "Lack of technology has hindered development in Africa.",
-        "NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "Sustainable agricultural production depends on the cultivation of cash crops."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2024/context_27_28.png",

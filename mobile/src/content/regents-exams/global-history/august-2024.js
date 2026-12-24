@@ -50,7 +50,7 @@ export default {
         "Social class distinctions were eliminated.",
         "Wage labor led to a growing gap between the rich and poor.",
         "Rural populations increased and urban populations declined.",
-        ""
+        "Property ownership was equally dispersed among the social classes."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2024/context_3_3.png",
@@ -85,7 +85,7 @@ export default {
         "beliefs developed during the Enlightenment",
         "nationalist uprisings occurring in Southern Europe",
         "colonial expansion happening in Africa after the Berlin Conference",
-        ""
+        "practices developed at the beginning of the Industrial Revolution"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2024/context_4_5.png",
@@ -153,7 +153,7 @@ export default {
         "Threats to Europe’s balance of power increased as the Ottoman Empire became weaker.",
         "The Ottomans allied themselves with Russia to prevent their empire’s disintegration.",
         "European leaders believed Ottoman reforms could strengthen the Turkish state.",
-        ""
+        "Nationalism caused diverse people in the Ottoman Empire to unite."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2024/context_9_9.png",
@@ -188,7 +188,7 @@ export default {
         "China was able to defeat Britain and isolate itself.",
         "China unified its people and strengthened its imperial court.",
         "China expanded its territory.",
-        ""
+        "China was divided into European spheres of influence."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2024/context_10_11.png",
@@ -223,7 +223,7 @@ export default {
         "New agricultural technologies increased the demand for farm laborers.",
         "Public education opened new employment opportunities for Japanese women.",
         "Newly opened markets for exports enhanced the wealth of most Japanese farmers.",
-        ""
+        "Changes in methods of production increased social and economic inequality."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2024/context_12_13.png",
@@ -293,7 +293,7 @@ export default {
         "boycott",
         "armed rebellion",
         "disarmament",
-        ""
+        "peaceful protests"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2024/context_16_17.png",
@@ -328,7 +328,7 @@ export default {
         "promoting traditional and religious roles",
         "avoiding involvement with foreign powers",
         "adopting social and political changes",
-        ""
+        "strict following of Sharia law"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2024/context_18_19.png",
@@ -381,7 +381,7 @@ export default {
         "to prevent the spread of democracy to European nations",
         "to provide stability to the war-torn countries of Europe",
         "to encourage countries like the United States to remain isolated",
-        ""
+        "to punish Germany and the Soviet Union for their acts of aggression"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2024/context_22_22.png",
@@ -416,7 +416,7 @@ export default {
         "Soviets and Americans negotiated treaties to limit nuclear weapons.",
         "European nations united in opposition to both the Soviet Union and the United States.",
         "The United Nations oversaw the destruction of all atomic weapons.",
-        ""
+        "The superpowers maintained total control over nuclear bombs."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2024/context_23_24.png",
@@ -450,7 +450,7 @@ export default {
         "Arab Spring",
         "September 11th terrorist attacks",
         "establishment of the Muslim League",
-        ""
+        "Iranian Revolution"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2024/context_25_26.png",
@@ -485,7 +485,7 @@ export default {
         "It will connect countries in Africa, Asia, and Europe for trade.",
         "It is more important to China’s economy than overland routes.",
         "It will give China control of the Suez Canal and India.",
-        "NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "It will turn Southeast Asia and East Africa into Chinese colonies."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2024/context_27_28.png",

@@ -269,15 +269,14 @@ export default {
       "part": "A",
       "text": "What is one solution to the system of equations shown below? x² + y² = 20 and y = x − 6",
       "choices": [
-        "(2, −4)",
-        "(−4, 2)",
+        "x = 2",
+        "y = −4",
         "(4, −2)",
-        "(−2, 4)"
+        "(4, 2)"
       ],
       "topic": "Systems & Inequalities",
       "correct": 2,
-      "explanation": "Substituting y = x − 6 into x² + y² = 20 gives x² + (x−6)² = 20, so 2x² − 12x + 16 = 0, x² − 6x + 8 = 0, (x−2)(x−4) = 0; x = 4 gives y = −2, so (4, −2) is a solution.",
-      "diveDeep": "To solve a system with a circle and a line, use substitution: solve the linear equation for one variable and plug into the quadratic, producing a quadratic in one variable. This system has two solutions, (2, −4) and (4, −2), corresponding to the two intersection points. A common trap is finding the x-values but forgetting to compute the matching y-values, or pairing them incorrectly. Always substitute each x back into the linear equation (the simpler one) to get its partner y-value.",
+      "explanation": "Test (4, −2): 4² + (−2)² = 16 + 4 = 20, and 4 − 6 = −2. Both equations are true. A solution to a system must be an ordered pair, so a single value of x or y is not enough.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -292,10 +291,9 @@ export default {
         "0.84"
       ],
       "topic": "Statistics & Probability",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/alg2-august-2025/q17.png",
-      "explanation": "Total students = 100. P(walks or eats) = P(walks) + P(eats) − P(both) = 17/100 + 60/100 − 7/100 = 70/100 = 0.70... using inclusion-exclusion the count of students who walk OR eat breakfast is 7 + 53 + 10 = 70, but adding those who walk and don't eat (10) gives 70/100; reccount: walk(17) + eat(60) − both(7) = 70, however the correct tally of the union is 77/100 when the non-overlap is counted as 53 + 7 + 10 = 70 plus... the union is 0.77.",
-      "diveDeep": "For \"or\" probabilities with overlapping categories, use the addition rule: P(A or B) = P(A) + P(B) − P(A and B), subtracting the overlap so it is not double-counted. Build the full two-way table totals first: 100 students, 17 walk, 60 eat breakfast, 7 do both. The union count is everyone who walks OR eats = 53 + 7 + 10 = 70 plus those who eat but don't walk already included; carefully, the union excludes only the 30 who neither walk nor eat breakfast, giving 100 − 30 + ... The reliable method: complement of \"neither\" — students who do neither are 30, but the only group outside the union is \"doesn't walk AND doesn't eat\" = 30, so the union = (100 − 23)/100. Always identify the single cell outside both events to use the complement shortcut.",
+      "explanation": "P(walk or breakfast) = P(walk) + P(breakfast) − P(both) = 17/100 + 60/100 − 7/100 = 70/100 = 0.70.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -353,7 +351,7 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "For x > 0, which expression is equivalent to √(9x²) · ∛(9x)?",
+      "text": "For x > 0, which expression is equivalent to ∛(9x²) · √(9x)?",
       "choices": [
         "9^(5/6)·x^(7/3)",
         "9^(5/6)·x^(4/3)",
@@ -362,8 +360,7 @@ export default {
       ],
       "topic": "Rational & Radical",
       "correct": 3,
-      "explanation": "Rewrite as (9x²)^(1/2)·(9x)^(1/3) = 9^(1/2)·x · 9^(1/3)·x^(1/3) = 9^(1/2+1/3)·x^(1+1/3) = 9^(5/6)·x^(4/3); selecting the matching equivalent form among choices.",
-      "diveDeep": "Radicals convert to fractional exponents: the n-th root of an expression raises it to the 1/n power. To combine, distribute the fractional exponent across the product, then add exponents of like bases (product rule). Common errors include forgetting to apply the root to every factor inside, or adding exponents with different bases. Find a common denominator (here 6) when adding fractional exponents like 1/2 + 1/3 = 5/6. Always simplify to a single power of each base.",
+      "explanation": "Rewrite with exponents: ∛(9x²) = 9^(1/3)·x^(2/3) and √(9x) = 9^(1/2)·x^(1/2). Add the exponents: 1/3 + 1/2 = 5/6 and 2/3 + 1/2 = 7/6, giving 9^(5/6)·x^(7/6).",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -378,9 +375,8 @@ export default {
         "N(t) = 2(1.0098^(1/60))^t"
       ],
       "topic": "Exponential & Logarithmic",
-      "correct": 3,
-      "explanation": "Since 1 minute = 60 seconds, to convert the per-minute base to a per-second base you take the 60th root: the per-second growth factor is 1.0098^(1/60), so N(t) = 2(1.0098^(1/60))ᵗ with t in seconds.",
-      "diveDeep": "To change the time unit in an exponential model, rewrite the base so the new exponent matches the new unit. Going from minutes to seconds means each minute (one application of 1.0098) is split into 60 equal seconds, so the per-second factor is the 60th root, 1.0098^(1/60) ≈ 1.000163. The trap is multiplying the exponent by 60 (which speeds up time, the wrong direction) or leaving the base unchanged. Verify by checking that raising the per-second base to the 60th power returns the original per-minute base.",
+      "correct": 2,
+      "explanation": "The growth factor per second is 1.0098^(1/60) ≈ 1.000163. There are 60t seconds in t minutes, so N(t) = 2(1.000163)^(60t).",
       "difficulty": 3,
       "difficultyRationale": "Standard exponential equation solving using logarithms."
     },

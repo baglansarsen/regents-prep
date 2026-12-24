@@ -237,10 +237,9 @@ export default {
       choices: ['A', 'C', 'B', 'D'],
       topic: 'Geology',
       subTopic: 'Relative Dating',
-      correct: 2,
+      correct: 1,
       image: '/images/exams/es-august-2025/q24.png',
-      explanation: 'The granite intrusion is the most recently formed feature because it cuts through all other rock units, and by the principle of cross-cutting relationships, intrusions are younger than the rocks they cut.',
-      diveDeep: 'Cross-cutting relationships (another of Steno\'s principles) state that any feature that cuts across or into pre-existing rock must be younger than those rocks. An intrusion contacts and metamorphoses adjacent rocks, providing dual evidence: it post-dates the country rocks (cross-cutting) and the contact metamorphism zone exists only where heat from the intrusion affected surrounding rock. Students must identify which rock unit the intrusion cuts — the intrusion is youngest, and contact metamorphism zones indicate the intrusion\'s boundaries.'
+      explanation: 'The granite intrusion (C) cuts through units D, B, and A, and it changed the rock it touches by contact metamorphism. A rock must be older than an intrusion that cuts it, so C is the youngest.'
     },
     {
       number: 25, part: 'A',

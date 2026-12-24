@@ -26,12 +26,12 @@ export default {
     {
       "number": 2,
       "part": "I",
-      "text": "Which Europeans controlled the waterways connecting the Indian Ocean to the Paciﬁ c Ocean?",
+      "text": "Which Europeans controlled the waterways connecting the Indian Ocean to the Pacific Ocean?",
       "choices": [
         "Spanish",
         "Portuguese",
         "Dutch",
-        ""
+        "French"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2019/context_1_2.png",
@@ -47,8 +47,8 @@ export default {
       "choices": [
         "become monarch of the strongest country in South America",
         "break off diplomatic relations with Europe",
-        "form one nation that uniﬁ es all of South America",
-        "convince Mexico to join in his ﬁ ght against Spain"
+        "form one nation that unifi es all of South America",
+        "convince Mexico to join in his fight against Spain"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2019/context_3_4.png",
@@ -60,12 +60,12 @@ export default {
     {
       "number": 4,
       "part": "I",
-      "text": "Simón Bolívar’s actions were most likely inﬂ uenced by the ideas of",
+      "text": "Simón Bolívar’s actions were most likely influenced by the ideas of",
       "choices": [
-        "church ofﬁ cials",
+        "church offi cials",
         "Enlightenment thinkers",
         "laissez-faire economists",
-        ""
+        "Marxist followers"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2019/context_3_4.png",
@@ -112,12 +112,12 @@ export default {
     {
       "number": 7,
       "part": "I",
-      "text": "Which action effectively addressed the speciﬁ c public health concern raised in this illustration and excerpt?",
+      "text": "Which action effectively addressed the specific public health concern raised in this illustration and excerpt?",
       "choices": [
         "installation of electric lighting in poor neighborhoods",
         "burning herbs to purify the air",
         "improvements in water treatment",
-        "relocation of government ofﬁ ces"
+        "relocation of government offi ces"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2019/context_5_7.png",
@@ -152,7 +152,7 @@ export default {
         "Nigeria",
         "Algeria",
         "Ethiopia",
-        ""
+        "Libya"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2019/context_8_9.png",
@@ -165,7 +165,7 @@ export default {
     {
       "number": 10,
       "part": "I",
-      "text": "This poem describes events related to which international conﬂ ict?",
+      "text": "This poem describes events related to which international conflict?",
       "choices": [
         "World War I",
         "World War II",
@@ -186,14 +186,14 @@ export default {
       "choices": [
         "Soldiers were not as brave as in the past.",
         "Technology made combat more deadly.",
-        "Religion became more central to long- standing conﬂ icts.",
-        "Scientiﬁ"
+        "Religion became more central to long- standing conflicts.",
+        "Scientific research did not supply battle-ready innovations."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2019/q11.png",
       "context": "Base your answers to questions 10 and 11 on the poem below and on your knowledge of social studies.\\\\nAttack\\\\nAt dawn the ridge emerges massed and dun [brownish dark grey]\\\\nIn the wild purple of the glowering [glaring] sun,\\\\nSmouldering through spouts of drifting smoke that shroud\\\\nThe menacing scarred slope; and, one by one,\\\\nTanks creep and topple forward to the wire.\\\\nThe barrage roars and lifts. Then, clumsily bowed\\\\nWith bombs and guns and shovels and battle-gear,\\\\nMen jostle and climb to meet the bristling ﬁ re.\\\\nLines of grey, muttering faces, masked with fear,\\\\nThey leave their trenches, going over the top,\\\\nWhile time ticks blank and busy on their wrists,\\\\nAnd hope, with furtive eyes and grappling ﬁ sts,\\\\nFlounders in mud. O Jesu, make it stop!\\\\n— Siegfried Sassoon, 1918",
       "explanation": "The poem's descriptions of tanks 'creeping and toppling forward,' artillery barrages roaring, and soldiers facing 'bristling fire' support the claim that industrial technology made combat far more deadly and terrifying. This technological advancement outpaced traditional military tactics, resulting in slaughter.",
-      "diveDeep": "New military technologies in World War I, including machine guns, poison gas, tanks, and heavy artillery, led to unprecedented slaughter and defensive stalemates. Choice A is incorrect because the poem emphasizes the soldiers' fear and suffering under overwhelming fire, not a lack of bravery. Choice C is incorrect because the poem's mention of 'O Jesu' is a desperate plea for survival, not evidence that religion was the central cause of the war. Choice D is incorrect as it is truncated and unsupported. Regents questions often emphasize how the industrialization of warfare in the 20th century led to high casualty rates and changed the nature of combat. The key takeaway is that the rapid advancement of military technology transformed the battlefield into a highly lethal, mechanized environment.",
+      "diveDeep": "New military technologies in World War I, including machine guns, poison gas, tanks, and heavy artillery, led to unprecedented slaughter and defensive stalemates. Choice A is incorrect because the poem emphasizes the soldiers' fear and suffering under overwhelming fire, not a lack of bravery. Choice C is incorrect because the poem's mention of 'O Jesu' is a desperate plea for survival, not evidence that religion was the central cause of the war. Regents questions often emphasize how the industrialization of warfare in the 20th century led to high casualty rates and changed the nature of combat. The key takeaway is that the rapid advancement of military technology transformed the battlefield into a highly lethal, mechanized environment.",
       "topic": "Themes & Review"
     },
     {
@@ -221,7 +221,7 @@ export default {
         "International support for British colonial rule in India grew.",
         "The call for Indian self-government was abandoned.",
         "Separatist movements in India ended the fear of oppression.",
-        ""
+        "British control of India gradually weakened and ended."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2019/context_12_13.png",
@@ -256,7 +256,7 @@ export default {
         "mass migrations following the Holocaust",
         "decolonization from French rule",
         "capture of the Suez Canal",
-        ""
+        "formation of the Warsaw Pact"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2019/context_14_15.png",
@@ -291,7 +291,7 @@ export default {
         "democracies in Western Europe",
         "communist nations in Asia",
         "newly independent Asian and African nations",
-        "satellite countries in Central and Eastern Europe GO ON TO THE NEXT PAGE ➯"
+        "satellite countries in Central and Eastern Europe"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2019/context_16_17.png",
@@ -342,7 +342,7 @@ export default {
         "establishment of special economic zones",
         "efforts to confront the opium crisis",
         "nationalist rebellions against Qing rule",
-        ""
+        "the Cultural Revolution"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2019/context_18_20.png",
@@ -377,7 +377,7 @@ export default {
         "Atatürk’s reforms were eagerly embraced throughout Turkey",
         "tensions existed between reformers and traditionalists in Turkey",
         "the policy of westernization was abandoned by the Turkish government",
-        ""
+        "most Turks preferred punishment to rapid change"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2019/context_21_22.png",
@@ -394,7 +394,7 @@ export default {
       "choices": [
         "decolonization in Africa",
         "growth of nationalism in Southeast Asia",
-        "regional conﬂ icts during the Cold War",
+        "regional conflicts during the Cold War",
         "rise of the Organization of Petroleum Exporting Countries (OPEC) in the Middle East"
       ],
       "correct": 2,
@@ -412,7 +412,7 @@ export default {
         "Soviet occupation of Hungary",
         "building of the Berlin Wall",
         "placement of nuclear missiles in Cuba",
-        ""
+        "collapse of the Soviet Union"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2019/context_23_24.png",
@@ -446,7 +446,7 @@ export default {
         "an economic powerhouse",
         "an exporting country",
         "a valuable trade item",
-        ""
+        "a low-cost manufacturer"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2019/context_25_26.png",
@@ -481,7 +481,7 @@ export default {
         "signing international environmental agreements",
         "supporting the exportation of surplus corn and soy",
         "genetically modifying crops to increase production",
-        "Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of two documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reﬂ ect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) NAME _____________________________________ SCHOOL ___________________________________ CRQ Set 1"
+        "increasing the amount of land under cultivation"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2019/context_27_28.png",
@@ -536,7 +536,7 @@ export default {
       "number": 33,
       "part": "II",
       "type": "written",
-      "text": "Based on this document, Turning point—is a major event, idea, or historical development that brings about signiﬁ cant change. It can be local, regional, national, or global. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a turning point associated with the historical developments related to both Documents 1 and 2. b) Explain why the historical developments associated with these documents are considered a turning point. Be sure to use evidence from both Documents 1 and 2 in your response. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reﬂ ect the historical context of the time in which it was created. Directions: Read and analyze each of the ﬁ ve documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and deﬁ ne an enduring issue raised by this set of documents • Argue why the issue you selected is signiﬁ cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Deﬁ ne the issue using relevant evidence from at least three documents • Argue that this is a signiﬁ cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Deﬁ ne—means to explain features of a thing or concept so that it can be understood. Argue— Document 1 This excerpt is from the United Nations Press Release of UN Secretary-General Ban Ki-moon’s message on the International Day for Preventing Exploitation of the Environment in War and Armed Conﬂ ict commemorated on November 6, 2012. . . .We must also acknowledge that durable peace and post-conﬂ ict development depend on environmental protection and good governance of natural resources. There can be no peace if the resource base that people depend on for sustenance and income is damaged or destroyed—or if illegal exploitation ﬁ nances or causes conﬂ ict. Since 1990, at least 18 violent conﬂ icts have been fuelled by the exploitation of natural resources such as timber, minerals, oil and gas. Sometimes this is caused by environmental damage and the marginalization [making powerless] of local populations who fail to beneﬁ t economically from natural resource exploitation. More often it is caused by greed. . . . To date, six United Nations peacekeeping missions have been mandated to support the host country’s ability to re-establish control over its resource base and stop illicit [unlawful] extraction by armed groups. However, we need a greater international focus on the role of natural resource management in conﬂ ict prevention, peacekeeping and peacebuilding. . . . Source: UN Press Release, SG/SM/14615-OBV/1156, November 1, 2012 Document 2 Muslin was a type of handwoven cotton fabric ﬁ t for emperors produced in Dacca (Dhaka), a part of India before the arrival of Europeans. Muslin today is a lightweight inexpensive machine- made cotton fabric. . . .Dhaka’s Muslin was felled [demolished] by colonialism’s potent mix of the Industrial Revolution and the Maxim gun. Before that fall, though, there was another rise. Europeans came to India at the beginning of the 16th century and were astonished not only at the quality and volume of its cotton textiles, but also by its extensive, far-ﬂ ung trade. Soon Indian cotton textiles were exported more than ever to Europe, in exponentially increasing volumes, with Bengal taking the lion’s share. Fortunes were made. As the economist K. N. Chaudhuri noted, from the earliest times “exports from eastern India . . . were a perennial [endless] source of prosperity to merchants of every nation.” . . . But muslin’s days were numbered. The British colonial apparatus, whether in the form of the East India Company or as direct rule by the Crown, was a vast extractive machine. So too had been the Mughal state, which had herded the weavers into designated workshops called kothis to labor in harsh, even punitive, conditions. But compared to the pitiless operations of the British, the Mughals were models of mercy. On one side, both Company and Crown squeezed the farmers and the weavers until nothing was left, then squeezed some more. On the other, a factory- produced, mass-product “muslin” rolled off the newly invented power looms in Lancashire cotton mills. Aided by a raft [large number] of tariffs, duties and taxes, British cotton textiles ﬂ ooded not only the European markets, but the Indian ones as well, bringing Bengal’s handloom cotton industry, and muslin, to its knees. . . . Source: Khademul Islam, “Our Story of Dhaka Muslin,” AramcoWorld, May/June 2016 Document 3 This 1906 cartoon depicting King Leopold II of Belgium as a snake appeared in the British magazine, Punch. Source: Linley Sambourne, Punch, November 28, 1906 Document 4 This is an excerpt from a case study lesson on the timber conﬂ ict in Cambodia. The civil war from 1970 to 1975, the Khmer Rouge regime from 1975 to 1979, and the Cambodia-Vietnam War from 1978 to 1979 virtually destroyed Cambodia’s economy. Although rice is Cambodia’s most important crop and a staple of the Khmer diet, by 1974, under wartime conditions, rice had to be imported, and production of Cambodia’s most proﬁ table export crop, rubber, fell off sharply. Between 1976 and 1978, hundreds of thousands of people died from malnutrition, overwork, and mistreated or misdiagnosed diseases. . . . Both sides in the Cambodian civil war, the Government and the Khmer Rouge, used timber to fund their war efforts. Global Witness estimated the value of the Thai-Cambodian cross-border timber trade to the Khmer Rouge was approximately $10-$20 million per month in 1995. Conﬂ ict over timber resources has led to mass torture, exploitation, and forced displacement in Cambodia. In addition, timber exploitation has wreaked havoc on the environment and local economies. Extensive deforestation has had severe repercussions for indigenous populations, exacerbating [aggravating] the grievances which lead to rebellion and conﬂ ict. . . . Source: Timber Conﬂ ict Case Study: Cambodia, Global Witness: “Summary of the Cambodia Campaign: The Forestry Reform Process” Document 5 Blood diamond, also called conﬂ ict diamond as deﬁ ned by the United Nations (UN), is any diamond that is mined in areas controlled by forces opposed to the legitimate, internationally recognized government of a country and that is sold to fund military action against that government. SOUTH AFRICA LESOTHO Source: “Blood Diamond,” Encyclopaedia Britannica, November 28, 2016 (adapted) BOTSWANA NAMIBIA Countries where rebels fund civil war with diamonds Approximate rebel controlled areas Countries where diamonds and/or weapons pass Countries where weapons originate Diamond market centres Diamond deposits Flow of diamonds and weapons ANGOLA UNITA** ZIMBABWE TOGO AFRICA LIBERIA UGANDA RWANDA INDIAN OCEAN SIERRA GUINEA LEONE KEY BURKINA FASO COTE '·,92,5( * BULGARIA ISRAEL ATLANTIC OCEAN Tel Aviv Antwerp UKRAINE BELGIUM EUROPE UNITED KINGDOM London Diamonds Diamonds Diamonds Weapons Weapons Weapons Weapons Diamonds for Weapons Trade – near the end of the 20th century DEMOCRATIC REPUBLIC OF THE CONGO RUF *RUF, Revolutionary United Front is a guerilla unit whose actions led to civil war in Sierra Leone. *UNITA, National Union for Total Independence of Angola was a political party that saw itself as part of a guerilla movement fighting for independence from Portugal. It fought in the Angola civil war once independence was achieved. * OPTIONAL PLANNING PAGE Enduring Issues Essay You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your ﬁ nal score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the deﬁ nition for this issue? 1 2 3 4 5 Has this issue signiﬁ cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 24 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
+      "text": "Based on this document, Turning point—is a major event, idea, or historical development that brings about signifi cant change. It can be local, regional, national, or global. 34a–34b Using evidence from both Documents 1 and 2 and your knowledge of social studies: a) Identify a turning point associated with the historical developments related to both Documents 1 and 2. b) Explain why the historical developments associated with these documents are considered a turning point. Be sure to use evidence from both Documents 1 and 2 in your response. 34a Score 34 Part III (Question 35) ENDURING ISSUES ESSAY This question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purposes of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Directions: Read and analyze each of the five documents and write a well-organized essay that includes an introduction, several paragraphs, and a conclusion. Support your response with relevant facts, examples, and details based on your knowledge of social studies and evidence from the documents. An enduring issue is a challenge or problem that has been debated or discussed across time. An enduring issue is one that many societies have attempted to address with varying degrees of success. Task: • Identify and define an enduring issue raised by this set of documents • Argue why the issue you selected is signifi cant and how it has endured across time In your essay, be sure to • Identify the enduring issue based on a historically accurate interpretation of at least three documents • Define the issue using relevant evidence from at least three documents • Argue that this is a signifi cant issue that has endured by showing: – How the issue has affected people or has been affected by people – How the issue has continued to be an issue or has changed over time • Include relevant outside information from your knowledge of social studies In developing your answer to Part III, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Define—means to explain features of a thing or concept so that it can be understood. Argue— Document 1 This excerpt is from the United Nations Press Release of UN Secretary-General Ban Ki-moon’s message on the International Day for Preventing Exploitation of the Environment in War and Armed Conflict commemorated on November 6, 2012. . . .We must also acknowledge that durable peace and post-conflict development depend on environmental protection and good governance of natural resources. There can be no peace if the resource base that people depend on for sustenance and income is damaged or destroyed—or if illegal exploitation finances or causes conflict. Since 1990, at least 18 violent conflicts have been fuelled by the exploitation of natural resources such as timber, minerals, oil and gas. Sometimes this is caused by environmental damage and the marginalization [making powerless] of local populations who fail to benefit economically from natural resource exploitation. More often it is caused by greed. . . . To date, six United Nations peacekeeping missions have been mandated to support the host country’s ability to re-establish control over its resource base and stop illicit [unlawful] extraction by armed groups. However, we need a greater international focus on the role of natural resource management in conflict prevention, peacekeeping and peacebuilding. . . . Source: UN Press Release, SG/SM/14615-OBV/1156, November 1, 2012 Document 2 Muslin was a type of handwoven cotton fabric fit for emperors produced in Dacca (Dhaka), a part of India before the arrival of Europeans. Muslin today is a lightweight inexpensive machine- made cotton fabric. . . .Dhaka’s Muslin was felled [demolished] by colonialism’s potent mix of the Industrial Revolution and the Maxim gun. Before that fall, though, there was another rise. Europeans came to India at the beginning of the 16th century and were astonished not only at the quality and volume of its cotton textiles, but also by its extensive, far-flung trade. Soon Indian cotton textiles were exported more than ever to Europe, in exponentially increasing volumes, with Bengal taking the lion’s share. Fortunes were made. As the economist K. N. Chaudhuri noted, from the earliest times “exports from eastern India . . . were a perennial [endless] source of prosperity to merchants of every nation.” . . . But muslin’s days were numbered. The British colonial apparatus, whether in the form of the East India Company or as direct rule by the Crown, was a vast extractive machine. So too had been the Mughal state, which had herded the weavers into designated workshops called kothis to labor in harsh, even punitive, conditions. But compared to the pitiless operations of the British, the Mughals were models of mercy. On one side, both Company and Crown squeezed the farmers and the weavers until nothing was left, then squeezed some more. On the other, a factory- produced, mass-product “muslin” rolled off the newly invented power looms in Lancashire cotton mills. Aided by a raft [large number] of tariffs, duties and taxes, British cotton textiles flooded not only the European markets, but the Indian ones as well, bringing Bengal’s handloom cotton industry, and muslin, to its knees. . . . Source: Khademul Islam, “Our Story of Dhaka Muslin,” AramcoWorld, May/June 2016 Document 3 This 1906 cartoon depicting King Leopold II of Belgium as a snake appeared in the British magazine, Punch. Source: Linley Sambourne, Punch, November 28, 1906 Document 4 This is an excerpt from a case study lesson on the timber conflict in Cambodia. The civil war from 1970 to 1975, the Khmer Rouge regime from 1975 to 1979, and the Cambodia-Vietnam War from 1978 to 1979 virtually destroyed Cambodia’s economy. Although rice is Cambodia’s most important crop and a staple of the Khmer diet, by 1974, under wartime conditions, rice had to be imported, and production of Cambodia’s most profitable export crop, rubber, fell off sharply. Between 1976 and 1978, hundreds of thousands of people died from malnutrition, overwork, and mistreated or misdiagnosed diseases. . . . Both sides in the Cambodian civil war, the Government and the Khmer Rouge, used timber to fund their war efforts. Global Witness estimated the value of the Thai-Cambodian cross-border timber trade to the Khmer Rouge was approximately $10-$20 million per month in 1995. Conflict over timber resources has led to mass torture, exploitation, and forced displacement in Cambodia. In addition, timber exploitation has wreaked havoc on the environment and local economies. Extensive deforestation has had severe repercussions for indigenous populations, exacerbating [aggravating] the grievances which lead to rebellion and conflict. . . . Source: Timber Conflict Case Study: Cambodia, Global Witness: “Summary of the Cambodia Campaign: The Forestry Reform Process” Document 5 Blood diamond, also called conflict diamond as defined by the United Nations (UN), is any diamond that is mined in areas controlled by forces opposed to the legitimate, internationally recognized government of a country and that is sold to fund military action against that government. SOUTH AFRICA LESOTHO Source: “Blood Diamond,” Encyclopaedia Britannica, November 28, 2016 (adapted) BOTSWANA NAMIBIA Countries where rebels fund civil war with diamonds Approximate rebel controlled areas Countries where diamonds and/or weapons pass Countries where weapons originate Diamond market centres Diamond deposits Flow of diamonds and weapons ANGOLA UNITA** ZIMBABWE TOGO AFRICA LIBERIA UGANDA RWANDA INDIAN OCEAN SIERRA GUINEA LEONE KEY BURKINA FASO COTE '·,92,5( * BULGARIA ISRAEL ATLANTIC OCEAN Tel Aviv Antwerp UKRAINE BELGIUM EUROPE UNITED KINGDOM London Diamonds Diamonds Diamonds Weapons Weapons Weapons Weapons Diamonds for Weapons Trade – near the end of the 20th century DEMOCRATIC REPUBLIC OF THE CONGO RUF *RUF, Revolutionary United Front is a guerilla unit whose actions led to civil war in Sierra Leone. *UNITA, National Union for Total Independence of Angola was a political party that saw itself as part of a guerilla movement fighting for independence from Portugal. It fought in the Angola civil war once independence was achieved. * OPTIONAL PLANNING PAGE Enduring Issues Essay You may use the Planning Page organizer to plan your response if you wish, but do NOT write your essay response on this page. Writing on this Planning Page will NOT count toward your final score. My Enduring Issue is:__________________________________________________________________ Essay Requirements Yes Circle documents that apply One or two possible ideas for outside information Is this an issue supported by at least three documents? Which documents support this issue? 1 2 3 4 5 Which documents can be used to develop the definition for this issue? 1 2 3 4 5 Has this issue signifi cantly affected people or been affected by people? In which document or documents do you see this? 1 2 3 4 5 Has this issue endured across time or changed over time? In which document or documents do you see this? 1 2 3 4 5 Refer back to page 24 to review the task. Write your essay on the lined pages in the essay booklet. REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II REGENTS EXAM IN GLOBAL HISTORY AND GEOGRAPHY II Printed on Recycled Paper",
       "modelAnswer": null,
       "image": "/images/exams/global-history/august-2019/context_33_33.png",
       "context": "Base your answer to question 33 on Document 2 below and on your knowledge of social studies.\\\\nDocument 2\\\\nUnited States President George H. W. Bush and Russian President Boris Yeltsin met at Camp\\\\nDavid at a United States–Russian Summit. They issued a Joint Declaration on February 1, 1992.\\\\nAt the conclusion of this meeting between an American President and the President of a new\\\\nand democratic Russia, we, the leaders of two great peoples and nations, are agreed that a\\\\nnumber of principles should guide relations between Russia and America.\\\\n1. Russia and the United States do not regard each other as potential adversaries. From now\\\\non the relationship will be characterized by friendship and partnership founded on mutual\\\\ntrust and respect and a common commitment to democracy and economic freedom.\\\\n2. We will work to remove any remnants of cold war hostility, including taking steps to reduce\\\\nour strategic arsenals.\\\\n3. We will do all we can to promote a mutual well-being of our peoples and to expand as\\\\nwidely as possible the ties that now bind our peoples. Openness and tolerance should be\\\\nthe hallmark of relations between our peoples and governments.\\\\n4. We will actively promote free trade, investment and economic cooperation between our\\\\ntwo countries.\\\\n5. We will make every effort to support the promotion of our shared values for democracy,\\\\nthe rule of law, respect for human rights, including minority rights, respect for borders and\\\\npeaceful change around the globe.\\\\n6. We will work actively together to:\\\\n–\\\\nPrevent the proliferation of weapons of mass destruction and associated technology, and\\\\ncurb the spread of advanced conventional arms on the basis of principles to be agreed upon.\\\\n–\\\\nSettle regional conﬂ icts peacefully.\\\\n–\\\\nCounter terrorism, halt drug trafﬁ cking and forestall [prevent] environmental degradation.\\\\nIn adopting these principles, the United States and Russia today launch a new era in our\\\\nrelationship. In this new era, we seek a peace, an enduring peace that rests on lasting common\\\\nvalues. This can be an era of peace and friendship that offers hope not only to our peoples, but\\\\nto the peoples of the world. . . .\\\\nSource: “Joint Declaration,” U.S.–Russian Summit, Camp David, February 1, 1992\\\\nBerlin Information Center for Transatlantic Security online",

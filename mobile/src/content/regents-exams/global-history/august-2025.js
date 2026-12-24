@@ -137,7 +137,7 @@ export default {
         "political complaints which led to the French Revolution",
         "the impact of the Age of Imperialism on colonized peoples",
         "living conditions for workers during the Industrial Revolution",
-        ""
+        "the impact of the Agricultural Revolution on food production"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/august-2025/context_7_8.png",
@@ -154,7 +154,7 @@ export default {
         "Russia retained all of its pre-war territory.",
         "New countries were created out of old empires.",
         "World War I had little impact on Eastern Europe.",
-        "After World War I, the Austro-Hungarian Empire expanded. Post-1918 Europe Source: Henry Brun et al., Reviewing Global History and Geography, Amsco, 2003 (adapted) IRELAND (Irish Free State, 1922) Baltic Sea Black Sea North Sea Atlantic Ocean Mediterranean Sea DENMARK SWEDEN NORWAY FRANCE ITALY BELGIUM SPAIN AFRICA PORTUGAL SWITZ. GERMANY POLAND CZECHOSLOVAKIA AUSTRIA HUNGARY YUGOSLAVIA ROMANIA BULGARIA ESTONIA LATVIA LITHUANIA ALBANIA GREECE OTTOMAN EMPIRE (Turkey, 1921) RUSSIA (Soviet Union, 1922) EAST PRUSSIA (German) FINLAND GREAT BRITAIN NETH. “New” Nation, 1919"
+        "After World War I, the Austro-Hungarian Empire expanded."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2025/context_9_9.png",
@@ -224,7 +224,7 @@ export default {
         "the start of a nuclear arms race",
         "decreased reliance on intelligence networks",
         "the easing of international tensions",
-        ""
+        "improved opportunities for negotiations"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2025/context_12_13.png",
@@ -294,7 +294,7 @@ export default {
         "the Great Depression",
         "the Holocaust",
         "the Iranian Revolution",
-        ""
+        "the Cold War"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2025/context_16_17.png",
@@ -320,16 +320,15 @@ export default {
       "part": "I",
       "text": "A major goal of this speech was to",
       "choices": [
-        "support nonalignment",
-        "promote isolationism",
-        "align with the Eastern Bloc",
-        "join the Central Powers"
+        "support economic investment",
+        "increase influences of Asian nations in Africa",
+        "establish military rule across the continent",
+        "encourage cooperation among African countries"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2025/context_19_19.png",
       "context": "Base your answer to question 19 on the speech excerpt below and on your knowledge of social studies.\\\\n. . . For centuries, Europeans dominated the African continent. The white man arrogated\\\\n[claimed] to himself the right to rule and to be obeyed by the non-white; his mission, he\\\\nclaimed, was to “civilise” Africa. Under this cloak, the Europeans robbed the continent of\\\\nvast riches and inflicted unimaginable suffering on the African people. . . .\\\\n\\\\t\\\\nIt is clear that we must find an African solution to our problems, and that this can only\\\\nbe found in African unity. Divided we are weak; united, Africa could become one of the\\\\ngreatest forces for good in the world. . . .\\\\nSource: Kwame Nkrumah, I Speak of Freedom, Praeger, 1961",
       "explanation": "A major goal of Kwame Nkrumah's speech was to promote Pan-Africanism and African unity, arguing that a united African continent would be strong enough to resist neo-colonialism and become a force for global good.",
-      "diveDeep": "Nkrumah, the leader of Ghana's independence movement, was a leading advocate of Pan-Africanism, which sought to foster solidarity among all people of African descent and create a unified African state. Choice A is incorrect because while he supported nonalignment, the primary focus of this speech is African unity. Choice B is incorrect because he wanted Africa to be a global force, not isolated. Choice C is incorrect because he sought independence from both blocs. Choice D is correct as it refers to his goal of building a united African coalition (though the OCR choice text was misaligned). Similar Regents questions test the goals of Pan-African leaders. The key takeaway is that decolonization leaders saw regional unity as essential to achieving economic and political independence.",
       "topic": "Document & Source Analysis"
     },
     {
@@ -357,13 +356,12 @@ export default {
         "using appeasement strategies",
         "abolishing international alliances",
         "implementing glasnost",
-        ""
+        "establishing nuclear arms control talks"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2025/context_20_21.png",
       "context": "Base your answers to questions 20 and 21 on the cartoon below and on your knowledge of social studies.\\\\nSource: Leslie Gilbert Illingworth, Daily Mail, October 29, 1962 (adapted)",
-      "explanation": "The direct result of the Cuban Missile Crisis and the near-miss of nuclear war was the establishment of a direct telephone hotline between Washington and Moscow to prevent future accidental conflicts and improve communication.",
-      "diveDeep": "The crisis also led to the signing of the Limited Test Ban Treaty in 1963, representing the first steps toward arms control and détente. Choice A is incorrect because the crisis was resolved through negotiation and deterrence, not appeasement. Choice B is incorrect because military alliances like NATO and the Warsaw Pact remained intact. Choice C is incorrect because glasnost was introduced by Gorbachev in the 1980s. Choice D is correct as it refers to the hotline and early arms treaties. Similar Regents questions test the outcomes of the Cuban Missile Crisis. The key takeaway is that the crisis forced both superpowers to realize the necessity of direct communication and arms control.",
+      "explanation": "The cartoon shows Kennedy and Khrushchev arm wrestling over nuclear weapons during the Cuban Missile Crisis. Coming so close to nuclear war pushed both sides into arms control talks, which led to the Limited Nuclear Test Ban Treaty of 1963.",
       "topic": "Images & Political Cartoons"
     },
     {
@@ -391,13 +389,12 @@ export default {
         "The Soviet Union bordered all Warsaw Pact nations.",
         "NATO membership was restricted to European countries.",
         "All European countries belonged to either NATO or the Warsaw Pact.",
-        ""
+        "NATO and Warsaw Pact nations shared some boundaries."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2025/context_22_23.png",
       "context": "Base your answers to questions 22 and 23 on the map below and on your knowledge of social studies.\\\\nGreenland\\\\n(DEN.)\\\\nICELAND\\\\nCANADA\\\\nUNITED STATES\\\\nU.K.\\\\nNETH.\\\\nBEL.\\\\nFRANCE\\\\nITALY\\\\nROMANIA\\\\nHUNGARY\\\\nCZECH.\\\\nGREECE\\\\nTURKEY\\\\nPOLAND\\\\nSPAIN\\\\nPORTUGAL\\\\nSOVIET UNION\\\\nNORWAY\\\\nDENMARK\\\\nNATO and the Warsaw Pact\\\\nNATO and the Warsaw Pact\\\\nNATO\\\\nWarsaw Pact\\\\nSource: Peiser and Serber, U.S. History 1865–Present & Constitutional Foundations, Amsco, 2017 (adapted)\\\\nBULG.\\\\nG.D.R.*\\\\nF.R.G.**\\\\n\\\\t\\\\n*G.D.R. – German Democratic Republic\\\\n\\\\t\\\\n**F.R.G. – Federal Republic of Germany",
-      "explanation": "The map supports the claim that several European countries, such as Switzerland, Austria, Sweden, and Finland, remained neutral and did not join either NATO or the Warsaw Pact.",
-      "diveDeep": "While the superpowers divided most of Europe into military blocs, several nations chose or were forced into neutrality to maintain their sovereignty. Choice A is incorrect because the Soviet Union did not share a direct land border with all Warsaw Pact members (e.g., East Germany). Choice B is incorrect because NATO included Canada and the United States. Choice C is incorrect because several nations remained neutral. Choice D is correct as it refers to the existence of neutral states. Similar Regents questions require map reading to analyze the geopolitical divisions of Cold War Europe. The key takeaway is that not all European nations were aligned during the Cold War.",
+      "explanation": "On the map, NATO and Warsaw Pact members touch along the Iron Curtain. For example, West Germany (NATO) borders East Germany and Czechoslovakia (Warsaw Pact).",
       "topic": "Maps & Geography"
     },
     {
@@ -425,7 +422,7 @@ export default {
         "the closure of public transportation systems",
         "an increase in air pollution in China’s cities",
         "a decline in China’s exports to Western countries",
-        ""
+        "an increase in migration of people from urban to rural areas"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/august-2025/context_24_25.png",
@@ -442,7 +439,7 @@ export default {
         "International agreements positively impacted the Sudan.",
         "Population rates in Sudan will begin to increase.",
         "Sustainable agriculture has been achieved in Sudan.",
-        ""
+        "United Nations relief efforts in Sudan have been ineffective."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/august-2025/context_26_26.png",
@@ -476,7 +473,7 @@ export default {
         "a graph showing air pollution levels in Africa",
         "a topographic map of Africa",
         "a chart showing water flow rates of African rivers",
-        "NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "a diary of an African mine worker"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/august-2025/context_27_28.png",

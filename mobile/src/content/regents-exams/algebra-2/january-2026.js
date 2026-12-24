@@ -292,10 +292,9 @@ export default {
         "(x − 3)(x + 2)",
         "(x² − 6x)/(3x − 1) + 12"
       ],
-      "correct": 0,
+      "correct": 2,
       "topic": "Polynomial Functions",
-      "explanation": "Dividing the cubic by (3x − 1) yields x² + x − 6, which factors as (x + 3)(x − 2).",
-      "diveDeep": "Polynomial division (long or synthetic) reduces a higher-degree expression over a linear factor; a remainder of zero confirms the divisor is a factor. After dividing, factor the resulting quadratic to match the answer choices. A trap is sign errors during division — track each subtraction step carefully. Verify by multiplying (3x − 1)(x + 3)(x − 2) back to the original cubic.",
+      "explanation": "Divide: 3x³ − 4x² − 17x + 6 = (3x − 1)(x² − x − 6). Then factor x² − x − 6 = (x − 3)(x + 2).",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
     },
@@ -390,14 +389,13 @@ export default {
       "text": "Miranda joins a gym and pays an annual membership of $400. The membership increases 8% each year after the first year. How much will Miranda have paid in total, to the nearest dollar, if she is a member for 6 years?",
       "choices": [
         "$635",
-        "$2934",
+        "$2592",
         "$2934",
         "$4320"
       ],
-      "correct": 1,
+      "correct": 2,
       "topic": "Sequences & Series",
-      "explanation": "This is a geometric series with a = 400, r = 1.08, n = 6: S = 400(1.08⁶ − 1)/(1.08 − 1) ≈ $2934.",
-      "diveDeep": "The total of payments that grow by a fixed percentage each period is a finite geometric series, summed with S = a(rⁿ − 1)/(r − 1). Identify the first term (400), the ratio (1 + 0.08 = 1.08), and the number of terms (6 years). A trap is summing arithmetically or using the wrong ratio (0.08 instead of 1.08). Make sure n counts the correct number of payments matching the membership length.",
+      "explanation": "This is a geometric series with a₁ = 400, r = 1.08, and n = 6: S₆ = 400(1 − 1.08⁶)/(1 − 1.08) ≈ $2934.",
       "difficulty": 2,
       "difficultyRationale": "Basic sequence parameter determination."
     },

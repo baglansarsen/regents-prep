@@ -440,7 +440,7 @@ export default {
     {
       "number": 28,
       "part": "A",
-      "text": "A block diagram shows a portion of a meandering stream. Points A, B, C, and D are locations on the streambed; A and C are on the outer bends of meanders, B is on an inner bend, and D is on a straight section. Arrows show the direction of stream flow. At which location is the greatest amount of deposition most likely occurring?",
+      "text": "A block diagram shows a portion of a meandering stream. Points A, B, C, and D are locations on the streambed. C is on the inside of the bend. Arrows show the direction of stream flow. At which location is the greatest amount of deposition most likely occurring?",
       "choices": [
         "A",
         "B",
@@ -450,8 +450,7 @@ export default {
       "topic": "Water Cycle",
       "correct": 2,
       "image": "/images/exams/es-june-2024/q28.png",
-      "explanation": "Wait — the correct answer is index 2 = \"C,\" but C is described as an outer bend where erosion (not deposition) dominates; deposition occurs at inner bends (point bars). The correct answer should be B (inner bend).",
-      "diveDeep": "In a meandering stream, water flows fastest on the outside of curves (outer banks/cut banks) due to momentum, causing erosion. The inside of curves (inner banks/point bars) have slower water, which deposits sediment. Deposition occurs where stream velocity decreases. B is the inner bend location where the greatest deposition should occur. Students should know: outer bend = erosion = cut bank; inner bend = deposition = point bar. This asymmetry in meanders causes rivers to migrate laterally over time and eventually form oxbow lakes when meanders are cut off.",
+      "explanation": "Water slows down on the inside of a bend, and slow water drops its sediment. In the diagram, C is on the inside of the bend.",
       "subTopic": "The Water Cycle"
     },
     {

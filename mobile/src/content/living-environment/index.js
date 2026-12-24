@@ -27,6 +27,7 @@ import leAug2024 from '../regents-exams/living-environment/august-2024'
 import leJun2023 from '../regents-exams/living-environment/june-2023'
 import leJun2024 from '../regents-exams/living-environment/june-2024'
 import leJun2025 from '../regents-exams/living-environment/june-2025'
+import { visibleQuestions } from '../regents-exams/hiddenQuestions'
 
 const LE_TOPIC_MAP = {
   'Cell Biology': TOPICS.CELL_BIOLOGY,
@@ -42,7 +43,7 @@ const LE_TOPIC_MAP = {
 const LE_EXAM_POOLS = [leAug2024, leJun2023, leJun2024, leJun2025]
 
 export function getExamContextQuestions(topic) {
-  const all = LE_EXAM_POOLS.flatMap((exam) => exam.questions ?? [])
+  const all = LE_EXAM_POOLS.flatMap(visibleQuestions)
   // Match the sub-topic units (Cell split) by subTopic; everything else by the
   // normalized topic map. Skill units (Science Practices / Lab) have no single
   // topic, so they get no stimulus node — fine, they're skill drills.

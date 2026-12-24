@@ -288,7 +288,7 @@ export default {
     {
       "number": 16,
       "part": "A",
-      "text": "The function f(x) = |x| is multiplied by k to create the new function g(x) = k|x|. Which statement is true about the graphs of f(x) and g(x) if k = 2?",
+      "text": "The function f(x) = |x| is multiplied by k to create the new function g(x) = k|x|. Which statement is true about the graphs of f(x) and g(x) if k = 1/2?",
       "choices": [
         "g(x) is a reflection of f(x) over the y-axis.",
         "g(x) is a reflection of f(x) over the x-axis.",
@@ -296,9 +296,8 @@ export default {
         "g(x) is narrower than f(x)."
       ],
       "topic": "Functions & Relations",
-      "correct": 3,
-      "explanation": "Multiplying by k = 2 stretches the graph vertically, making the V-shape steeper and therefore narrower than the parent function f(x) = |x|.",
-      "diveDeep": "Multiplying a function by a constant k vertically stretches it when |k| > 1 (narrower) and vertically compresses it when 0 < |k| < 1 (wider). A negative k would also reflect the graph over the x-axis. For the absolute-value V, a larger k means steeper sides. Test a point to confirm: at x = 1, f(1) = 1 but g(1) = 2, so the graph rises faster and looks narrower.",
+      "correct": 2,
+      "explanation": "Multiplying |x| by a number between 0 and 1 makes every output smaller, so the V opens more slowly. The graph of g(x) = ½|x| is wider than f(x) = |x|.",
       "subTopic": "Function Notation",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
@@ -344,7 +343,7 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "Three quadratic functions are given below. I. f(x) = (x + 2)² + 5 II. g(x) given by a table with vertex at (−2, 5) III. h(x) graphed with vertex at (−2, 5). Which of these functions have the same vertex?",
+      "text": "Three quadratic functions are given below. I. f(x) = (x + 2)² + 5 II. g(x), given by a table: g(−4) = −3, g(−3) = 2, g(−2) = 5, g(−1) = 5, g(0) = 2, g(1) = −3 III. h(x), shown in the graph. Which of these functions have the same vertex?",
       "choices": [
         "I and II, only",
         "I and III, only",
@@ -352,9 +351,8 @@ export default {
         "I, II, and III"
       ],
       "topic": "Quadratic Functions",
-      "correct": 3,
-      "explanation": "Function I in vertex form (x + 2)² + 5 has vertex (−2, 5), and both the table and the graph also have their minimum at (−2, 5), so all three share the same vertex.",
-      "diveDeep": "The vertex of a quadratic can be read from three representations: vertex form f(x) = a(x − h)² + k gives vertex (h, k); a table shows the vertex as the point where outputs reverse direction (minimum or maximum); and a graph shows it as the turning point. Note the sign flip in vertex form — (x + 2)² means h = −2. Comparing across representations is a core Regents skill; convert each to its vertex coordinates before comparing.",
+      "correct": 1,
+      "explanation": "f(x) = (x + 2)² + 5 has its vertex at (−2, 5), and the graph of h(x) has the same vertex. In the table, g(−2) and g(−1) are both 5, so the vertex of g is halfway between them at x = −1.5, not at x = −2.",
       "image": "/images/exams/alg1-june-2023/q19.png",
       "subTopic": "Graphing Parabolas",
       "difficulty": 3,

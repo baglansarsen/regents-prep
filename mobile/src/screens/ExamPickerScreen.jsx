@@ -11,9 +11,11 @@ import { useMistakes } from '../hooks/useMistakes'
 import { getSubjectData } from '../utils/subjectData'
 import { shuffle } from '../utils/question'
 import PracticeTile from '../components/PracticeTile'
+import { visibleQuestions, isExamListed } from '../content/regents-exams/hiddenQuestions'
 
 // Import exam registry dynamically
 const LE_EXAMS = [
+  { id: 'le-jun-2026', label: 'June 2026', subject: SUBJECTS.LIVING_ENVIRONMENT },
   { id: 'le-jun-2025', label: 'June 2025', subject: SUBJECTS.LIVING_ENVIRONMENT },
   { id: 'le-jun-2024', label: 'June 2024', subject: SUBJECTS.LIVING_ENVIRONMENT },
   { id: 'le-jun-2023', label: 'June 2023', subject: SUBJECTS.LIVING_ENVIRONMENT },
@@ -43,6 +45,7 @@ const LE_EXAMS = [
 ]
 
 const ES_EXAMS = [
+  { id: 'es-jun-2026', label: 'June 2026', subject: SUBJECTS.EARTH_SCIENCE },
   { id: 'es-jun-2025', label: 'June 2025', subject: SUBJECTS.EARTH_SCIENCE },
   { id: 'es-jun-2024', label: 'June 2024', subject: SUBJECTS.EARTH_SCIENCE },
   { id: 'es-jun-2023', label: 'June 2023', subject: SUBJECTS.EARTH_SCIENCE },
@@ -65,6 +68,7 @@ const ES_EXAMS = [
 ]
 
 const CHEM_EXAMS = [
+  { id: 'chem-jun-2026', label: 'June 2026', subject: SUBJECTS.CHEMISTRY },
   { id: 'chem-jun-2025', label: 'June 2025', subject: SUBJECTS.CHEMISTRY },
   { id: 'chem-jun-2024', label: 'June 2024', subject: SUBJECTS.CHEMISTRY },
   { id: 'chem-jun-2023', label: 'June 2023', subject: SUBJECTS.CHEMISTRY },
@@ -91,6 +95,7 @@ const CHEM_EXAMS = [
 ]
 
 const PHYS_EXAMS = [
+  { id: 'phys-jun-2026', label: 'June 2026', subject: SUBJECTS.PHYSICS },
   { id: 'phys-jun-2025', label: 'June 2025', subject: SUBJECTS.PHYSICS },
   { id: 'phys-jun-2024', label: 'June 2024', subject: SUBJECTS.PHYSICS },
   { id: 'phys-jun-2023', label: 'June 2023', subject: SUBJECTS.PHYSICS },
@@ -102,6 +107,7 @@ const PHYS_EXAMS = [
 ]
 
 const A1_EXAMS = [
+  { id: 'a1-jun-2026', label: 'June 2026', subject: SUBJECTS.ALGEBRA_1 },
   { id: 'a1-jun-2025', label: 'June 2025', subject: SUBJECTS.ALGEBRA_1 },
   { id: 'a1-jun-2024', label: 'June 2024', subject: SUBJECTS.ALGEBRA_1 },
   { id: 'a1-jun-2023', label: 'June 2023', subject: SUBJECTS.ALGEBRA_1 },
@@ -121,6 +127,7 @@ const A1_EXAMS = [
 ]
 
 const A2_EXAMS = [
+  { id: 'a2-jun-2026', label: 'June 2026', subject: SUBJECTS.ALGEBRA_2 },
   { id: 'a2-jun-2025', label: 'June 2025', subject: SUBJECTS.ALGEBRA_2 },
   { id: 'a2-jun-2024', label: 'June 2024', subject: SUBJECTS.ALGEBRA_2 },
   { id: 'a2-jun-2023', label: 'June 2023', subject: SUBJECTS.ALGEBRA_2 },
@@ -139,6 +146,7 @@ const A2_EXAMS = [
 ]
 
 const GEO_EXAMS = [
+  { id: 'geo-jun-2026', label: 'June 2026', subject: SUBJECTS.GEOMETRY },
   { id: 'geo-jun-2025', label: 'June 2025', subject: SUBJECTS.GEOMETRY },
   { id: 'geo-jun-2024', label: 'June 2024', subject: SUBJECTS.GEOMETRY },
   { id: 'geo-jun-2023', label: 'June 2023', subject: SUBJECTS.GEOMETRY },
@@ -157,12 +165,13 @@ const GEO_EXAMS = [
 ]
 
 const LS_EXAMS = [
-  { id: 'ls-jun-2025', label: 'June 2025',    subject: SUBJECTS.LIFE_SCIENCE, questionCount: 48 },
-  { id: 'ls-jan-2026', label: 'January 2026', subject: SUBJECTS.LIFE_SCIENCE, questionCount: 45 },
-  { id: 'ls-aug-2025', label: 'August 2025',  subject: SUBJECTS.LIFE_SCIENCE, questionCount: 45 },
+  { id: 'ls-jun-2025', label: 'June 2025',    subject: SUBJECTS.LIFE_SCIENCE },
+  { id: 'ls-jan-2026', label: 'January 2026', subject: SUBJECTS.LIFE_SCIENCE },
+  { id: 'ls-aug-2025', label: 'August 2025',  subject: SUBJECTS.LIFE_SCIENCE },
 ]
 
 const ENG_EXAMS = [
+  { id: 'eng-jun-2026', label: 'June 2026', subject: SUBJECTS.ENGLISH },
   { id: 'eng-jan-2026', label: 'January 2026', subject: SUBJECTS.ENGLISH },
   { id: 'eng-jun-2025', label: 'June 2025', subject: SUBJECTS.ENGLISH },
   { id: 'eng-aug-2025', label: 'August 2025', subject: SUBJECTS.ENGLISH },
@@ -197,6 +206,7 @@ const ENG_EXAMS = [
 ]
 
 const GH_EXAMS = [
+  { id: 'gh-jun-2026', label: 'June 2026', subject: SUBJECTS.GLOBAL_HISTORY },
   { id: 'gh-jan-2026', label: 'January 2026', subject: SUBJECTS.GLOBAL_HISTORY },
   { id: 'gh-jun-2025', label: 'June 2025', subject: SUBJECTS.GLOBAL_HISTORY },
   { id: 'gh-aug-2025', label: 'August 2025', subject: SUBJECTS.GLOBAL_HISTORY },
@@ -228,6 +238,7 @@ const USH_EXAMS = [
 
 // Map exam IDs to their data files
 const EXAM_DATA_MAP = {
+  'le-jun-2026': () => require('../content/regents-exams/living-environment/june-2026'),
   'le-jun-2025': () => require('../content/regents-exams/living-environment/june-2025'),
   'le-jun-2024': () => require('../content/regents-exams/living-environment/june-2024'),
   'le-jun-2023': () => require('../content/regents-exams/living-environment/june-2023'),
@@ -254,6 +265,7 @@ const EXAM_DATA_MAP = {
   'le-aug-2018': () => require('../content/regents-exams/living-environment/august-2018'),
   'le-aug-2017': () => require('../content/regents-exams/living-environment/august-2017'),
   'le-aug-2016': () => require('../content/regents-exams/living-environment/august-2016'),
+  'es-jun-2026': () => require('../content/regents-exams/earth-science/june-2026'),
   'es-jun-2025': () => require('../content/regents-exams/earth-science/june-2025'),
   'es-jun-2024': () => require('../content/regents-exams/earth-science/june-2024'),
   'es-jun-2023': () => require('../content/regents-exams/earth-science/june-2023'),
@@ -273,6 +285,7 @@ const EXAM_DATA_MAP = {
   'es-aug-2021': () => require('../content/regents-exams/earth-science/august-2021'),
   'es-aug-2019': () => require('../content/regents-exams/earth-science/august-2019'),
   'es-aug-2018': () => require('../content/regents-exams/earth-science/august-2018'),
+  'chem-jun-2026': () => require('../content/regents-exams/chemistry/june-2026'),
   'chem-jun-2025': () => require('../content/regents-exams/chemistry/june-2025'),
   'chem-jun-2024': () => require('../content/regents-exams/chemistry/june-2024'),
   'chem-jun-2023': () => require('../content/regents-exams/chemistry/june-2023'),
@@ -296,6 +309,7 @@ const EXAM_DATA_MAP = {
   'chem-aug-2018': () => require('../content/regents-exams/chemistry/august-2018'),
   'chem-aug-2017': () => require('../content/regents-exams/chemistry/august-2017'),
   'chem-aug-2016': () => require('../content/regents-exams/chemistry/august-2016'),
+  'phys-jun-2026': () => require('../content/regents-exams/physics/june-2026'),
   'phys-jun-2025': () => require('../content/regents-exams/physics/june-2025'),
   'phys-jun-2024': () => require('../content/regents-exams/physics/june-2024'),
   'phys-jun-2023': () => require('../content/regents-exams/physics/june-2023'),
@@ -304,6 +318,7 @@ const EXAM_DATA_MAP = {
   'phys-jun-2018': () => require('../content/regents-exams/physics/june-2018'),
   'phys-jun-2017': () => require('../content/regents-exams/physics/june-2017'),
   'phys-jun-2016': () => require('../content/regents-exams/physics/june-2016'),
+  'a1-jun-2026': () => require('../content/regents-exams/algebra-1/june-2026'),
   'a1-jun-2025': () => require('../content/regents-exams/algebra-1/june-2025'),
   'a1-jun-2024': () => require('../content/regents-exams/algebra-1/june-2024'),
   'a1-jun-2023': () => require('../content/regents-exams/algebra-1/june-2023'),
@@ -320,6 +335,7 @@ const EXAM_DATA_MAP = {
   'a1-aug-2023': () => require('../content/regents-exams/algebra-1/august-2023'),
   'a1-aug-2022': () => require('../content/regents-exams/algebra-1/august-2022'),
   'a1-aug-2019': () => require('../content/regents-exams/algebra-1/august-2019'),
+  'a2-jun-2026': () => require('../content/regents-exams/algebra-2/june-2026'),
   'a2-jun-2025': () => require('../content/regents-exams/algebra-2/june-2025'),
   'a2-jun-2024': () => require('../content/regents-exams/algebra-2/june-2024'),
   'a2-jun-2023': () => require('../content/regents-exams/algebra-2/june-2023'),
@@ -335,6 +351,7 @@ const EXAM_DATA_MAP = {
   'a2-aug-2023': () => require('../content/regents-exams/algebra-2/august-2023'),
   'a2-aug-2022': () => require('../content/regents-exams/algebra-2/august-2022'),
   'a2-aug-2019': () => require('../content/regents-exams/algebra-2/august-2019'),
+  'geo-jun-2026': () => require('../content/regents-exams/geometry/june-2026'),
   'geo-jun-2025': () => require('../content/regents-exams/geometry/june-2025'),
   'geo-jun-2024': () => require('../content/regents-exams/geometry/june-2024'),
   'geo-jun-2023': () => require('../content/regents-exams/geometry/june-2023'),
@@ -355,6 +372,7 @@ const EXAM_DATA_MAP = {
   'ls-aug-2025':  () => require('../content/regents-exams/life-science/august-2025'),
 
   // English
+  'eng-jun-2026': () => require('../content/regents-exams/english/june-2026'),
   'eng-jan-2026': () => require('../content/regents-exams/english/january-2026'),
   'eng-jun-2025': () => require('../content/regents-exams/english/june-2025'),
   'eng-aug-2025': () => require('../content/regents-exams/english/august-2025'),
@@ -388,6 +406,7 @@ const EXAM_DATA_MAP = {
   'eng-aug-2014': () => require('../content/regents-exams/english/august-2014'),
 
   // Global History
+  'gh-jun-2026': () => require('../content/regents-exams/global-history/june-2026'),
   'gh-jan-2026': () => require('../content/regents-exams/global-history/january-2026'),
   'gh-jun-2025': () => require('../content/regents-exams/global-history/june-2025'),
   'gh-aug-2025': () => require('../content/regents-exams/global-history/august-2025'),
@@ -418,6 +437,11 @@ const EXAM_DATA_MAP = {
 
 
 
+function loadExam(id) {
+  const data = EXAM_DATA_MAP[id]?.()
+  return data?.default ?? data
+}
+
 export default function ExamPickerScreen({ navigation }) {
   const { C } = useTheme()
   const { subject } = useSubject()
@@ -441,7 +465,10 @@ export default function ExamPickerScreen({ navigation }) {
   }
   const exams = React.useMemo(() => {
     const rawList = EXAMS_BY_SUBJECT[subject] ?? LE_EXAMS
-    const list = [...rawList]
+    const list = rawList
+      .map((item) => ({ item, data: loadExam(item.id) }))
+      .filter(({ data }) => isExamListed(data))
+      .map(({ item, data }) => ({ ...item, questionCount: visibleQuestions(data).length }))
     const sessionOrder = { 'August': 3, 'June': 2, 'January': 1 }
     list.sort((a, b) => {
       const partsA = (a.label || '').split(' ')
@@ -463,10 +490,9 @@ export default function ExamPickerScreen({ navigation }) {
 
   function openExam(exam) {
     try {
-      const loader = EXAM_DATA_MAP[exam.id]
-      if (!loader) { Alert.alert('Exam unavailable', 'Exam data is not yet available for this date.'); return }
-      const data = loader()
-      const questions = data.questions ?? data.QUESTIONS ?? data.default?.questions ?? []
+      const data = loadExam(exam.id)
+      if (!data) { Alert.alert('Exam unavailable', 'Exam data is not yet available for this date.'); return }
+      const questions = visibleQuestions(data)
       if (!questions.length) { Alert.alert('No questions', 'No questions were found for this exam.'); return }
       navigation.navigate('Exam', { exam, questions, subject })
     } catch (e) {
@@ -607,7 +633,7 @@ export default function ExamPickerScreen({ navigation }) {
               </View>
               <View style={{ alignItems: 'flex-end', gap: 6, marginLeft: 8 }}>
                 <View style={[s.qChip, { backgroundColor: C.surface2 }]}>
-                  <Text style={[T.label, { color: C.textMuted, textTransform: 'none', letterSpacing: 0 }]}>{item.questionCount ?? 50} Q</Text>
+                  <Text style={[T.label, { color: C.textMuted, textTransform: 'none', letterSpacing: 0 }]}>{item.questionCount} Q</Text>
                 </View>
                 <Text style={[T.h3, { color: C.textMuted }]}>›</Text>
               </View>

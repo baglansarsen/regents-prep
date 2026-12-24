@@ -31,7 +31,7 @@ export default {
         "There is no economic relationship between the American colonies and England.",
         "England cannot effectively govern the colonies because America is so much larger.",
         "The American colonies are already allied with France and do not need England.",
-        "England has denied the colonists any form of self-government. U.S. Hist. & Gov’t. (Framework)"
+        "England has denied the colonists any form of self-government."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/june-2023/context_1_2.png",
@@ -99,7 +99,7 @@ export default {
         "Louisiana Purchase",
         "War of 1812",
         "Missouri Compromise",
-        "Gibbons v. Ogden decision U.S. Hist. & Gov’t. (Framework)"
+        "Gibbons v. Ogden decision"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/june-2023/context_5_6.png",
@@ -167,7 +167,7 @@ export default {
         "passage of the Federal Reserve Act",
         "establishment of the Freedmen’s Bureau",
         "decision in Plessy v. Ferguson",
-        "passage of the Homestead Act U.S. Hist. & Gov’t. (Framework)"
+        "passage of the Homestead Act"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/june-2023/context_9_10.png",
@@ -201,7 +201,7 @@ export default {
         "They authorized a federal takeover of large industries.",
         "They declared that all trade was interstate commerce.",
         "They implemented a minimum wage.",
-        "They passed antitrust legislation. U.S. Hist. & Gov’t. (Framework)"
+        "They passed antitrust legislation."
       ],
       "correct": 3,
       "image": "/images/exams/us-history/june-2023/context_11_12.png",
@@ -235,7 +235,7 @@ export default {
         "The United States entered a period of overseas expansion.",
         "The United States pursued a policy of containment.",
         "The United States became more isolated.",
-        "The United States rejected the goal of Manifest Destiny. U.S. Hist. & Gov’t. (Framework)"
+        "The United States rejected the goal of Manifest Destiny."
       ],
       "correct": 0,
       "image": "/images/exams/us-history/june-2023/context_13_14.png",
@@ -269,7 +269,7 @@ export default {
         "The South became the new destination for most European immigrants.",
         "The Democratic Party declined in the northern half of the country.",
         "American culture was enriched by new forms of music and literature.",
-        "Segregated communities throughout the nation came to an end. U.S. Hist. & Gov’t. (Framework)"
+        "Segregated communities throughout the nation came to an end."
       ],
       "correct": 2,
       "image": "/images/exams/us-history/june-2023/context_15_16.png",
@@ -303,7 +303,7 @@ export default {
         "Wabash, St. Louis & Pacific R.R. v. Illinois",
         "Plessy v. Ferguson",
         "Northern Securities Co. v. United States",
-        "Schenck v. United States U.S. Hist. & Gov’t. (Framework)"
+        "Schenck v. United States"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/june-2023/context_17_18.png",
@@ -320,7 +320,7 @@ export default {
         "They believed in limited federal government intervention in economic activity.",
         "They knew the problem existed only in rural areas of the United States.",
         "They thought that foreign influences were the primary cause of the bank crisis.",
-        "They believed the federal government must first pay back those who lost money due to stock speculation. U.S. Hist. & Gov’t. (Framework)"
+        "They believed the federal government must first pay back those who lost money due to stock speculation."
       ],
       "correct": 0,
       "image": "/images/exams/us-history/june-2023/context_19_19.png",
@@ -337,7 +337,7 @@ export default {
         "Congress had failed to pass any New Deal legislation.",
         "Several New Deal programs had been invalidated.",
         "The House of Representatives had voted to impeach President Roosevelt.",
-        "Several Supreme Court Justices had been removed from office. U.S. Hist. & Gov’t. (Framework)"
+        "Several Supreme Court Justices had been removed from office."
       ],
       "correct": 1,
       "image": "/images/exams/us-history/june-2023/context_20_20.png",
@@ -371,7 +371,7 @@ export default {
         "Mapp v. Ohio",
         "Korematsu v. United States",
         "Gideon v. Wainwright",
-        "Miranda v. Arizona U.S. Hist. & Gov’t. (Framework)"
+        "Miranda v. Arizona"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/june-2023/context_21_22.png",
@@ -405,7 +405,7 @@ export default {
         "a decline in United States-European trade",
         "increased aid to African nations",
         "the Cold War",
-        "the end of the North Atlantic Treaty Organization (NATO) U.S. Hist. & Gov’t. (Framework)"
+        "the end of the North Atlantic Treaty Organization (NATO)"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/june-2023/context_23_24.png",
@@ -439,7 +439,7 @@ export default {
         "President Nixon’s visit to China",
         "President Kennedy’s response to the Cuban missile crisis",
         "involvement in the Vietnam War",
-        "imposition of the Arab oil embargo U.S. Hist. & Gov’t. (Framework)"
+        "imposition of the Arab oil embargo"
       ],
       "correct": 2,
       "image": "/images/exams/us-history/june-2023/context_25_26.png",
@@ -473,7 +473,7 @@ export default {
         "It stopped the practice of sharecropping.",
         "It ended discrimination in public facilities.",
         "It outlawed the use of literacy tests.",
-        "It forced the integration of public schools. U.S. Hist. & Gov’t. (Framework) Answers to the Short-Essay Questions (29 and 30) and the Civic Literacy Essay Question (37) are to be written in the separate essay booklet. Part II SHORT-ESSAY QUESTIONS (SEQs) These Short-Essay Questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Short-Essay Question set consists of two documents. Some of these documents have been edited for the purposes of these questions. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. SEQ Set 1 (Question 29) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Identify means “to put a name to or to name.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Types of Relationships: Cause refers to “something that contributes to the occurrence of an event, the rise of an idea, or the bringing about of a development.” Effect refers to “what happens as a consequence (result, impact, outcome) of an event, an idea, or a development.” Similarity tells how “something is alike or the same as something else.” Difference tells how “something is not alike or not the same as something else.” Turning Point is “a major event, idea, or historical development that brings about significant change. It can be local, regional, national, or global.” U.S. Hist. & Gov’t. (Framework) SEQ Set 1 Directions (Question 29): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 . . . There would be meat that had tumbled out on the floor, in the dirt and sawdust, where the workers had tramped and spit uncounted billions of consumption [tuberculosis] germs. There would be meat stored in great piles in rooms; and the water from leaky roofs would drip over it, and thousands of rats would race about on it. It was too dark in these storage places to see well, but a man could run his hand over these piles of meat and sweep off handfuls of the dried dung of rats. These rats were nuisances, and the packers would put poisoned bread out for them; they would die, and then rats, bread, and meat would go into the hoppers together. This is no fairy story and no joke; the meat would be shoveled into carts, and the man who did the shoveling would not trouble to lift out a rat even when he saw one—there were things that went into the sausage in comparison with which a poisoned rat was a tidbit. There was no place for the men to wash their hands before they ate their dinner, and so they made a practice of washing them in the water that was to be ladled into the sausage. There were the butt-ends of smoked meat, and the scraps of corned beef, and all the odds and ends of the waste of the plants, that would be dumped into old barrels in the cellar and left there. Under the system of rigid economy which the packers enforced, there were some jobs that it only paid to do once in a long time, and among these was the cleaning out of the waste barrels. Every spring they did it; and in the barrels would be dirt and rust and old nails and stale water—and cartload after cartload of it would be taken up and dumped into the hoppers with fresh meat, and sent out to the public’s breakfast. Some of it they would make into “smoked” sausage—but as the smoking took time, and was therefore expensive, they would call upon their chemistry department, and preserve it with borax and color it with gelatin to make it brown. All of their sausage came out of the same bowl, but when they came to wrap it they would stamp some of it “special,” and for this they would charge two cents more a pound. . . . Source: Upton Sinclair, The Jungle, February 1906 U.S. Hist. & Gov’t. (Framework) Document 2 The Secretary [of Agriculture] shall cause to be made, by experts in sanitation or by other competent inspectors, such inspection of all slaughtering, meat canning, salting, packing, rendering, or similar establishments in which amenable species are slaughtered and the meat and meat food products thereof are prepared for commerce as may be necessary to inform himself concerning the sanitary conditions of the same, and to prescribe the rules and regulations of sanitation under which such establishments shall be maintained; and where the sanitary conditions of any such establishment are such that the meat or meat food products are rendered adulterated [contaminated], he shall refuse to allow said meat or meat food products to be labeled, marked, stamped or tagged as “inspected and passed.” Source: Meat Inspection Act, June 30, 1906, as amended in 1967 and 2005 SEQ Set 1 (Question 29) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Support the task with relevant facts and examples You are not required to include a separate introduction or conclusion in your short essay of two or three paragraphs. U.S. Hist. & Gov’t. (Framework) This page left blank intentionally. U.S. Hist. & Gov’t. (Framework) SEQ Set 2 (Question 30) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Analyze means “to examine a document and determine its elements and its relationships.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Reliability is determined by how accurate and useful the information found in a source is for a specific purpose. U.S. Hist. & Gov’t. (Framework) SEQ Set 2 Directions (Question 30): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 “The Bloody Massacre Perpetrated in King Street Boston on March 5th 1770 by a Party of the 29th Regiment.” Source: Engraved and printed by Paul Revere, Library of Congress, Prints and Photographs Division U.S. Hist. & Gov’t. (Framework) Document 2 The following is an excerpt of Captain Thomas Preston’s testimony in the trial of British soldiers involved in the Boston Massacre, 1770. . . .In my way there I saw the people in great commotion, and heard them use the most cruel and horrid threats against the troops. In a few minutes after I reached the guard, about 100 people passed it, and went towards the custom house where the King’s money is lodged. They immediately surrounded the sentry posted there, and with clubs and other weapons threatened to execute their vengeance on him. I was soon informed by a townsman their intention was to carry off the soldier from his post and probably murder him: on which I desired him to return for further intelligence, and he soon came back and assured me he heard the mob declare they would murder him. This I feared might be a prelude to their plundering the King’s chest. . . . On my asking the soldiers why they fired without orders, they said they heard the word fire and supposed it came from me. This might be the case as many of the mob called out fire, fire, but I assured the men that I gave no such order; that my words were, don’t fire, stop your firing. In short, it was scarcely possible for the soldiers to know who said fire, or don’t fire, or stop your firing. On the people’s assembling again to take away the dead bodies, the soldiers supposing them coming to attack them, were making ready to fire again, which I prevented by striking up their firelocks with my hand. . . . Source: Transcript of British Captain Thomas Preston’s testimony, from “The Boston Massacre, The British View, 1770,” EyeWitness to History, 2009 SEQ Set 2 (Question 30) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Support the task with relevant facts and examples You are not required to include a separate introduction or conclusion in your short essay of two or three paragraphs. U.S. Hist. & Gov’t. (Framework) NAME __________________________________ SCHOOL ________________________________ Part III CIVIC LITERACY ESSAY (Questions 31–37) This Civic Literacy Essay Question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purpose of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Historical Context: Expansion of Democracy—Woman’s Suffrage Throughout United States history, many constitutional and civic issues have been debated by Americans. These debates have resulted in efforts by individuals, groups, and governments to address these issues. These efforts have achieved varying degrees of success. One of these constitutional and civic issues is woman’s suffrage. Task: Read and analyze the documents in . Using information from the documents and your knowledge of United States history, answer the questions that follow each document in . Your answers to the questions will help you write the essay in which you will be asked to • Describe the historical circumstances surrounding this constitutional or civic issue • Explain efforts by individuals, groups, and/or governments to address this constitutional or civic issue • Discuss the impact of the efforts on the United States and/or on American society In developing your answers to Part III, be sure to keep these general definitions in mind: (a) describe means “to illustrate something in words or tell about it” (b) explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationships of” (c) discuss means “to make observations about something using facts, reasoning, and argument; to present in some detail” U.S. Hist. & Gov’t. (Framework) Civic Literacy Essay Short-Answer Questions (31–36) Directions: Analyze the documents and answer the short-answer questions that follow each document in the space provided. Document 1 In the years before the Civil War, American women began a campaign for the vote that lasted nearly seventy-five years. Their battle finally ended in 1920 when the Nineteenth Amendment prohibiting the denial of the right to vote “on account of sex” was adopted. Initially, suffrage was one of several reforms intended to end the significant legal, political, religious, and cultural discriminations against nineteenth-century women. In the 1840s and 1850s, activists targeted injustices ranging from child custody laws that favored fathers to prohibitions against women speaking in public, the denial of equal education, and the existence of a double sex standard. In language and vocabulary familiar to a generation whose parents had lived during the American Revolution and who remembered the Declaration of Independence, women at the 1848 Seneca Falls convention resolved, among other injustices, that “all laws which . . . place her in a position inferior to that of man are contrary to the great precept of nature and therefore of no force or authority.” A necessary transaction in any democracy between the people and those to whom they delegate authority, suffrage emerged in the 1860s as both a powerful symbol of equality with men as well as an instrument of reform. Voting became the essential political utility by which women could achieve other improvements in their status. If women could vote, went the argument of this first generation of suffragists, they would end barriers at the state level that prevented married women from controlling their wages and attending state universities. If women could vote, given their acknowledged position as moral guardians of their homes, they would reform the corrupt practices of American politics. If women could vote, they would end unequal pay. . . . Source: Jean H. Baker, ed., Introduction to Votes For Women: The Struggle for Suffrage Revisited, Oxford University Press, 2002"
+        "It forced the integration of public schools."
       ],
       "correct": 2,
       "image": "/images/exams/us-history/june-2023/context_27_28.png",

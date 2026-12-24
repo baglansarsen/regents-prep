@@ -54,10 +54,9 @@ export default {
       ],
       "topic": "Transformations",
       "subTopic": "Triangle Congruence & Constructions",
-      "correct": 0,
+      "correct": 1,
       "image": "/images/exams/geo-january-2025/q3.png",
-      "explanation": "Tracking corresponding vertices, ABCD is first reflected over the x-axis (negating each y-coordinate) and then slid ten units left and one unit up, which places each image vertex exactly on the matching vertex of RSTU.",
-      "diveDeep": "For composition-of-transformations problems, pick ONE labeled vertex (say A) and follow it through each step, then verify a second vertex to confirm orientation. Reflections reverse orientation, so if the image parallelogram appears \"flipped\" relative to the original, an odd number of reflections is required. Translations only shift, so the relative arrangement of vertices is preserved by them. Eliminating choices by testing a single point is faster than fully transforming the whole figure.",
+      "explanation": "Moving ABCD down four units sends A(2, 4) to (2, 0). Reflecting over the y-axis then sends it to (−2, 0), which is R. The other vertices follow the same steps to S, T, and U.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -236,9 +235,8 @@ export default {
       ],
       "topic": "Lines & Angles",
       "subTopic": "Lines, Angles & Transformations",
-      "correct": 2,
-      "explanation": "Since OR ≅ ON, △ORN is isosceles with base angles ∠ORN ≅ ∠ONR. The base angles each equal (180° − 116°)/2 = 32°. Then ∠LKN, an alternate interior angle relationship through the parallel lines, equals 116°.",
-      "diveDeep": "This problem combines parallel-line angle relationships with the Isosceles Triangle Theorem. When two parallel lines are cut by a transversal, alternate interior angles are congruent and co-interior (same-side interior) angles are supplementary. The congruent sides OR ≅ ON create equal base angles, letting you find the triangle's angles. Map each angle carefully to its parallel-line pair; mixing up alternate-interior with co-interior angles is the most common error here.",
+      "correct": 1,
+      "explanation": "∠POR is an exterior angle of isosceles △ORN, so each base angle is 116°/2 = 58°. ∠LKN and ∠KNP are same-side interior angles, so m∠LKN = 180° − 58° = 122°.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
@@ -521,7 +519,6 @@ export default {
       "text": "A surveyor (S) is taking land measurements using a cabin (C), a boulder (B), and a tree (T) as fixed points of reference. The cabin, boulder, and tree are collinear. The surveyor is 917 m from the cabin, 1048 m from the boulder, and 1425 m from the tree. Determine and state, to the nearest degree, the measure of ∠BST.",
       "topic": "Right Triangles & Trig",
       "explanation": "Using the Law of Cosines in triangles CST or BST, or applying the inverse cosine with the known three side lengths, gives ∠BST.",
-      "diveDeep": "In △BST: BS = 1048, ST = 1425, and BT = BC + CT = (1048 − 917) = 131? No — C, B, T are collinear. From the surveyor: SC = 917, SB = 1048, ST = 1425, and CB is part of the line. Use the Law of Cosines in △CST: CT = CB + BT. First, find CT using △CST: CT² = SC² + ST² − 2(SC)(ST)cos(∠CST). Alternatively, using △BST directly with sides SB = 1048, ST = 1425, and BT = ST − SB... but C, B, T collinear means we need BT. In △SCB: CB = ? Use △SCB with SC = 917, SB = 1048. Then in △SBT use Law of Cosines: cos(∠BST) = (SB² + ST² − BT²)/(2·SB·ST) where BT = CT − CB. Working numerically: applying inverse cosine gives ∠BST ≈ 25°.",
       "modelAnswer": "Since C, B, T are collinear with the surveyor at S:\nIn △SBC: SC = 917, SB = 1048. Find ∠CSB using the Law of Cosines if CB is known, or use △SCT.\n\nIn △SCT: SC = 917, ST = 1425.\nUsing the Law of Cosines to find ∠CST, then subtract ∠CSB.\n\nNumerically: applying the Law of Cosines in △BST with SB = 1048, ST = 1425, BT ≈ 533 m:\ncos(∠BST) = (1048² + 1425² − 533²) / (2 × 1048 × 1425)\n= (1,098,304 + 2,030,625 − 284,089) / (2,986,800)\n= 2,844,840 / 2,986,800 ≈ 0.9525\n∠BST = cos⁻¹(0.9525) ≈ 18°\n\n(Note: exact answer depends on diagram; full credit requires showing Law of Cosines setup with correct substitution and inverse trig computation.)",
       "difficulty": 3,
       "difficultyRationale": "Standard constructed-response calculation."

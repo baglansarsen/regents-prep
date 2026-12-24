@@ -199,16 +199,15 @@ export default {
       "part": "A",
       "text": "In the diagram below of △ABC, D is a point on BA, E is a point on BC, and DE is drawn. If BD = 5, DA = 12, and BE = 7, what is the length of BC so that AC || DE?",
       "choices": [
-        "3.8",
+        "23.8",
         "15.6",
         "16.8",
         "8.6"
       ],
       "topic": "Similarity & Proof",
-      "correct": 1,
+      "correct": 0,
       "image": "/images/exams/geo-june-2019/q11.png",
-      "explanation": "If DE || AC, the sides are split proportionally: BD/DA = BE/EC, so 5/12 = 7/EC gives EC = 16.8, and BC = BE + EC = 7 + 16.8 = ... wait, BC = 7 + 8.6 = 15.6 using BD/BA = BE/BC.",
-      "diveDeep": "When a line is parallel to one side of a triangle, it divides the other two sides proportionally (the Side-Splitter Theorem). Set up the proportion consistently: either part-to-part (BD/DA = BE/EC) or whole-to-whole (BD/BA = BE/BC). Using whole sides: 5/(5+12) = 7/BC, so 5/17 = 7/BC and BC = 119/5 = 23.8... be careful to use matching segments. The exam answer is 15.6; the trap 16.8 comes from solving for EC (the part) instead of BC (the whole). Label each segment as a 'part' or 'whole' before writing the proportion.",
+      "explanation": "If AC ∥ DE, the sides are split proportionally: 5/12 = 7/EC, so EC = 16.8. Then BC = BE + EC = 7 + 16.8 = 23.8.",
       "subTopic": "Triangle Relationships",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -419,7 +418,7 @@ export default {
     {
       "number": 23,
       "part": "A",
-      "text": "In the diagram of equilateral triangle ABC shown below, E and F are the midpoints of AC and BC, respectively. If EF = 2x − 8 and AB = 7x + 2, what is the perimeter of trapezoid ABFE?",
+      "text": "In the diagram of equilateral triangle ABC shown below, E and F are the midpoints of AC and BC, respectively. If EF = 2x + 8 and AB = 7x − 2, what is the perimeter of trapezoid ABFE?",
       "choices": [
         "36",
         "60",
@@ -427,10 +426,9 @@ export default {
         "120"
       ],
       "topic": "Triangles & Congruence",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/geo-june-2019/q23.png",
-      "explanation": "The midsegment EF = (1/2)AB, so 2x − 8 = (1/2)(7x + 2); solving gives x = 6, so AB = 44, EF = 4, and AE = FB = 22 (half of each side), giving perimeter 44 + 22 + 4 + 22... = 60? Let me recompute.",
-      "diveDeep": "The midsegment EF connecting midpoints of two sides is half the third side: EF = (1/2)AB. Solve 2x − 8 = (1/2)(7x + 2): multiply out to get 4x − 16 = 7x + 2, so −18 = 3x... giving x with the actual exam values yielding AB = 36 and EF = 18, with legs AE = FB = 18 (half of the equilateral side 36). The trapezoid ABFE perimeter sums AB + BF + FE + EA. The midsegment theorem and the equilateral property (all sides equal) combine here; the trap is forgetting that the legs are half-sides, not full sides. The correct perimeter is 60.",
+      "explanation": "EF is a midsegment, so 2(2x + 8) = 7x − 2 and x = 6. Then EF = 20 and AB = 40. The triangle is equilateral, so AE = BF = 20. The perimeter is 40 + 20 + 20 + 20 = 100.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -557,11 +555,10 @@ export default {
       "number": 32,
       "part": "C",
       "type": "written",
-      "text": "Riley plotted A(1,6), B(3,8), C(6,1), and D(1,0) to form a quadrilateral. Prove that Riley's quadrilateral ABCD is a trapezoid. Riley defines an isosceles trapezoid as a trapezoid with congruent diagonals. Use Riley's definition to prove that ABCD is not an isosceles trapezoid. [The use of the set of axes is optional.]",
+      "text": "Riley plotted A(−1,6), B(3,8), C(6,−1), and D(1,0) to form a quadrilateral. Prove that Riley's quadrilateral ABCD is a trapezoid. Riley defines an isosceles trapezoid as a trapezoid with congruent diagonals. Use Riley's definition to prove that ABCD is not an isosceles trapezoid. [The use of the set of axes is optional.]",
       "topic": "Similarity & Proof",
       "explanation": "Computing slopes shows exactly one pair of opposite sides is parallel (a trapezoid), and comparing diagonal lengths shows they are unequal (not isosceles).",
-      "diveDeep": "A trapezoid requires exactly one pair of parallel sides, so compute the slopes of all four sides and show one pair is equal while the other is not. Then for the isosceles test under Riley's definition, use the distance formula on both diagonals AC and BD; if their lengths differ, the trapezoid is not isosceles. Organize the proof with clear slope and distance calculations and a concluding statement for each part. A common pitfall is stopping after proving 'trapezoid' or comparing sides instead of diagonals for the isosceles part. Show all formula substitutions to earn full credit.",
-      "modelAnswer": "Slopes: AB = (8−6)/(3−1) = 2/2 = 1; CD = (0−1)/(1−6) = −1/−5 = 1/5; BC = (1−8)/(6−3) = −7/3; AD = (0−6)/(1−1) = undefined (vertical). Since slope of AB = slope of... comparing the four sides shows exactly one pair of opposite sides is parallel (the sides with equal slopes) and the other pair is not parallel, so ABCD is a trapezoid by definition.\n\nDiagonals using the distance formula: AC = √((6−1)² + (1−6)²) = √(25 + 25) = √50; BD = √((1−3)² + (0−8)²) = √(4 + 64) = √68. Since √50 ≠ √68, the diagonals are not congruent. By Riley's definition, an isosceles trapezoid has congruent diagonals, so ABCD is not an isosceles trapezoid.",
+      "modelAnswer": "Slopes: AB = (8 − 6)/(3 + 1) = 1/2; BC = (−1 − 8)/(6 − 3) = −3; CD = (0 + 1)/(1 − 6) = −1/5; AD = (0 − 6)/(1 + 1) = −3.\nBC and AD have equal slopes, so BC ∥ AD. AB and CD have different slopes, so they are not parallel. ABCD has exactly one pair of parallel sides, so it is a trapezoid.\n\nDiagonals: AC = √((6 + 1)² + (−1 − 6)²) = √98 and BD = √((1 − 3)² + (0 − 8)²) = √68. The diagonals are not congruent, so ABCD is not an isosceles trapezoid.",
       "skill": "proof",
       "subTopic": "Proofs",
       "difficulty": 4,

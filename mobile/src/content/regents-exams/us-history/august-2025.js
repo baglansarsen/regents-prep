@@ -32,7 +32,7 @@ export default {
         "The colonies played an important role in Great Britain’s economy.",
         "The West Indies provided manufactured goods to the thirteen colonies.",
         "Government in the thirteen colonies emphasized fair trade with other nations.",
-        ""
+        "Great Britain promoted colonial economic independence."
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2025/context_1_2.png",
@@ -67,7 +67,7 @@ export default {
         "the signing of the Maryland Toleration Act",
         "the quartering of British troops",
         "the defeat of the British at the Battle of Saratoga",
-        ""
+        "the drafting of the United States Constitution"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2025/context_3_4.png",
@@ -101,7 +101,7 @@ export default {
         "Articles of Confederation",
         "Great Compromise",
         "Three-fifths Compromise",
-        ""
+        "Bill of Rights"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2025/context_5_6.png",
@@ -135,7 +135,7 @@ export default {
         "Indian Removal Act",
         "Kansas-Nebraska Act",
         "Homestead Act",
-        ""
+        "Dawes Act"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2025/context_7_8.png",
@@ -169,7 +169,7 @@ export default {
         "passage of literacy tests and poll taxes",
         "introduction of sharecropping",
         "establishment of the Freedmen’s Bureau",
-        ""
+        "decision of the Supreme Court in Brown v. Board of Education of Topeka"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2025/context_9_10.png",
@@ -254,7 +254,7 @@ export default {
         "establishment of colonies in other regions of the world",
         "repeal of international trade restrictions",
         "return of the United States to its traditional policy of neutrality",
-        ""
+        "creation of an international organization to settle disputes"
       ],
       "correct": 3,
       "image": "/images/exams/us-history/august-2025/context_15_15.png",
@@ -322,7 +322,7 @@ export default {
         "Civil liberties have been limited in times of war.",
         "Freedom of speech is protected by the United States Constitution.",
         "Military participation is a citizen’s obligation.",
-        ""
+        "Neutrality during wartime safeguards United States interests."
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2025/context_18_19.png",
@@ -357,7 +357,7 @@ export default {
         "appeasement",
         "containment",
         "isolationism",
-        ""
+        "neutrality"
       ],
       "correct": 1,
       "image": "/images/exams/us-history/august-2025/context_20_21.png",
@@ -453,7 +453,7 @@ export default {
         "reforming the electoral college",
         "increasing the voting age",
         "expanding mail-in voting",
-        ""
+        "using social media in campaigns"
       ],
       "correct": 0,
       "image": "/images/exams/us-history/august-2025/context_26_27.png",
@@ -470,7 +470,7 @@ export default {
         "Labor unions have consistently demanded more Chinese imports.",
         "China has outsourced many of its technology jobs to America.",
         "Companies in China often have lower production costs.",
-        "Answers to the Short-Essay Questions (29 and 30) and the Civic Literacy Essay Question (37) are to be written in the separate essay booklet. Part II SHORT-ESSAY QUESTIONS (SEQs) These Short-Essay Questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Short-Essay Question set consists of two documents. Some of these documents have been edited for the purposes of these questions. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. SEQ Set 1 (Question 29) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Identify means “to put a name to or to name.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” Types of Relationships: Cause refers to “something that contributes to the occurrence of an event, the rise of an idea, or the bringing about of a development.” Effect refers to “what happens as a consequence (result, impact, outcome) of an event, an idea, or a development.” Similarity tells how “something is alike or the same as something else.” Difference tells how “something is not alike or not the same as something else.” Turning Point is “a major event, idea, or historical development that brings about significant change. It can be local, regional, national, or global.” SEQ Set 1 Directions (Question 29): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 . . . We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.—That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed,— That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government, laying its foundation on such principles and organizing its powers in such form, as to them shall seem most likely to effect their Safety and Happiness. Prudence, indeed, will dictate that Governments long established should not be changed for light and transient [fleeting] causes. . . . But when a long train of abuses and usurpations, pursuing invariably the same Object evinces [demonstrates] a design to reduce them under absolute Despotism, it is their right, it is their duty, to throw off such Government, and to provide new Guards for their future security. . . . Source: Declaration of Independence, July 4, 1776 (adapted) Document 2 We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America. . . . Source: Preamble, United States Constitution, 1787 SEQ Set 1 (Question 29) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding these documents • Identify and explain the relationship between the events and/or ideas found in these documents (Cause and Effect, or Similarity/Difference, or Turning Point) Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • SEQ Set 2 (Question 30) Task: Read and analyze the following documents, applying your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding Documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence In developing your short-essay answer of two or three paragraphs, be sure to keep these explanations in mind: Describe means “to illustrate something in words or tell about it.” Historical Context refers to “the relevant historical circumstances surrounding or connecting the events, ideas, or developments in these documents.” Analyze means “to examine a document and determine its elements and its relationships.” Explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of.” SEQ Set 2 Directions (Question 30): Read and analyze the following documents before writing your short essay in the separate essay booklet. Document 1 Bruce Craven is responding to one of President Franklin D. Roosevelt’s fireside chats. July 25, 1933 Dear Mr. President; . . . The forgotten man has been forgotten, if he was ever really remembered. I happen to be an approved attorney for the Federal Land Bank, and on publication of the information about the new loan legislation, the little man came to see me vainly hoping that at last he had been remembered. He is representative of thousands of farmers in North Carolina, owning maybe 50 acres of land and doing all of his own work, and about to lose his farm under a mortgage. But to get the loan he is obliged to pay $20 in advance for appraisals, and another $10 for a survey, and he no more has that much cash than he has the moon. I have written to everyone from Mr. [Treasury Secretary Henry] Morgenthau on down about this, and no one is interested. The prevailing idea seems to be that if a man is that poor, he should stay poor. Before any of this loan and public works legislation was enacted, I wrote you that you ought to put at least one human being in each supervising body, and by that I meant a man who actually knows there is a “little man” in this nation and that he never has had a fair chance, and that he deserves one. I hope yet that somehow you may remember this forgotten little man, who has no one in high places to befriend him. Respectfully yours, Bruce Craven Trinity, North Carolina Source: Levine and Levine, The People and the President: America’s Conversation with FDR, Beacon Press, 2002 Document 2 Source: C. D. Batchelor, New York Daily News, October 11, 1936 “Yes, You Remembered Me” SEQ Set 2 (Question 30) Task: Based on your reading and analysis of these documents, apply your social studies knowledge and skills to write a short essay of two or three paragraphs in which you: • Describe the historical context surrounding Documents 1 and 2 • Analyze Document 1 and explain how audience, or purpose, or bias, or point of view affects this document’s use as a reliable source of evidence Guidelines: In your short essay, be sure to • Develop all aspects of the task • Incorporate relevant outside information • Part III CIVIC LITERACY ESSAY (Questions 31–37) This Civic Literacy Essay Question is based on the accompanying documents. The question is designed to test your ability to work with historical documents. Some of these documents have been edited for the purpose of this question. As you analyze the documents, take into account the source of each document and any point of view that may be presented in the document. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. Historical Context: Government Regulation of Business Throughout United States history, many constitutional and civic issues have been debated by Americans. These debates have resulted in efforts by individuals, groups, and governments to address these issues. These efforts have achieved varying degrees of success. One of these constitutional and civic issues is the government regulation of business. Task: Read and analyze the documents in . Using information from the documents and your knowledge of United States history, answer the questions that follow each document in . Your answers to the questions will help you write the essay in which you will be asked to • Describe the historical circumstances surrounding this constitutional or civic issue • Explain efforts by individuals, groups, and/or governments to address this constitutional or civic issue • Discuss the extent to which the efforts were successful In developing your answers to Part III, be sure to keep these general definitions in mind: (a) describe means “to illustrate something in words or tell about it” (b) explain means “to make plain or understandable; to give reasons for or causes of; to show the logical development or relationships of” (c) discuss means “to make observations about something using facts, reasoning, and argument; to present in some detail” NAME __________________________________ SCHOOL ________________________________ Civic Literacy Essay Short-Answer Questions (31–36) Directions: Analyze the documents and answer the short-answer questions that follow each document in the space provided. Document 1a Source: Frank Beard, The Judge, July 19, 1884 (adapted) Document 1b . . . In my Message to the present Congress at its first session I discussed at length the question of the regulation of those big corporations commonly doing an interstate business, often with some tendency to monopoly, which are popularly known as trusts. . . . We can do nothing of good in the way of regulating and supervising these corporations until we fix clearly in our minds that we are not attacking the corporations, but endeavoring to do away with any evil in them. We are not hostile to them; we are merely determined that they shall be so handled as to subserve [serve] the public good. We draw the line against misconduct, not against wealth. . . . No more important subject can come before the Congress than this of the regulation of interstate business. . . The power of the Congress to regulate interstate commerce is an absolute and unqualified grant, and without limitations other than those prescribed by the Constitution. The Congress has constitutional authority to make all laws necessary and proper for executing this power, and I am satisfied that this power has not been exhausted by any legislation now on the statute books. It is evident, therefore, that evils restrictive of commercial freedom and entailing restraint upon national commerce fall within the regulative power of the Congress, and that a wise and reasonable law would be a necessary and proper exercise of Congressional authority to the end that such evils should be eradicated. . . . Source: President Theodore Roosevelt, Second Annual Message to Congress, December 2, 1902"
+        "China has a monopoly on the sale of commercial aircraft."
       ],
       "correct": 2,
       "image": "/images/exams/us-history/august-2025/context_28_28.png",

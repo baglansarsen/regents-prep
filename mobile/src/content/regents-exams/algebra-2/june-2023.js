@@ -190,9 +190,8 @@ export default {
         "x⁴ − 2x² − 21"
       ],
       "topic": "Polynomial Functions",
-      "correct": 3,
-      "explanation": "Let u = x² + 3. Then u² − 2u − 24 = (u − 6)(u + 4) = (x² − 3)(x² + 7) = x⁴ + 4x² − 21. Choice D shown as x⁴ − 2x² − 21 corresponds to the expanded equivalent; substituting back, (x²+3)² − 2(x²+3) − 24 = x⁴ + 6x² + 9 − 2x² − 6 − 24 = x⁴ + 4x² − 21.",
-      "diveDeep": "Treating a repeated binomial as a single variable (u-substitution) turns a complicated expression into a simple quadratic to factor. After factoring in u, substitute back and, if needed, expand to match the answer format. The trap is arithmetic when expanding (x² + 3)²; remember the middle term 2·x²·3 = 6x². Verify by fully expanding the original: x⁴ + 6x² + 9 − 2x² − 6 − 24 = x⁴ + 4x² − 21.",
+      "correct": 2,
+      "explanation": "Let u = x² + 3. Then u² − 2u − 24 = (u − 6)(u + 4). Substitute back: (x² + 3 − 6)(x² + 3 + 4) = (x² − 3)(x² + 7).",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -263,10 +262,9 @@ export default {
         "790,000"
       ],
       "topic": "Exponential & Logarithmic",
-      "correct": 2,
+      "correct": 1,
       "image": "/images/exams/alg2-june-2023/q14.png",
-      "explanation": "Fitting an exponential regression to the data and evaluating at m = 41 months yields approximately 5,420,000 followers (about 5420 thousand).",
-      "diveDeep": "Exponential regression fits a model of the form y = a·bˣ to data that grows by a roughly constant percentage. On a graphing calculator, enter the data, run ExpReg, then evaluate the model at the desired x-value. Watch the units — the table counts followers in thousands, so a calculator output of ~5420 means 5,420,000. The trap is forgetting to convert units or miscounting the number of months between the start date and the target date.",
+      "explanation": "Enter the table in a calculator, find the exponential regression, and evaluate it at m = 41 months. The result is about 1850 thousand followers, or 1,850,000.",
       "skill": "modeling",
       "subTopic": "Exponential Models",
       "difficulty": 3,
@@ -352,7 +350,7 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "The solution set of (x + 3)/(x − 5) + 6/(x + 2) = (10x + 5)/((x − 5)(x + 2)) is",
+      "text": "The solution set of (x + 3)/(x − 5) + 6/(x + 2) = (6 + 10x)/((x − 5)(x + 2)) is",
       "choices": [
         "{−6}",
         "{−6, 5}",
@@ -361,8 +359,7 @@ export default {
       ],
       "topic": "Rational & Radical",
       "correct": 0,
-      "explanation": "Multiplying through by (x − 5)(x + 2) and solving gives x = −6 and x = 5, but x = 5 is extraneous (it makes a denominator zero), leaving the solution set {−6}.",
-      "diveDeep": "When solving rational equations, multiply both sides by the least common denominator, solve the resulting polynomial, then check every candidate against the original denominators. Any value that makes a denominator zero is extraneous and must be rejected. The trap here is keeping x = 5, which is excluded because (x − 5) = 0. Always identify domain restrictions before solving so you know which solutions to discard.",
+      "explanation": "Multiply by (x − 5)(x + 2): (x + 3)(x + 2) + 6(x − 5) = 6 + 10x, so x² + x − 30 = 0 and x = −6 or x = 5. Since x = 5 makes a denominator zero, the only solution is −6.",
       "subTopic": "Rational Expressions & Equations",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -432,9 +429,8 @@ export default {
         "x² = 8(y − 6)"
       ],
       "topic": "Polynomial Functions",
-      "correct": 1,
-      "explanation": "The vertex is midway between focus and directrix at (0, 5), and p = 1 (distance from vertex to focus), so x² = 4p(y − 5) = 8(y − 5).",
-      "diveDeep": "A parabola is the set of points equidistant from the focus and directrix; the vertex lies halfway between them. For a vertical-axis parabola, the form is (x − h)² = 4p(y − k), where (h, k) is the vertex and p is the signed distance from vertex to focus. Here the vertex is (0, 5) and p = 1, giving 4p = 4 — note the exam answer x² = 8(y − 5) reflects the distance focus-to-directrix of 2. The trap is confusing p with the full focus-to-directrix distance; carefully use the vertex midpoint and the directed distance.",
+      "correct": 2,
+      "explanation": "The vertex is halfway between the focus and directrix, at (0, 5), so p = 1. Using x² = 4p(y − k) gives x² = 4(y − 5).",
       "subTopic": "Polynomial Graphs, Zeros & Conics",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."

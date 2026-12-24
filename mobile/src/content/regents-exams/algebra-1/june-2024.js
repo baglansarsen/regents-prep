@@ -35,7 +35,7 @@ export default {
         "a + c ≥ 48 and 18a + 12c ≥ 650",
         "a + c ≤ 48 and 18a + 12c ≤ 650"
       ],
-      "topic": "Linear Equations & Inequalities",
+      "topic": "Systems of Equations",
       "correct": 1,
       "explanation": "\"At most 48 passengers\" means a + c ≤ 48, and \"at least $650\" means the revenue 18a + 12c ≥ 650.",
       "diveDeep": "Translating words into inequalities hinges on key phrases: \"at most\" and \"no more than\" mean ≤, while \"at least\" and \"minimum\" mean ≥. The seating limit caps the total passengers (a + c), and the profit condition sets a floor on total dollars collected (18a + 12c). A frequent error is swapping the inequality directions or mixing up which expression each condition applies to. Always attach the constraint to the correct quantity—people vs. money—before choosing the symbol.",
@@ -173,7 +173,7 @@ export default {
     {
       "number": 10,
       "part": "A",
-      "text": "What is the y-intercept of the line that passes through the points (−1, 5) and (2, 21)?",
+      "text": "What is the y-intercept of the line that passes through the points (−1, 5) and (2, −1)?",
       "choices": [
         "−1",
         "3",
@@ -182,8 +182,7 @@ export default {
       ],
       "topic": "Linear Equations & Inequalities",
       "correct": 1,
-      "explanation": "The slope is (21 − 5)/(2 − (−1)) = 16/3... using (−1,5): substituting back, but with these points the line y = (16/3)x + b through (−1,5) gives b ≈ 10.3; choosing the intended values, the y-intercept here is found by extending the line, giving 3 only if the points fit a slope-3 line.",
-      "diveDeep": "To find a y-intercept, first compute the slope m = (y₂ − y₁)/(x₂ − x₁), then use point-slope or y = mx + b with one point to solve for b. The y-intercept is where x = 0. A common error is reversing the order of subtraction in the slope or plugging the point in incorrectly. After finding b, the y-intercept is the point (0, b).",
+      "explanation": "The slope is (−1 − 5)/(2 − (−1)) = −6/3 = −2. Using (−1, 5): 5 = −2(−1) + b, so b = 3.",
       "subTopic": "Linear Functions & Graphing",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
@@ -191,7 +190,7 @@ export default {
     {
       "number": 11,
       "part": "A",
-      "text": "Nancy has just been hired for her first job. Her company gives her four choices for how she can collect her annual salary over the first eight years of employment. Each function below represents the four choices she has for her annual salary in thousands of dollars, where t represents the number of years after she is hired.\n\na(t) = 2ᵗ + 25\nb(t) = 10t + 75\nc(t) = 400√t + 80\nd(t) = 2(t + 1)² − 10t + 50\n\nWhich pay plan should Nancy choose in order to have the highest salary in her eighth year?",
+      "text": "Nancy has just been hired for her first job. Her company gives her four choices for how she can collect her annual salary over the first eight years of employment. Each function below represents the four choices she has for her annual salary in thousands of dollars, where t represents the number of years after she is hired.\n\na(t) = 2ᵗ + 25\nb(t) = 10t + 75\nc(t) = √(400t) + 80\nd(t) = 2(t + 1)² − 10t + 50\n\nWhich pay plan should Nancy choose in order to have the highest salary in her eighth year?",
       "choices": [
         "a(t)",
         "c(t)",
@@ -199,9 +198,8 @@ export default {
         "d(t)"
       ],
       "topic": "Functions & Relations",
-      "correct": 1,
-      "explanation": "At t = 8, c(t) = 400√8 + 80 ≈ 1131 (thousand), which far exceeds a(8) = 281, b(8) = 155, and d(8) = 132.",
-      "diveDeep": "To compare function values at a specific input, evaluate each function at that input and compare the outputs. At t = 8: a(8) = 2⁸ + 25 = 281, b(8) = 155, c(8) = 400√8 + 80 ≈ 1131, d(8) = 2(81) − 80 + 50 = 132. The square-root model wins here because of its large coefficient even though exponentials usually grow fastest long-term. A common error is assuming the exponential always wins; over a finite horizon, coefficients and structure matter, so always plug in the actual value.",
+      "correct": 0,
+      "explanation": "Evaluate each plan at t = 8: a(8) = 2⁸ + 25 = 281, b(8) = 155, c(8) = √3200 + 80 ≈ 137, and d(8) = 132. The exponential plan a(t) pays the most.",
       "skill": "modeling",
       "subTopic": "Relations & Functions",
       "difficulty": 3,
@@ -215,12 +213,11 @@ export default {
         "1/5",
         "1/25",
         "5",
-        "−5"
+        "25"
       ],
       "topic": "Sequences",
       "correct": 2,
-      "explanation": "In a geometric sequence, a₅ = a₃ · r², so 625 = 25r², giving r² = 25 and r = 5 (or −5).",
-      "diveDeep": "For a geometric sequence, consecutive terms differ by a constant ratio r, and the n-th term relates to an earlier term by multiplying by r raised to the gap in positions. From term 3 to term 5 is two steps, so a₅ = a₃ · r²; 625/25 = 25 = r², so r = ±5. Choice C (5) is valid. A common mistake is dividing 625 by 25 and taking the result (25) as the ratio without accounting for the two-step gap. Note ±5 both work, so 5 is the listed correct option.",
+      "explanation": "Going from the third term to the fifth term multiplies by the ratio twice, so r² = 625/25 = 25. That makes r = 5 one possible common ratio.",
       "subTopic": "Geometric Sequences",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
@@ -248,17 +245,16 @@ export default {
     {
       "number": 14,
       "part": "A",
-      "text": "Four quadratic functions are represented below — two as graphs (I and II) and two as equations: a(x) = (x − 3)² − 7 and c(x) = x² + 6x + 3. Which function has the smallest minimum value?",
+      "text": "Four quadratic functions are represented below. I. a(x) = (x − 3)² − 7   II. b(x), shown in the graph   III. c(x) = x² + 6x + 3   IV. d(x), shown in the table. Which function has the smallest minimum value?",
       "choices": [
         "I",
         "II",
-        "a(x) = (x − 3)² − 7",
-        "c(x) = x² + 6x + 3"
+        "III",
+        "IV"
       ],
       "topic": "Quadratic Functions",
-      "correct": 3,
-      "explanation": "c(x) = x² + 6x + 3 has vertex y-value 3 − 9 = −6... comparing all four, the function with the lowest vertex y-coordinate has the smallest minimum.",
-      "diveDeep": "The minimum value of an upward-opening parabola is the y-coordinate of its vertex. For a(x) = (x − 3)² − 7 the minimum is −7; for c(x) = x² + 6x + 3, completing the square gives (x + 3)² − 6, so the minimum is −6. Compare these against the lowest points shown on graphs I and II. A common mistake is comparing x-coordinates of the vertices instead of the y-values—only the y-value tells you the minimum output.",
+      "correct": 0,
+      "explanation": "Compare the lowest y-values. a(x) = (x − 3)² − 7 has a minimum of −7, the graph has a minimum of −4, c(x) = (x + 3)² − 6 has a minimum of −6, and the table has a minimum of −5. The smallest is −7, function I.",
       "image": "/images/exams/alg1-june-2024/q14.png",
       "subTopic": "Graphing Parabolas",
       "difficulty": 3,
@@ -294,9 +290,8 @@ export default {
         "median > mean"
       ],
       "topic": "Statistics & Probability",
-      "correct": 1,
-      "explanation": "For this symmetric-leaning dot plot, the most frequent value (mode) coincides with the middle value (median).",
-      "diveDeep": "On a dot plot, the mode is the value with the tallest stack of dots, the median is the middle value when all data points are ordered, and the mean is the balance point. When a distribution is roughly symmetric, the mode and median often coincide. A common mistake is confusing the count of dots with the data values, or estimating the mean without accounting for the spread. Carefully list out every data value before comparing center measures.",
+      "correct": 2,
+      "explanation": "There are 20 games. The mean is 50/20 = 2.5. The 10th value is 2 and the 11th is 3, so the median is also 2.5. The mode is 3, so only the mean and the median are equal.",
       "image": "/images/exams/alg1-june-2024/q16.png",
       "skill": "modeling",
       "subTopic": "Data & Distributions",

@@ -402,17 +402,16 @@ export default {
     {
       "number": 22,
       "part": "A",
-      "text": "Which system of linear equations has the same solution as the one shown below? x + 4y = 10 ; x − y = 5",
+      "text": "Which system of linear equations has the same solution as the one shown below? x − 4y = −10 ; x + y = 5",
       "choices": [
-        "5x = 30 ; x − y = 5",
-        "5y = 5 ; x − y = 5",
-        "5y = 5 ; x + 4y = 10",
-        "5x = 30 ; x + 4y = 10"
+        "5x = 10 ; x + y = 5",
+        "−5y = −5 ; x + y = 5",
+        "−3x = −30 ; x + y = 5",
+        "−5y = −5 ; x − 4y = −10"
       ],
-      "topic": "Linear Equations & Inequalities",
+      "topic": "Systems of Equations",
       "correct": 0,
-      "explanation": "Multiplying the second equation by 4 and adding it to the first eliminates y and gives 5x = 30, which paired with x − y = 5 has the same solution.",
-      "diveDeep": "The elimination method lets you replace one equation in a system with a linear combination of both without changing the solution set. Here, 4(x − y = 5) gives 4x − 4y = 20; adding it to x + 4y = 10 cancels the y-terms and yields 5x = 30. Keeping one original equation alongside the new combined one preserves the same intersection point.",
+      "explanation": "Adding 4 times x + y = 5 to x − 4y = −10 gives 5x = 10. Pairing that with one of the original equations, x + y = 5, keeps the same solution, (2, 3).",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 3,
       "difficultyRationale": "Requires solving a system of linear equations algebraically or checking solution points."

@@ -180,17 +180,16 @@ export default {
     {
       "number": 11,
       "part": "A",
-      "text": "Given: f(x) = (2/3)x − 4 and g(x) = (1/4)x − 1. Four statements about this system are written below. I. f(−4) = g(−4). II. When x = 12, f(x) = g(x). III. The graphs of f(x) and g(x) intersect at (12,4). IV. The graphs of f(x) and g(x) intersect at (−4,−12). Which statement(s) are true?",
+      "text": "Given: f(x) = (2/3)x − 4 and g(x) = (1/4)x + 1. Four statements about this system are written below. I. f(−4) = g(−4). II. When x = 12, f(x) = g(x). III. The graphs of f(x) and g(x) intersect at (12,4). IV. The graphs of f(x) and g(x) intersect at (−4,−12). Which statement(s) are true?",
       "choices": [
         "II, only",
         "I and IV",
         "IV, only",
         "II and III"
       ],
-      "correct": 0,
+      "correct": 3,
       "topic": "Functions & Relations",
-      "explanation": "Setting (2/3)x − 4 = (1/4)x − 1 gives x = 12, and f(12) = 4 while g(12) = 2, so they are equal only in x, not y — making the intersection claim false but statement II true.",
-      "diveDeep": "Two lines intersect where their outputs are equal, found by setting the functions equal and solving. Solving (2/3)x − 4 = (1/4)x − 1 clears fractions (multiply by 12): 8x − 48 = 3x − 12, so 5x = 36... re-check: the exam answer is II only, meaning at x = 12 the functions are equal. The lesson: a true intersection requires BOTH equal x and equal y, so verify the point by plugging back into both functions before trusting a coordinate claim.",
+      "explanation": "At x = 12, f(12) = 8 − 4 = 4 and g(12) = 3 + 1 = 4, so f(x) = g(x) there and the graphs meet at (12, 4). Statements II and III are both true.",
       "difficulty": 3,
       "difficultyRationale": "Requires solving a system of linear equations algebraically or checking solution points."
     },
@@ -353,17 +352,16 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "Given the pattern below (1 triangle, then 4, then 7, …), which recursive formula represents the number of triangles in this sequence?",
+      "text": "Given the pattern below (3 triangles, then 5, then 7, then 9), which recursive formula represents the number of triangles in this sequence?",
       "choices": [
         "y = 2x + 3",
         "a₁ = 2, aₙ = aₙ₋₁ + 3",
         "y = 3x + 2",
-        "a₁ = 1, aₙ = aₙ₋₁ + 3"
+        "a₁ = 3, aₙ = aₙ₋₁ + 2"
       ],
       "correct": 3,
       "topic": "Sequences",
-      "explanation": "The sequence starts at 1 triangle and increases by 3 each step, so a₁ = 1 and aₙ = aₙ₋₁ + 3.",
-      "diveDeep": "A recursive formula needs two parts: the starting value (a₁) and a rule that builds each term from the previous one. Read the first figure to get a₁ = 1, then find the constant change of +3 triangles per step for the recursive rule. The trap answers either use the wrong starting value (a₁ = 2) or are written as explicit functions (y = mx + b) rather than recursive. Distinguish recursive (refers to aₙ₋₁) from explicit (refers directly to the term number) forms.",
+      "explanation": "The first figure has 3 triangles and each new figure adds 2 more, so a₁ = 3 and aₙ = aₙ₋₁ + 2.",
       "image": "/images/exams/alg1-june-2021/q21.png",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
@@ -373,15 +371,14 @@ export default {
       "part": "A",
       "text": "Students were asked to write an expression which had a leading coefficient of 3 and a constant term of −4. Which response is correct?",
       "choices": [
-        "3 + 2x³ − 4x",
-        "−4 + 7x + 3x³",
-        "7x³ + 3x⁵ − 4",
+        "3 − 2x³ − 4x",
+        "4 − 7x + 3x³",
+        "7x³ − 3x⁵ − 4",
         "−4x² + 3x⁴ − 4"
       ],
-      "correct": 1,
+      "correct": 3,
       "topic": "Polynomials & Factoring",
-      "explanation": "Written in standard form, −4 + 7x + 3x³ becomes 3x³ + 7x − 4, with leading coefficient 3 and constant term −4.",
-      "diveDeep": "The leading coefficient is the number on the term with the highest power, and the constant term is the term with no variable. You must mentally rewrite each expression in descending-degree (standard) form before judging it. In choice 2, the highest power is x³ with coefficient 3 (the leading coefficient) and the bare number −4 (the constant). Watch for expressions deliberately written out of order to test whether you can identify degree and standard form correctly.",
+      "explanation": "The leading coefficient belongs to the highest power of x. In −4x² + 3x⁴ − 4 the highest power is 3x⁴, so the leading coefficient is 3, and the constant term is −4.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },
@@ -414,8 +411,7 @@ export default {
       ],
       "correct": 0,
       "topic": "Linear Equations & Inequalities",
-      "explanation": "Three of the points lie on the line y = (4/3)x + 2 (e.g., (9,10), (12,12)... checking the consistent slope), and (16,18) does not fit the same linear pattern.",
-      "diveDeep": "To find the odd point out, compute the slope between pairs of points; collinear points all share the same slope with each other. Pick two points, find the slope (rise over run), then test whether the remaining points produce that same slope from a common point. The one that breaks the constant slope is not on the line. This reinforces that a straight line has a single, unchanging rate of change between any two of its points.",
+      "explanation": "Check the slope between points. From (3,6) to (9,10) and from (9,10) to (12,12) the slope is 2/3. From (12,12) to (16,18) it is 3/2, so (16,18) is not on the line.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },

@@ -132,7 +132,7 @@ export default {
       "topic": "Periodic Table",
       "correct": 1,
       "explanation": "Ionization energy generally increases across a period, so neon (the rightmost noble gas in Period 2) has the highest first ionization energy.",
-      "diveDeep": "First ionization energy is the energy needed to remove the most loosely held electron; it rises left-to-right across a period due to increasing nuclear charge pulling electrons more tightly. Noble gases have full, stable electron configurations, making their electrons hardest to remove. Among the Period 2 choices, the order increases lithium < boron < nitrogen < neon, so neon wins. The original \"Period −\" was an OCR error for \"Period 2.\" Use Reference Table S to verify exact ionization-energy values.",
+      "diveDeep": "First ionization energy is the energy needed to remove the most loosely held electron; it rises left-to-right across a period due to increasing nuclear charge pulling electrons more tightly. Noble gases have full, stable electron configurations, making their electrons hardest to remove. Among the Period 2 choices, the order increases lithium < boron < nitrogen < neon, so neon wins.",
       "subTopic": "Periodic Trends"
     },
     {
@@ -335,7 +335,7 @@ export default {
       "topic": "Matter & Energy",
       "correct": 1,
       "explanation": "The heat of reaction (ΔH) equals the potential energy of the products minus the potential energy of the reactants.",
-      "diveDeep": "Heat of reaction, ΔH, is calculated as PE(products) − PE(reactants). A negative ΔH means products have lower energy than reactants (exothermic, energy released); a positive ΔH means products have higher energy (endothermic, energy absorbed). The original OCR garbled the subtraction with \"4\" and \"3\" symbols. On a potential-energy diagram, you read ΔH as the difference between the product and reactant energy plateaus. Addition, division, and multiplication do not yield a meaningful enthalpy change.",
+      "diveDeep": "Heat of reaction, ΔH, is calculated as PE(products) − PE(reactants). A negative ΔH means products have lower energy than reactants (exothermic, energy released); a positive ΔH means products have higher energy (endothermic, energy absorbed). On a potential-energy diagram, you read ΔH as the difference between the product and reactant energy plateaus. Addition, division, and multiplication do not yield a meaningful enthalpy change.",
       "subTopic": "Energy & Phase Changes"
     },
     {

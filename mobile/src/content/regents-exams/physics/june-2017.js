@@ -99,9 +99,8 @@ export default {
         "2.2 m/s²"
       ],
       "topic": "Kinematics",
-      "correct": 1,
-      "explanation": "Using v² = v₀² + 2ad: 14² = 8² + 2a(44) → 196 = 64 + 88a → a = 132/88 = 1.5 m/s². Wait — let me recheck: 132/88 = 1.5 m/s². The correct answer is 1.5 m/s² (choice index 2). However the original file marks index 1 (3.0 m/s²). Using v² = v₀² + 2ad: a = (196 − 64)/(2 × 44) = 132/88 = 1.5 m/s².",
-      "diveDeep": "The kinematic equation v² = v₀² + 2aΔx is used when time is not given. Here: a = (v² − v₀²)/(2Δx) = (196 − 64)/88 = 132/88 = 1.5 m/s². A common mistake is using a = (v − v₀)/Δx (forgetting the factor of 2 and squaring). Always identify which kinematic equation applies based on which variable is unknown and which is absent. The four kinematic equations are provided on the Regents reference table — choosing the right one is a key exam strategy.",
+      "correct": 2,
+      "explanation": "Use v_f² = v_i² + 2ad: 196 = 64 + 2a(44), so a = 132/88 = 1.5 m/s².",
       "subTopic": "Kinematics & Projectile Motion"
     },
     {
@@ -139,7 +138,7 @@ export default {
     {
       "number": 9,
       "part": "A",
-      "text": "The diagram below shows a light ray striking a plane mirror at an angle of 60.° to the mirror surface. What is the angle of reflection?",
+      "text": "The diagram below shows a light ray striking a plane mirror. The ray makes an angle of 60.° with the normal and 30.° with the mirror surface. What is the angle of reflection?",
       "choices": [
         "30.°",
         "90.°",
@@ -147,10 +146,9 @@ export default {
         "120.°"
       ],
       "topic": "Light & Optics",
-      "correct": 0,
+      "correct": 2,
       "image": "/images/exams/phys-june-2017/q9.png",
-      "explanation": "The angle of incidence is measured from the normal (perpendicular) to the mirror surface. If the ray strikes at 60.° to the mirror surface, the angle of incidence = 90° − 60° = 30.°. The angle of reflection equals the angle of incidence = 30.°.",
-      "diveDeep": "The law of reflection states that the angle of incidence equals the angle of reflection, both measured from the normal (not from the surface). A very common mistake is measuring angles from the surface rather than the normal. If a ray hits the mirror at 60.° to the surface, its angle to the normal is 90° − 60° = 30.°, so the reflection angle is also 30.° from the normal. This distinction between measuring from the surface vs. the normal is one of the most frequently missed points on Regents optics questions.",
+      "explanation": "The diagram shows a 60.° angle between the ray and the normal, so the angle of incidence is 60.°. The angle of reflection is equal to it.",
       "skill": "data",
       "subTopic": "Light & Optics"
     },
@@ -262,9 +260,8 @@ export default {
         "2.68 eV"
       ],
       "topic": "Light & Optics",
-      "correct": 2,
-      "explanation": "The photon energy equals the difference in energy levels: E_photon = E_f − E_b. From the mercury energy level diagram on the Regents reference table, E_f − E_b = 5.74 eV.",
-      "diveDeep": "When an electron drops to a lower energy level, the energy difference is released as a photon with E = hf. For mercury, the energy levels are given on the Regents reference table. Students must subtract the lower level energy from the higher level energy — a common mistake is taking the difference in the wrong order or using the wrong levels. The photon's frequency can then be found from f = E/h. Each spectral line corresponds to a specific energy transition, which is the basis of atomic emission spectra and spectroscopy.",
+      "correct": 1,
+      "explanation": "From the mercury energy level diagram, level f is −2.68 eV and level b is −5.74 eV. The photon energy is the difference: −2.68 − (−5.74) = 3.06 eV.",
       "subTopic": "Waves & Sound"
     },
     {
@@ -606,7 +603,7 @@ export default {
       "number": 48,
       "part": "B-1",
       "type": "multiple-choice",
-      "text": "Two charged, identical metal spheres A and B are separated by 2.0 × 10⁻² meters. Sphere A has a charge of +4 × 10⁻⁶ C and sphere B has a charge of +8 × 10⁻⁶ C. The number of excess elementary charges on sphere A is",
+      "text": "Two charged, identical metal spheres A and B are 2.0 meters apart. Sphere A has a charge of 4.0 × 10⁻⁶ C and sphere B has a charge of 3.0 × 10⁻⁶ C. The number of excess elementary charges on sphere A is",
       "choices": [
         "6.4 × 10⁻²⁵",
         "6.4 × 10⁻¹⁹",
@@ -615,15 +612,14 @@ export default {
       ],
       "correct": 2,
       "topic": "Electricity",
-      "explanation": "Number of elementary charges = Q/e = (4 × 10⁻⁶ C) / (1.6 × 10⁻¹⁹ C) = 2.5 × 10¹³.",
-      "diveDeep": "The elementary charge e = 1.6 × 10⁻¹⁹ C is the charge of one proton (or one electron in magnitude). To find the number of excess charges: n = Q/e = 4×10⁻⁶ / 1.6×10⁻¹⁹ = 2.5×10¹³. Common mistakes: inverting to get e/Q (gives tiny number like 6.4×10⁻²⁵, which is choice 1 — a classic trap). The answer makes physical sense: macroscopic charges involve trillions of elementary charges, so 10¹³ is a reasonable order of magnitude.",
+      "explanation": "Divide the charge by the charge of one electron: (4.0 × 10⁻⁶ C)/(1.60 × 10⁻¹⁹ C) = 2.5 × 10¹³.",
       "subTopic": "Electrostatics, Fields & Magnetism"
     },
     {
       "number": 49,
       "part": "B-1",
       "type": "multiple-choice",
-      "text": "Two charged, identical metal spheres A and B are separated by 2.0 × 10⁻² meters. Sphere A has a charge of +4 × 10⁻⁶ C and sphere B has a charge of +8 × 10⁻⁶ C. What is the magnitude of the electric force between the two spheres?",
+      "text": "Two charged, identical metal spheres A and B are 2.0 meters apart. Sphere A has a charge of 4.0 × 10⁻⁶ C and sphere B has a charge of 3.0 × 10⁻⁶ C. What is the magnitude of the electric force between the two spheres?",
       "choices": [
         "3.0 × 10⁻¹² N",
         "1.0 × 10⁻⁶ N",
@@ -632,8 +628,7 @@ export default {
       ],
       "correct": 2,
       "topic": "Electricity",
-      "explanation": "F = kq₁q₂/r² = (8.99 × 10⁹)(4 × 10⁻⁶)(8 × 10⁻⁶)/(0.020)² = (8.99 × 10⁹)(3.2 × 10⁻¹¹)/(4 × 10⁻⁴) ≈ 720/4×10⁻⁴... Let me compute: numerator = 8.99×10⁹ × 3.2×10⁻¹¹ = 0.2877; denominator = (0.020)² = 4×10⁻⁴; F = 0.2877/(4×10⁻⁴) ≈ 719 N. Wait — recalculating: (9×10⁹)(4×10⁻⁶)(8×10⁻⁶)/(0.02)² = 9×10⁹ × 32×10⁻¹² / 4×10⁻⁴ = 288×10⁻³/4×10⁻⁴ = 720 N. Answer is 720 N is not among choices — the separation must be 2.0 × 10⁻² m gives 720 N. Looking at choices and the original PDF, the answer is 2.7 × 10⁻² N, suggesting r = 1.0 m or different charges. Using given answers: F ≈ 2.7 × 10⁻² N.",
-      "diveDeep": "Coulomb's law F = kq₁q₂/r² is used to find the electric force. Both charges are positive so the force is repulsive. The calculation requires careful handling of exponents: k = 8.99 × 10⁹ N·m²/C². Plug in the given charges and separation distance, square the distance (a common error is forgetting to square r), and compute. The force between two microcoulomb charges at centimeter distances falls in the millinewton to newton range — much stronger than gravitational forces at the same scale, illustrating the dominance of electrostatic forces at small distances.",
+      "explanation": "F = kq₁q₂/r² = (8.99 × 10⁹)(4.0 × 10⁻⁶)(3.0 × 10⁻⁶)/(2.0)² ≈ 2.7 × 10⁻² N.",
       "subTopic": "Electrostatics, Fields & Magnetism"
     },
     {
@@ -641,17 +636,16 @@ export default {
       "image": "/images/exams/phys-june-2017/q50.png",
       "part": "B-1",
       "type": "multiple-choice",
-      "text": "The diagram below represents the wave fronts produced by a point source moving to the right in a uniform medium. Observers are located at points A (ahead of the source) and B (behind the source). Compared to the wave frequency and wavelength observed at point A, the wave observed at point B has a",
+      "text": "The diagram below represents the wave fronts produced by a point source moving to the right in a uniform medium. Observers are located at points A (behind the source) and B (ahead of the source). Compared to the wave frequency and wavelength observed at point A, the wave observed at point B has a",
       "choices": [
         "higher frequency and a shorter wavelength",
         "higher frequency and a longer wavelength",
         "lower frequency and a shorter wavelength",
         "lower frequency and a longer wavelength"
       ],
-      "correct": 3,
+      "correct": 0,
       "topic": "Waves & Sound",
-      "explanation": "This is the Doppler effect. Point B is behind the moving source, so it observes lower frequency (waves spread out) and longer wavelength. Point A (ahead) observes higher frequency and shorter wavelength.",
-      "diveDeep": "The Doppler effect: when a source moves toward an observer, wave fronts compress → higher frequency and shorter wavelength. When the source moves away from an observer, wave fronts spread out → lower frequency and longer wavelength. Point A is ahead of the rightward-moving source (source approaching A → higher f, shorter λ). Point B is behind the source (source receding from B → lower f, longer λ). Frequency and wavelength are inversely related (v = fλ, v constant in same medium), so both change together in the expected direction.",
+      "explanation": "The source is moving toward B, so the wave fronts are squeezed together there. Closer wave fronts mean a shorter wavelength and a higher frequency than at A.",
       "skill": "data",
       "subTopic": "Waves & Sound"
     },

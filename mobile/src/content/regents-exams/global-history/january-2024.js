@@ -147,7 +147,7 @@ export default {
         "retreat of the Nationalists to Taiwan",
         "invasion of Manchuria",
         "outbreak of the Opium War",
-        ""
+        "start of the Sino-Japanese War"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2024/context_8_9.png",
@@ -182,7 +182,7 @@ export default {
         "It had access to important waterways and bodies of water.",
         "It was carved from the Russian Federation.",
         "It lacked natural resources and warm water ports.",
-        ""
+        "It controlled the entire coast of the Mediterranean Sea."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2024/context_10_11.png",
@@ -217,7 +217,7 @@ export default {
         "to promote the goals of the British government",
         "to improve his status as a British soldier",
         "to suggest ways to recruit soldiers",
-        ""
+        "to explain his act of civil disobedience against the war"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2024/context_12_13.png",
@@ -252,7 +252,7 @@ export default {
         "new patterns of urbanization",
         "opposition to modernization",
         "the spread of nationalist movements",
-        ""
+        "the end of the Cold War"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2024/context_14_15.png",
@@ -288,7 +288,7 @@ export default {
         "British imperialism",
         "environmental issues in Ghana",
         "involvement in international groups",
-        ""
+        "national pride in a largely illiterate population"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2024/context_16_17.png",
@@ -374,7 +374,7 @@ export default {
         "China is not participating in the global trade market at this time.",
         "China has attempted to prevent democratic ideas from entering the country.",
         "China viewed democracy as an attractive import.",
-        ""
+        "China was looking for excuses to strengthen the wall."
       ],
       "correct": 1,
       "image": "/images/exams/global-history/january-2024/context_22_22.png",
@@ -391,7 +391,7 @@ export default {
         "supporting laissez-faire policies",
         "justifying protective tariffs",
         "organizing protests against labor abuses",
-        ""
+        "arguing for fewer environmental restrictions"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/january-2024/context_23_23.png",
@@ -440,7 +440,7 @@ export default {
         "No one shall be held in slavery or servitude.",
         "No one shall be subjected to arbitrary arrest, detention, or exile.",
         "No one shall be forced to belong to an association.",
-        ""
+        "No one shall be arbitrarily deprived of his property."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/january-2024/context_26_26.png",
@@ -475,7 +475,7 @@ export default {
         "WTO – World Trade Organization",
         "OAU – Organization of African Unity",
         "NATO – North Atlantic Treaty Organization",
-        "OPEC – NAME __________________________________ SCHOOL ________________________________ Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) CRQ Set 1"
+        "OPEC – Organization of the Petroleum Exporting Countries"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/january-2024/context_27_28.png",

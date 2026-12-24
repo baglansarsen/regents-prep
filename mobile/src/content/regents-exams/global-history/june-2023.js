@@ -14,7 +14,7 @@ export default {
         "explaining how the Asante king reformed his government",
         "recounting strategies used by officers in the Asante military",
         "discussing a variety of childhood experiences within the Asante kingdom",
-        ""
+        "justifying economic policies implemented under Asante leadership"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2023/context_1_1.png",
@@ -120,7 +120,7 @@ export default {
         "A majority of the Irish people converted to Protestant Christianity.",
         "Ireland became the most agriculturally diversified country in Europe.",
         "Government intervention no longer took place in Ireland.",
-        ""
+        "Approximately one million people emigrated from Ireland."
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2023/context_6_7.png",
@@ -154,7 +154,7 @@ export default {
         "socialism",
         "imperialism",
         "isolationism",
-        ""
+        "pacifism"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2023/context_8_9.png",
@@ -207,7 +207,7 @@ export default {
         "Nationalism only occurs in western European countries.",
         "Nationalism has not been found to lead to military conflicts.",
         "Nationalism is both a unifying and a dividing force.",
-        ""
+        "Nationalism has played a limited role in the political makeup of European countries."
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2023/context_10_12.png",
@@ -259,7 +259,7 @@ export default {
         "Mandela’s Rivonia Trial Speech",
         "Germany’s Nuremberg Laws",
         "Mao’s Little Red Book",
-        ""
+        "France’s Law of Suspects"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2023/context_13_15.png",
@@ -294,7 +294,7 @@ export default {
         "multinationalism",
         "capitalism",
         "humanitarianism",
-        ""
+        "totalitarianism"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2023/q17.png",
@@ -312,7 +312,7 @@ export default {
         "disarmament",
         "blitzkrieg",
         "Holodomor",
-        ""
+        "containment"
       ],
       "correct": 1,
       "image": "/images/exams/global-history/june-2023/context_18_18.png",
@@ -329,13 +329,12 @@ export default {
         "end of World War I",
         "rise of fascism",
         "Holocaust",
-        ""
+        "Cold War"
       ],
       "correct": 3,
       "image": "/images/exams/global-history/june-2023/context_19_19.png",
       "context": "Base your answer to question 19 on the cartoon below and on your knowledge of social studies.\\\\nSource: David Low, The Evening Standard, 1946 (adapted)",
-      "explanation": "The 1946 cartoon depicts the Nuremberg Trials, where surviving political and military leaders of Nazi Germany were prosecuted for war crimes, crimes against peace, and crimes against humanity.",
-      "diveDeep": "The Nuremberg Trials established the precedent that individuals, including government officials, can be held criminally responsible for state-sponsored atrocities such as the Holocaust. Wrong choices are incorrect because the cartoon dates to 1946, shows the fall of fascism, and depicts the legal trials prosecuting the perpetrators rather than the Holocaust itself. Regents questions on the aftermath of WWII frequently focus on the Nuremberg Trials as a landmark event in international law. The key takeaway is that the international community established trials to hold individuals accountable for gross violations of human rights.",
+      "explanation": "David Low’s 1946 cartoon shows barbed-wire fences separating the British, American, and Soviet zones of occupied Germany. That growing divide between the former allies was the start of the Cold War.",
       "topic": "Images & Political Cartoons"
     },
     {
@@ -346,7 +345,7 @@ export default {
         "imperialist",
         "militarist",
         "nationalist",
-        ""
+        "communist"
       ],
       "correct": 2,
       "image": "/images/exams/global-history/june-2023/context_20_20.png",
@@ -417,7 +416,7 @@ export default {
         "provided universal suffrage",
         "required complete separation of the races",
         "allowed only a single political party",
-        ""
+        "nationalized all the major industries"
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2023/context_23_24.png",
@@ -452,7 +451,7 @@ export default {
         "Repressive governments will have more difficulty maintaining power.",
         "Liberal democracies will see increased political participation.",
         "Isolated societies will easily adopt more democratic practices.",
-        ""
+        "Technologically advanced societies will actively encourage political corruption."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2023/context_25_26.png",
@@ -487,7 +486,7 @@ export default {
         "He transformed global agricultural production.",
         "He was able to decrease the surplus population in areas of famine.",
         "He targeted poverty by providing food donations to the less fortunate.",
-        "Write your answers to questions 29–34b in the spaces provided. Use a pen with black or dark-blue ink to answer these questions. Part II SHORT-ANSWER CONSTRUCTED RESPONSE QUESTIONS (CRQ) These questions are based on the accompanying documents and are designed to test your ability to work with historical documents. Each Constructed Response Question (CRQ) Set is made up of 2 documents. Some of these documents have been edited for the purposes of this question. Keep in mind that the language and images used in a document may reflect the historical context of the time in which it was created. In developing your answers to Part II, be sure to keep these explanations in mind: Identify—means to put a name to or to name. Explain—means to make plain or understandable; to give reasons for or causes of; to show the logical development or relationship of something. Short-Answer CRQ Set 1 Structure • Question 29 uses Document 1 (Context) • Question 30 uses Document 2 (Source) • Question 31 uses Documents 1 and 2 (Relationship between documents) Short-Answer CRQ Set 2 Structure • Question 32 uses Document 1 (Context) • Question 33 uses Document 2 (Source) • Questions 34a and 34b use Documents 1 and 2 (Relationship between documents) NAME __________________________________ SCHOOL ________________________________ CRQ Set 1"
+        "He ended famines by moving the production of grains to the Philippines."
       ],
       "correct": 0,
       "image": "/images/exams/global-history/june-2023/context_27_28.png",

@@ -50,15 +50,14 @@ export default {
       "part": "A",
       "text": "In the diagram, △CDE is the image of △CAB after a dilation centered at C with ratio DE/AB. Which statement is always true?",
       "choices": [
+        "sin A = CE/CD",
         "sin A = DE/CD",
-        "sin A = DE/CE",
-        "cos A = DE/CD",
+        "cos A = CD/CE",
         "cos A = DE/CE"
       ],
       "topic": "Similarity & Proof",
       "correct": 0,
-      "explanation": "In right triangle CAB, sin A = opposite/hypotenuse = CB/CA, and since △CDE ~ △CAB, sin A = DE/CD by the corresponding ratio.",
-      "diveDeep": "When two triangles are similar, corresponding trigonometric ratios are equal. In this dilation, △CAB ~ △CDE with correspondence A↔D, B↔E. The sine of angle A equals the ratio of the side opposite A to the hypotenuse in the similar triangle: sin A = DE/CD. This problem tests whether students understand that trig ratios depend only on angle measure, not on the size of the triangle. This is the foundation of why trig works for any size right triangle.",
+      "explanation": "△CDE ~ △CAB with right angles at E and B, so ∠A ≅ ∠D. In right triangle CDE, sin D = opposite/hypotenuse = CE/CD, so sin A = CE/CD.",
       "subTopic": "Similarity",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multi-step geometric or coordinate calculation."
@@ -168,9 +167,8 @@ export default {
         "∠1 ≅ ∠3 and ∠3 ≅ ∠4"
       ],
       "topic": "Angles & Lines",
-      "correct": 2,
-      "explanation": "∠4 ≅ ∠7 means alternate interior angles between lines k and ℓ cut by transversal n are equal, proving k ∥ ℓ, and along with the other pair of parallel sides proves ABCD is a parallelogram.",
-      "diveDeep": "A parallelogram requires both pairs of opposite sides to be parallel. Alternate interior angles being congruent proves two lines are parallel. ∠4 and ∠7 are alternate interior angles formed by the transversal n cutting lines k and ℓ, so their congruence proves k ∥ ℓ. Combined with m ∥ n (if established), ABCD is a parallelogram. Analyze each choice by identifying which lines and which angle relationship each refers to. Choices A and C alone may only prove one pair of parallel sides.",
+      "correct": 1,
+      "explanation": "∠2 ≅ ∠5 makes lines k and ℓ parallel, and ∠5 ≅ ∠7 makes lines m and n parallel. Two pairs of parallel sides make ABCD a parallelogram.",
       "skill": "proof",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
@@ -243,9 +241,8 @@ export default {
         "12"
       ],
       "topic": "Similarity & Proof",
-      "correct": 2,
-      "explanation": "EF² = EH × EG (geometric mean leg theorem): 15² = EH × EG. Also FH² = EH × HG: 81 = EH × HG. With EF = 15 and FH = 9, EH = EF² / (something)… Using EH = EF²/EG and the altitude theorem: FH² = EH · HG, work through to find EH = 225/EG and then solve. Alternatively, EH = EF²/EG: 9² = EH · (EG − EH). From EF² = EH · EG: EH = 225/EG. Then 81 = (225/EG)(EG − 225/EG) → 81EG² = 225EG − 225² → solve to get EG = 25.",
-      "diveDeep": "In a right triangle with altitude to the hypotenuse: each leg is the geometric mean of the hypotenuse and the adjacent segment (EF² = EH · EG), and the altitude is the geometric mean of the two hypotenuse segments (FH² = EH · HG). From EF² = EH · EG: 225 = EH · EG, so EH = 225/EG. From FH² = EH · HG = EH(EG − EH): substitute EH = 225/EG to get 81 = (225/EG)(EG − 225/EG), leading to EG = 25. These geometric mean relationships come directly from the three similar triangles created by the altitude.",
+      "correct": 1,
+      "explanation": "EH = √(15² − 9²) = 12. A leg is the geometric mean of the hypotenuse and the part next to it: EF² = EH · EG, so 225 = 12 · EG and EG = 18.75.",
       "subTopic": "Triangle Relationships",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -279,9 +276,8 @@ export default {
         "equiangular"
       ],
       "topic": "Angles & Lines",
-      "correct": 2,
-      "explanation": "An exterior angle of a triangle is supplementary to its adjacent interior angle. If the exterior angle is acute (< 90°), the adjacent interior angle is obtuse (> 90°), making the triangle obtuse.",
-      "diveDeep": "Exterior angle + adjacent interior angle = 180°. If exterior angle < 90°, then interior angle > 90°, which makes the triangle obtuse (contains an angle greater than 90°). This reasoning should be quick on a multiple-choice exam. A right triangle has one 90° interior angle, meaning its exterior angle would be exactly 90°. An acute triangle has all interior angles less than 90°, meaning all exterior angles exceed 90°. So an acute exterior angle uniquely identifies an obtuse triangle.",
+      "correct": 1,
+      "explanation": "An exterior angle and the interior angle next to it add to 180°. If the exterior angle is less than 90°, the interior angle is more than 90°, so the triangle is obtuse.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -310,16 +306,15 @@ export default {
       "part": "A",
       "text": "A tree grows vertically on a hillside. The angle between the tree trunk and the hillside is 100°. The distance from the base of the tree to the bottom of the hill along the slope is 140 feet. What is the vertical drop, x, to the base of the hill, to the nearest foot?",
       "choices": [
-        "138",
+        "24",
         "70",
-        "130",
-        "107"
+        "25",
+        "138"
       ],
       "topic": "Trigonometry",
       "correct": 0,
       "image": "/images/exams/geo-june-2022/q17.png",
-      "explanation": "The angle between the vertical tree and the slope is 100°, so the angle inside the triangle between the slope side (140 ft) and the vertical drop x is 180° − 100° = 80°. Using sin: the angle at the bottom of the hill is 90° − something, work through Law of Sines or direct trig. sin(80°) = x/140 → x = 140 sin(80°) ≈ 138 ft.",
-      "diveDeep": "When a vertical tree stands on a hillside, the angle between tree and hillside is not 90°. Drawing the right angle vertically from the base gives a triangle with angles summing to 180°. The key is identifying the correct angle: since the tree is vertical and the slope is at some angle, the angle inside the triangle at the tree base is 180° − 100° = 80°. Using sin(80°) = opposite/hypotenuse = x/140 gives x ≈ 137.9 ≈ 138 ft. Always draw a labeled diagram for these applied trigonometry problems.",
+      "explanation": "The tree is vertical, so the slope of the hill makes a 100° − 90° = 10° angle with the horizontal. Then sin 10° = x/140, so x = 140 · sin 10° ≈ 24 feet.",
       "subTopic": "Right Triangle Trig",
       "difficulty": 2,
       "difficultyRationale": "Basic right triangle trigonometry application."
@@ -392,8 +387,7 @@ export default {
       ],
       "topic": "Angles & Lines",
       "correct": 0,
-      "explanation": "In isosceles triangle EBF (EB = FB), ∠E = ∠F = 62°, so ∠EBF = 180° − 124° = 56°. Using the angle relationships with parallelogram and the given perpendicular, ∠FHB = 180° − 51° − 56° + adjustments = 79°.",
-      "diveDeep": "This multi-step angle problem requires tracking several angle relationships: isosceles triangle (EB = FB gives ∠E = ∠F = 62°), so ∠EBF = 56°. In parallelogram ABCD, opposite angles are equal and consecutive angles are supplementary. Use the exterior angle theorem and linear pairs to find ∠FHB. Multi-step geometry problems require setting up intermediate steps clearly — label each angle found before moving to the next. Work methodically: isosceles triangle first, then parallelogram properties, then the perpendicular.",
+      "explanation": "EB ≅ FB, so m∠BFE = 62° and m∠EBF = 56°. EF ⊥ FH, so m∠BFH = 90° − 62° = 28°. AB ∥ DC, so m∠EBC = 180° − 51° = 129°, and m∠FBH = 129° − 56° = 73°. In triangle FBH, m∠FHB = 180° − 28° − 73° = 79°.",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -401,17 +395,16 @@ export default {
     {
       "number": 22,
       "part": "A",
-      "text": "Point P divides the directed line segment from A(4, 1) to B(−6, 4) in the ratio 2:3. What are the coordinates of point P?",
+      "text": "Point P divides the directed line segment from point A(−4, −1) to point B(6, 4) in the ratio 2:3. The coordinates of point P are",
       "choices": [
-        "(1, 1)",
+        "(−1, 1)",
         "(0, 1)",
-        "(0, 2)",
+        "(1, 0)",
         "(2, 2)"
       ],
       "topic": "Coordinate Geometry",
       "correct": 1,
-      "explanation": "P = A + (2/5)(B − A): x = 4 + (2/5)(−6 − 4) = 4 + (2/5)(−10) = 4 − 4 = 0; y = 1 + (2/5)(4 − 1) = 1 + (6/5) = 1 + 1.2 = 2.2... Rechecking: y = 1 + (2/5)(3) = 1 + 6/5 ≈ 2.2. Closest answer: (0, 2).",
-      "diveDeep": "The directed line segment partition formula: P = (x₁ + (m/(m+n))(x₂ − x₁), y₁ + (m/(m+n))(y₂ − y₁)) where ratio is m:n. With A(4,1), B(−6,4), ratio 2:3: x = 4 + (2/5)(−10) = 0; y = 1 + (2/5)(3) = 1 + 1.2 = 2.2. The exact answer (0, 13/5) rounds to (0, 2). Note that \"directed\" segment means you always go from the first to the second point — do not average them. A common mistake is using n/(m+n) instead of m/(m+n) for the first point.",
+      "explanation": "Point P is 2/5 of the way from A to B. x = −4 + (2/5)(10) = 0 and y = −1 + (2/5)(5) = 1, so P is (0, 1).",
       "subTopic": "Coordinate Proofs",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multi-step geometric or coordinate calculation."

@@ -25,17 +25,16 @@ export default {
     {
       "number": 2,
       "part": "A",
-      "text": "A car accelerates uniformly from rest to 25.0 meters per second over a distance of 200. meters. The time required for the car to travel the 200. meters is",
+      "text": "A car, initially moving at 20.0 meters per second, travels 200. meters while accelerating uniformly to a speed of 30.0 meters per second. The time required for the car to travel the 200. meters is",
       "choices": [
         "6.67 s",
-        "16.0 s",
         "8.00 s",
+        "10.0 s",
         "20.0 s"
       ],
       "topic": "Kinematics",
       "correct": 1,
-      "explanation": "Average speed = (v₀ + v)/2 = (0 + 25.0)/2 = 12.5 m/s. t = Δx / v_avg = 200. / 12.5 = 16.0 s.",
-      "diveDeep": "With uniform acceleration from rest to 25.0 m/s over 200 m, the average speed = 12.5 m/s. Time = distance / average speed = 200/12.5 = 16.0 s. Alternatively, from Q1, a ≈ 1.56 m/s², so t = v/a = 25.0/1.5625 = 16.0 s. Choice A (6.67 s) = 200/30 or similar error. Choice C (8.00 s) = 200/25 (using final speed, not average speed). A common mistake is using d = v × t without halving the average speed. For uniform acceleration from rest, average speed = v_final/2.",
+      "explanation": "Average speed = (20.0 + 30.0)/2 = 25.0 m/s. Time = distance ÷ average speed = 200. m ÷ 25.0 m/s = 8.00 s.",
       "subTopic": "Kinematics & Projectile Motion"
     },
     {
@@ -174,7 +173,7 @@ export default {
       "choices": [
         "10. N",
         "120 N",
-        "80. N",
+        "20. N",
         "160 N"
       ],
       "topic": "Forces & Newton",
@@ -253,15 +252,14 @@ export default {
       "part": "A",
       "text": "In a diagram, a force acts to the right on a proton P in an electric field. The electric field at the position of the proton is directed toward point",
       "choices": [
-        "A (upward)",
-        "C (downward)",
-        "B (to the right)",
-        "D (to the left)"
+        "A",
+        "B",
+        "C",
+        "D"
       ],
       "topic": "Electricity",
       "correct": 2,
-      "explanation": "The electric field direction is defined as the direction of force on a positive charge. Since the proton (positive) experiences a force to the right, the electric field points to the right (toward point B).",
-      "diveDeep": "By definition, electric field E points in the direction of force on a positive test charge. A proton has positive charge, so the force on it (to the right) is in the same direction as the field. If the charge were an electron (negative), the force and field would be in opposite directions. This question tests the fundamental definition E = F/q for positive charges. A common mistake is reversing the relationship for negative charges and applying that incorrectly to a proton. Always: field direction = force direction for positive charges.",
+      "explanation": "The electric field points in the direction of the force on a positive charge. The proton is positive and is pushed to the right, so the field points right, toward C.",
       "subTopic": "Electrostatics, Fields & Magnetism"
     },
     {
@@ -333,7 +331,7 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "A pendulum has mass M released from rest at point A and allowed to swing through point B (the lowest point) to point C (the same height as A). The heights of A and C above B are each 0.4 meters. [Neglect friction.] Compared to the kinetic energy of mass M at point B, the kinetic energy of mass M at point C is",
+      "text": "Mass M is released from rest at point A and allowed to swing through point B to point C. Point B is 0.4 meter below point A, and point C is 0.4 meter below point B. [Neglect friction.] Compared to the kinetic energy of mass M at point B, the kinetic energy of mass M at point C is",
       "choices": [
         "half as great",
         "the same",
@@ -341,10 +339,9 @@ export default {
         "four times greater"
       ],
       "topic": "Energy & Work",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/phys-june-2025/q21.png",
-      "explanation": "Points A and C are at the same height (0.4 m above B). By conservation of energy, M has zero KE at A and C, and maximum KE at B. The KE at C equals KE at A = 0. But wait — the question compares KE at C to KE at B, and since C is at the same height as A (where KE = 0), KE at C = 0. The question compares KE at C to KE at B (which is the maximum). However, if the question asks whether KE at C equals KE at B when both are at the same height… C is the same height as A, so KE at C = KE at A = 0. The answer \"the same\" refers to points A and C having the same KE (both zero). Re-reading: comparing KE at B to KE at C — since C is at the same height as A and A had zero KE, KE at C is also zero. The Regents answer is \"the same\" for energy conservation between two equal-height points.",
-      "diveDeep": "Conservation of mechanical energy (no friction): KE + PE = constant. At A (height = 0.4 m, at rest): KE = 0, PE = mgh = 0.4mg. At B (height = 0, maximum speed): all energy is KE = 0.4mg. At C (same height as A = 0.4 m): PE = 0.4mg again, so KE = 0. Points A and C have the same energy distribution: zero KE, maximum PE. The question actually compares KE at B (maximum) to KE at C (zero) — they are NOT the same. \"The same\" here must mean comparing A and C, both at zero KE. The pendulum demonstrates perfect energy conversion between KE and PE in a frictionless system.",
+      "explanation": "Without friction, the kinetic energy equals the potential energy lost. From A to B the mass drops 0.4 m, and from A to C it drops 0.8 m. Twice the drop gives twice the kinetic energy.",
       "subTopic": "Energy & Conservation"
     },
     {
@@ -614,10 +611,9 @@ export default {
         "C",
         "D"
       ],
-      "correct": 2,
+      "correct": 3,
       "topic": "Waves & Light",
-      "explanation": "The reflected ray obeys the law of reflection: angle of incidence = angle of reflection, measured from the normal, on the same side of the boundary as the incident ray.",
-      "diveDeep": "Law of reflection: θ_incidence = θ_reflection, both measured from the normal at the point of incidence, and both on the same side of the boundary (the air side). The reflected ray stays in the incident medium (air) and makes the same angle with the normal as the incoming ray. The refracted ray crosses into the glass at a different angle (Snell's law). Path C is the reflection path: symmetric to the incident ray about the normal, on the air side. A common mistake is confusing reflected and refracted rays, or measuring angles from the surface instead of from the normal. Always draw the normal first when analyzing reflection/refraction.",
+      "explanation": "The angle of reflection equals the angle of incidence, both measured from the normal, and the ray stays in the air. D is the path on the other side of the normal that makes the same angle as the incident ray.",
       "skill": "data",
       "subTopic": "Light & Optics"
     },

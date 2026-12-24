@@ -331,7 +331,7 @@ export default {
     },
     {
       number: 24, image: '/images/exams/le-august-2017/q24.png', part: 'A',
-      text: 'A diagram represents the net movement of a specific kind of molecule across a living cell membrane from side A (high concentration) to side B (low concentration). The movement of molecules from side A to side B is an example of the process of',
+      text: 'The diagram below represents the results of the net movement of a specific kind of molecule across a living cell membrane. The movement of molecules from side A to side B is an example of the process of',
       choices: [
         'active transport',
         'chromatography',
@@ -339,9 +339,8 @@ export default {
         'diffusion',
       ],
       topic: 'Cell Biology',
-      correct: 3,
-      explanation: 'Movement of molecules from an area of high concentration to low concentration across a membrane, without the use of energy, is diffusion. Active transport would require energy and move against the concentration gradient.',
-      diveDeep: 'Diffusion is driven by the random kinetic motion of molecules: they naturally spread from regions of higher concentration to lower concentration until equilibrium is reached. When this occurs across a semipermeable membrane, it is called passive transport. Specific types include simple diffusion (small, non-polar molecules) and facilitated diffusion (larger or polar molecules aided by channel or carrier proteins, but still moving down their gradient). Active transport uses ATP to move molecules against their concentration gradient — for example, the sodium–potassium pump maintains the resting potential of neurons.',
+      correct: 0,
+      explanation: 'The diagram shows only a few molecules on side A and many on side B, and the arrow points from A to B. Moving from low to high concentration takes energy, so this is active transport.',
     },
     {
       number: 25, part: 'A',

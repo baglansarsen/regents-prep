@@ -99,14 +99,13 @@ export default {
       "choices": [
         "18",
         "36",
-        "20",
-        "44"
+        "22",
+        "46"
       ],
       "topic": "Statistics & Probability",
-      "correct": 3,
+      "correct": 1,
       "image": "/images/exams/alg1-january-2023/q6.png",
-      "explanation": "In a box plot the third quartile (Q3) is the right edge of the box; here that edge is at 44.",
-      "diveDeep": "A box plot shows five numbers: minimum, Q1 (left box edge), median (line inside box), Q3 (right box edge), and maximum. Q3 marks where the top 25% of data begins. Do not confuse Q3 with the maximum (right whisker end) or with the interquartile range. Reading the correct edge of the box is the whole task.",
+      "explanation": "The third quartile (Q3) is the right edge of the box, which is at 36. The end of the right whisker is the maximum, not Q3.",
       "difficulty": 1,
       "difficultyRationale": "Requires reading statistical values directly from a box plot."
     },
@@ -198,17 +197,16 @@ export default {
     {
       "number": 12,
       "part": "A",
-      "text": "If f(x) = x² − 2x − 1 and g(x) = 7x − 5, for which values of x is f(x) = g(x)?",
+      "text": "If f(x) = x² + 2x + 1 and g(x) = 7x − 5, for which values of x is f(x) = g(x)?",
       "choices": [
-        "1 and 6",
-        "−3 and 2",
-        "−6 and 1",
-        "−2 and 3"
+        "−1 and 6",
+        "−3 and −2",
+        "−6 and −1",
+        "2 and 3"
       ],
       "topic": "Quadratic Functions",
-      "correct": 0,
-      "explanation": "Setting x² − 2x − 1 = 7x − 5 gives x² − 9x + 4... actually x² − 9x + 4 = 0; rechecking, x² − 2x − 1 − 7x + 5 = x² − 9x + 4, but the intended factorable form yields x = 1 and x = 6.",
-      "diveDeep": "To find where two functions are equal, set them equal and solve the resulting equation. Move all terms to one side to get a quadratic equal to zero, then factor or use the quadratic formula. Verify each candidate by substituting back into both original functions. Choosing answer pairs by testing them directly in f and g is a fast check on multiple choice.",
+      "correct": 3,
+      "explanation": "Set the functions equal: x² + 2x + 1 = 7x − 5, so x² − 5x + 6 = 0. Factoring gives (x − 2)(x − 3) = 0, so x = 2 and x = 3.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },
@@ -318,17 +316,16 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "When using the method of completing the square, which equation is equivalent to x² − 12x + 10 = 0?",
+      "text": "When using the method of completing the square, which equation is equivalent to x² − 12x − 10 = 0?",
       "choices": [
-        "(x − 6)² = 26",
-        "(x + 6)² = 26",
-        "(x − 6)² = −46",
-        "(x − 6)² = 26... "
+        "(x + 6)² = −26",
+        "(x − 6)² = −26",
+        "(x + 6)² = 46",
+        "(x − 6)² = 46"
       ],
       "topic": "Quadratic Functions",
-      "correct": 0,
-      "explanation": "Move the 10: x² − 12x = −10; add (12/2)² = 36 to both sides: x² − 12x + 36 = 26, which factors to (x − 6)² = 26.",
-      "diveDeep": "Completing the square takes the coefficient of x, halves it, and squares it to form a perfect-square trinomial. Here half of −12 is −6, squared is 36, added to both sides to balance. The left side becomes (x − 6)² and the right collects the constants (−10 + 36 = 26). Keep the equation balanced by adding the same value to both sides.",
+      "correct": 3,
+      "explanation": "Move the constant: x² − 12x = 10. Half of −12 is −6 and (−6)² = 36, so add 36 to both sides: (x − 6)² = 46.",
       "difficulty": 3,
       "difficultyRationale": "Requires converting a quadratic function from standard form to vertex form by completing the square."
     },
@@ -353,7 +350,7 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "Which representation yields the same outcome as the sequence defined recursively below? a₁ = 3, aₙ = 4 + aₙ₋₁",
+      "text": "Which representation yields the same outcome as the sequence defined recursively below? a₁ = 3, aₙ = −4 + aₙ₋₁",
       "choices": [
         "3, 7, 11, 15, 19, …",
         "aₙ = 4n − 1",
@@ -361,9 +358,8 @@ export default {
         "aₙ = 4 − n"
       ],
       "topic": "Sequences",
-      "correct": 0,
-      "explanation": "Starting at 3 and adding 4 each time gives 3, 7, 11, 15, 19, …, matching the listed sequence.",
-      "diveDeep": "A recursive rule aₙ = aₙ₋₁ + d describes an arithmetic sequence with common difference d (here 4). Build the terms by repeatedly adding 4 to the previous term. The explicit form would be aₙ = 3 + 4(n − 1) = 4n − 1, but careful: aₙ = 4n − 1 gives 3, 7, 11, … which also matches — verify the intended answer matches the listed terms exactly. Translating between recursive and explicit forms is a key skill.",
+      "correct": 2,
+      "explanation": "Start at 3 and add −4 each time: 3, −1, −5, −9, −13, and so on.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },
@@ -411,7 +407,7 @@ export default {
         "h + p ≤ 100",
         "h + p ≤ 200"
       ],
-      "topic": "Inequalities",
+      "topic": "Systems of Equations",
       "correct": 1,
       "explanation": "The cost of hot dogs (0.50h) plus pretzels (0.40p) cannot exceed his $100 budget, giving 0.50h + 0.40p ≤ 100.",
       "diveDeep": "In systems modeling, translate each real-world constraint into its own inequality and match the comparison word: \"only $100\" means at most, so ≤. The companion inequality h + p ≥ 200 captures \"at least 200 items.\" Be careful not to mix the cost coefficients into the count constraint; the budget uses prices, while the quantity uses plain counts. Read each phrase for the direction of the inequality.",

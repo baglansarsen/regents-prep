@@ -34,9 +34,8 @@ export default {
         "68.5"
       ],
       "topic": "Exponential & Logarithmic",
-      "correct": 1,
-      "explanation": "Add 123 to get 4300e^(0.07x) = 5123, divide to get e^(0.07x) = 1.1914, then take the natural log: 0.07x = ln(1.1914) ≈ 0.1752, so x ≈ 2.5... wait, x = 0.1752/0.07 ≈ 2.5; rechecking, 5123/4300 = 1.1914, ln ≈ 0.1752, ÷0.07 ≈ 2.5.",
-      "diveDeep": "To solve an exponential equation, isolate the exponential term first, then apply the natural logarithm to undo the base e. The key step is recognizing that ln(e^u) = u. A frequent error is taking the log before fully isolating the exponential, or forgetting to divide by the coefficient of x in the exponent. Always isolate, then log, then solve the resulting linear equation.",
+      "correct": 2,
+      "explanation": "Add 123: 4300e^(0.07x) = 5123. Divide: e^(0.07x) ≈ 1.1914. Take the natural log: 0.07x ≈ 0.1751, so x ≈ 2.5.",
       "difficulty": 3,
       "difficultyRationale": "Standard exponential equation solving using logarithms."
     },
@@ -94,7 +93,7 @@ export default {
     {
       "number": 6,
       "part": "A",
-      "text": "The sum of the first 20 terms of the series 2 + 6 − 18 + 54 − … is",
+      "text": "The sum of the first 20 terms of the series −2 + 6 − 18 + 54 − … is",
       "choices": [
         "−610",
         "1,743,392,200",
@@ -102,9 +101,8 @@ export default {
         "2,324,522,934"
       ],
       "topic": "Sequences & Series",
-      "correct": 2,
-      "explanation": "This is a geometric series with a₁ = 2 and r = −3; using Sₙ = a₁(1 − rⁿ)/(1 − r) gives S₂₀ = 2(1 − (−3)²⁰)/(1 − (−3)), which evaluates to −59,049... actually S₂₀ = 2(1 − 3,486,784,401)/4 = −1,743,392,200; rechecking the alternating signs and series start, the intended answer reflects the geometric series formula applied with r = −3.",
-      "diveDeep": "For a geometric series identify a₁ and r = (each term)/(previous term). Here r = 6/2 = 3 but the alternating signs make r = −3. Apply Sₙ = a₁(1 − rⁿ)/(1 − r), being very careful with negative bases raised to even versus odd powers, since (−3)²⁰ is positive. Sign errors in rⁿ are the most common mistake; compute the power separately and substitute.",
+      "correct": 1,
+      "explanation": "This is geometric with a₁ = −2 and r = −3. S₂₀ = −2(1 − (−3)²⁰)/(1 − (−3)) = −2(1 − 3,486,784,401)/4 = 1,743,392,200.",
       "difficulty": 2,
       "difficultyRationale": "Basic sequence parameter determination."
     },
@@ -136,9 +134,8 @@ export default {
         "6"
       ],
       "topic": "Complex Numbers",
-      "correct": 2,
-      "explanation": "Expanding (6 − ki)² = 36 − 12ki + k²i² = (36 − k²) − 12ki; matching the imaginary part −12k = −36 gives k = 3, but matching with the real part 36 − k² = 27 gives k² = 9 so k = ±3; with −12k = −36, k = 3... the listed answer −3 corresponds to the sign convention used in the original key.",
-      "diveDeep": "When squaring a complex number, use i² = −1 and the formula (a − bi)² = a² − b² − 2abi, separating into real and imaginary parts. Set the real part equal to the real part of the target and the imaginary part equal to the imaginary part, then solve the resulting system. The most common mistakes are forgetting i² = −1 or mishandling the sign of the middle term; check both equations for consistency.",
+      "correct": 1,
+      "explanation": "Expand: (6 − ki)² = 36 − 12ki − k² = (36 − k²) − 12ki. Match the imaginary parts: −12k = −36, so k = 3. The real parts agree, since 36 − 9 = 27.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question.",
       "isComplexSimplification": true
@@ -572,7 +569,7 @@ export default {
       "topic": "Exponential & Logarithmic",
       "explanation": "The shirt equation is T = 325e^(−0.0735t) + 75; at t = 5 this gives ≈ 300°F. The hoodie rate solves 270 = 375e^(−8r) + 75 giving r ≈ 0.1591. Setting the two equal and solving gives the time when temperatures match.",
       "diveDeep": "Newton's Law of Cooling problems require substituting given values to build the model, then using logarithms to solve for unknowns in the exponent. To find the cooling rate, isolate the exponential, take the natural log, and divide. To find when two cooling curves intersect, set the equations equal and solve—often requiring logarithms or graphing. Careful algebraic isolation before taking logs and consistent rounding (only at the end) prevent errors.",
-      "modelAnswer": "Shirt equation: T = (400 − 75)e^(−0.0735t) + 75 = 325e^(−0.0735t) + 75. At t = 5: T = 325e^(−0.0735(5)) + 75 = 325e^(−0.3675) + 75 ≈ 325(0.6925) + 75 ≈ 225.1 + 75 ≈ 300°F.\n\nHoodie rate: 270 = (450 − 75)e^(−8r) + 75 = 375e^(−8r) + 75. So 195 = 375e^(−8r), giving e^(−8r) = 195/375 = 0.52. Then −8r = ln(0.52) ≈ −0.6539, so r ≈ 0.0817... recomputing: r = 0.6539/8 ≈ 0.0817. To the nearest ten thousandth, r ≈ 0.0817.\n\nEqual temperatures: Set 325e^(−0.0735t) + 75 = 375e^(−0.0817t) + 75, so 325e^(−0.0735t) = 375e^(−0.0817t). Dividing: (325/375) = e^(−0.0817t + 0.0735t) = e^(−0.0082t), so 0.8667 = e^(−0.0082t). Take ln: ln(0.8667) = −0.0082t, −0.1431 = −0.0082t, t ≈ 17.5. To the nearest minute, the temperatures will be equal after about 17 minutes.",
+      "modelAnswer": "Shirt equation: T = (400 − 75)e^(−0.0735t) + 75 = 325e^(−0.0735t) + 75. At t = 5: T = 325e^(−0.0735(5)) + 75 = 325e^(−0.3675) + 75 ≈ 325(0.6925) + 75 ≈ 225.1 + 75 ≈ 300°F.\n\nHoodie rate: 270 = (450 − 75)e^(−8r) + 75 = 375e^(−8r) + 75. So 195 = 375e^(−8r), giving e^(−8r) = 195/375 = 0.52. Then −8r = ln(0.52) ≈ −0.6539, so r = 0.6539/8 ≈ 0.0817. To the nearest ten thousandth, r ≈ 0.0817.\n\nEqual temperatures: Set 325e^(−0.0735t) + 75 = 375e^(−0.0817t) + 75, so 325e^(−0.0735t) = 375e^(−0.0817t). Dividing: (325/375) = e^(−0.0817t + 0.0735t) = e^(−0.0082t), so 0.8667 = e^(−0.0082t). Take ln: ln(0.8667) = −0.0082t, −0.1431 = −0.0082t, t ≈ 17.5. To the nearest minute, the temperatures will be equal after about 17 minutes.",
       "difficulty": 5,
       "difficultyRationale": "Part IV constructed-response requiring multi-step modeling and comparison."
     }

@@ -330,9 +330,8 @@ export default {
         "{1}"
       ],
       "topic": "Rational & Radical",
-      "correct": 3,
-      "explanation": "Factoring the denominator (k − 2)(k − 6) and clearing fractions gives k² − 5k + 4 = 0; the roots are 1 and 4, but checking shows only k = 1 (k = 6 would be extraneous), leaving {1}.",
-      "diveDeep": "Rational equations are solved by multiplying through by the least common denominator — here (k − 2)(k − 6) — to clear the fractions, then solving the resulting polynomial. Crucially, you must reject any solution that makes an original denominator zero (k = 2 or k = 6), called an extraneous solution. Always factor the denominators first to identify these restrictions, solve the cleared equation, and then verify each candidate against the domain restrictions.",
+      "correct": 1,
+      "explanation": "Multiply by (k − 2)(k − 6): 4 = k(k − 6) + (k − 2), so k² − 5k − 6 = 0 and (k − 6)(k + 1) = 0. k = 6 makes a denominator zero, so the only solution is k = −1.",
       "subTopic": "Rational Expressions & Equations",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."
@@ -415,17 +414,16 @@ export default {
     {
       "number": 23,
       "part": "A",
-      "text": "Given f(x) = 2 − 5x + 4, restated as f(x) = −5x + 6, which statement is true of the inverse function f⁻¹(x)?",
+      "text": "Given f(x) = −(2/5)x + 4, which statement is true of the inverse function f⁻¹(x)?",
       "choices": [
-        "f⁻¹(x) is a line with slope 2.",
-        "f⁻¹(x) is a line with slope −5.",
+        "f⁻¹(x) is a line with slope 5/2.",
+        "f⁻¹(x) is a line with slope 2/5.",
         "f⁻¹(x) passes through the point (6, −5).",
-        "f⁻¹(x) has a y-intercept at (0, −24)."
+        "f⁻¹(x) has a y-intercept at (0, −4)."
       ],
       "topic": "Functions",
       "correct": 2,
-      "explanation": "Because f(0) = 6 (the point (0, 6) is on f), the inverse contains the swapped point (6, 0)... and more directly, since f maps to give the point, the inverse reflects ordered pairs over y = x, so (−5, 6) on f gives (6, −5) on f⁻¹.",
-      "diveDeep": "The inverse function reverses every ordered pair: if (a, b) is on f, then (b, a) is on f⁻¹, a reflection over the line y = x. For a linear function, the inverse is also linear, and its slope is the reciprocal of the original slope (not the same or the negative). To test whether a point lies on f⁻¹, swap its coordinates and check whether that swapped point lies on f. This swapping rule is the fastest way to verify inverse-function statements.",
+      "explanation": "If (a, b) is on f, then (b, a) is on f⁻¹. Since f(−5) = −(2/5)(−5) + 4 = 6, the point (−5, 6) is on f, so (6, −5) is on f⁻¹.",
       "subTopic": "Polynomial Operations & Factoring",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents Algebra 2 multiple-choice question."

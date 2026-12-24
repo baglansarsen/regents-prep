@@ -180,9 +180,8 @@ export default {
       ],
       "topic": "Right Triangles & Trig",
       "subTopic": "Right Triangle Trig",
-      "correct": 2,
-      "explanation": "Half the 10 ft base is 5 ft, so the base angle satisfies tan(∠EGF) = 6/5, giving about 50°; then ∠EGD = 90° − 50° ≈ 40°.",
-      "diveDeep": "Drop the altitude of the isosceles triangle from E to the midpoint of FG, creating a right triangle with horizontal leg 5 ft and vertical leg 6 ft. The base angle of the triangle is arctan(6/5) ≈ 50°. Since GD is the vertical side of the rectangle (90° from the horizontal base), ∠EGD = 90° − 50° ≈ 40°. The trap choice 50° is the triangle's base angle itself; read carefully which angle the question asks for relative to the rectangle.",
+      "correct": 1,
+      "explanation": "The height splits the isosceles triangle in half, so the base of each right triangle is 5 feet. tan(∠EGD) = 6/5, so m∠EGD ≈ 50°.",
       "image": "/images/exams/geo-january-2026/q10.png",
       "difficulty": 2,
       "difficultyRationale": "Basic right triangle trigonometry application."
@@ -272,9 +271,8 @@ export default {
         "142°"
       ],
       "topic": "General",
-      "correct": 1,
-      "explanation": "Since AE ⊥ TV, ∠EAV is part of a right angle relationship; using the parallel lines and the 38° angle, ∠VAE = 90° + 38° = 128°.",
-      "diveDeep": "When a transversal crosses parallel lines, alternate interior and corresponding angles are equal, and co-interior angles are supplementary. Combine the parallel-line angle relationships with the given perpendicular (AE ⊥ TV creates a 90° angle) to build ∠VAE. The 38° transfers via the parallel lines, then adds to the 90° from the perpendicular to give 128°. Carefully track which angle is being asked and whether to add or subtract the 90°.",
+      "correct": 2,
+      "explanation": "The lines are parallel, so ∠STE and the angle that TV makes with line MAVR are congruent alternate interior angles, 38°. AE ⊥ TV makes a right triangle, so m∠VAE = 90° − 38° = 52°.",
       "image": "/images/exams/geo-january-2026/q15.png",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -534,9 +532,8 @@ export default {
       "type": "written",
       "text": "In quadrilateral SMIL, diagonals IS and ML intersect at point E, MS ∥ IL, and MS ≅ IL. Prove: △MIE ≅ △LSE.",
       "topic": "Triangles & Congruence",
-      "explanation": "With MS ∥ IL, alternate interior angles are congruent; with MS ≅ IL, use AAS or ASA to prove the triangles congruent.",
-      "diveDeep": "MS ∥ IL gives: ∠MIS ≅ ∠LIS... more precisely, with transversals IS and ML, ∠IMS ≅ ∠SLI (alternate interior angles, MS ∥ IL cut by ML) and ∠MIS ≅ ∠LSI (alternate interior angles, MS ∥ IL cut by IS). MS ≅ IL (given). By AAS: ∠IMS ≅ ∠ILS, MS ≅ IL, ∠MSI ≅ ∠LIS → △MIE ≅ △LSE. Alternatively, use ASA with ∠MIE ≅ ∠LSE, IE... careful labeling of which angles and sides correspond is essential for full credit.",
-      "modelAnswer": "Statements | Reasons\n1. MS ∥ IL | Given\n2. MS ≅ IL | Given\n3. ∠IMS ≅ ∠LIS | Alternate interior angles (MS ∥ IL, transversal ML... wait — transversal MI)\n   ∠MIS ≅ ∠LSI | Alternate interior angles (MS ∥ IL, transversal IS)\n4. In △MIE and △LSE:\n   ∠EMI ≅ ∠ELS | Alternate interior angles (step 3)\n   MS ≅ IL | Given (step 2)\n   ∠MSI ≅ ∠LIS | Alternate interior angles (step 3)\n5. △MIE ≅ △LSE | AAS (two pairs of angles and the non-included side MS ≅ IL)",
+      "explanation": "One pair of opposite sides is both parallel and congruent, so SMIL is a parallelogram and its diagonals bisect each other. Vertical angles at E then give SAS.",
+      "modelAnswer": "Statements | Reasons\n1. MS ∥ IL and MS ≅ IL | Given\n2. SMIL is a parallelogram | One pair of opposite sides is both parallel and congruent\n3. ME ≅ LE and IE ≅ SE | The diagonals of a parallelogram bisect each other\n4. ∠MEI ≅ ∠LES | Vertical angles are congruent\n5. △MIE ≅ △LSE | SAS",
       "difficulty": 4,
       "difficultyRationale": "Challenging constructed-response geometric proof.",
       "isGeometricProof": true

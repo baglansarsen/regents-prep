@@ -1,16 +1,31 @@
 import { TOPICS, TOPIC_ICONS } from '../questions'
 import { makeLessonApi } from '../_shared/lessonEngine'
-import leAug2019 from '../regents-exams/living-environment/august-2019'
-import leJun2019 from '../regents-exams/living-environment/june-2019'
-import leAug2022 from '../regents-exams/living-environment/august-2022'
-import leJun2022 from '../regents-exams/living-environment/june-2022'
-import leAug2023 from '../regents-exams/living-environment/august-2023'
 import leJun2023 from '../regents-exams/living-environment/june-2023'
 import leAug2024 from '../regents-exams/living-environment/august-2024'
 import leJun2024 from '../regents-exams/living-environment/june-2024'
 import leJun2025 from '../regents-exams/living-environment/june-2025'
+import leJan2020 from '../regents-exams/living-environment/january-2020'
+import leJan2023 from '../regents-exams/living-environment/january-2023'
+import leJan2024 from '../regents-exams/living-environment/january-2024'
+import leJan2025 from '../regents-exams/living-environment/january-2025'
+import leAug2025 from '../regents-exams/living-environment/august-2025'
+import leJan2026 from '../regents-exams/living-environment/january-2026'
+import leJun2026 from '../regents-exams/living-environment/june-2026'
+import leJun2016 from '../regents-exams/living-environment/june-2016'
+import leAug2016 from '../regents-exams/living-environment/august-2016'
+import leJan2017 from '../regents-exams/living-environment/january-2017'
+import leJun2017 from '../regents-exams/living-environment/june-2017'
+import leAug2017 from '../regents-exams/living-environment/august-2017'
+import leJan2018 from '../regents-exams/living-environment/january-2018'
+import leJun2018 from '../regents-exams/living-environment/june-2018'
+import leAug2018 from '../regents-exams/living-environment/august-2018'
 
-const LE_EXAMS = [leAug2019, leJun2019, leAug2022, leJun2022, leAug2023, leJun2023, leAug2024, leJun2024, leJun2025]
+const LE_EXAMS = [
+  leJun2023, leAug2024, leJun2024, leJun2025, leJan2020, leJan2023,
+  leJan2024, leJan2025, leAug2025, leJan2026, leJun2026, leJun2016,
+  leAug2016, leJan2017, leJun2017, leAug2017, leJan2018, leJun2018,
+  leAug2018,
+]
 
 const LE_TOPIC_MAP = {
   'Cell Biology':  TOPICS.CELL_BIOLOGY,   // split into 3 sub-topic units (by subTopic tag)

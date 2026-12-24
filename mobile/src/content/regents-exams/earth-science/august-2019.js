@@ -33,10 +33,9 @@ export default {
         "1:53 a.m."
       ],
       "topic": "General",
-      "correct": 0,
+      "correct": 3,
       "image": "/images/exams/es-august-2019/q2.png",
-      "explanation": "Each successive high tide arrives about 25–26 minutes later than the previous day; adding ~26 minutes to the 1:27 p.m. high tide gives the next high tide at about 1:53 p.m.",
-      "diveDeep": "Tides cycle roughly every 12 hours 25 minutes because the Moon takes about 24 hours 50 minutes to return to the same position overhead. To solve, find the pattern in the data rather than guessing: the daily delay here is consistent at about 25 minutes. A common trap is choosing a low-tide time (7:40 a.m./p.m.) when the question asks for the next high tide. Always confirm whether you need the next high or low event before answering."
+      "explanation": "High tides are about 12 hours 25 minutes apart. The last one listed is Wednesday at 1:27 p.m., so the next is about 1:53 a.m. on Thursday."
     },
     {
       "number": 3,
@@ -488,7 +487,7 @@ export default {
       "correct": 2,
       "image": "/images/exams/es-august-2019/q30.png",
       "explanation": "Deposition exceeds erosion where water moves slowest; on the inside of a meander bend the current is slow, so sediment is deposited there.",
-      "diveDeep": "In a meandering stream, water flows fastest on the outside of a bend (causing erosion and cut banks) and slowest on the inside (causing deposition and point bars). The answer key marks the inner-bend location as the depositional site. The trap is choosing an outer bend, where erosion dominates. Remember the rule: outside of the curve = fast water = erosion; inside of the curve = slow water = deposition.",
+      "diveDeep": "In a meandering stream, water flows fastest on the outside of a bend (causing erosion and cut banks) and slowest on the inside (causing deposition and point bars). The trap is choosing an outer bend, where erosion dominates. Remember the rule: outside of the curve = fast water = erosion; inside of the curve = slow water = deposition.",
       "subTopic": "The Water Cycle"
     },
     {

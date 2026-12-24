@@ -134,10 +134,9 @@ export default {
       number: 16, part: 'A',
       text: 'A diagram of the female reproductive system is shown. Identify the structure within which the egg cell is normally fertilized.',
       choices: ['A', 'C', 'B', 'D'],
-      topic: 'Cell Biology', correct: 1,
+      topic: 'Cell Biology', correct: 2,
       image: '/images/exams/le-june-2018/q16.png',
-      explanation: 'Fertilization normally occurs in the fallopian tube (oviduct), where the sperm travels to meet the egg shortly after ovulation; structure C in the diagram represents the fallopian tube.',
-      diveDeep: 'After ovulation, the egg is swept into the fallopian tube (oviduct) by cilia. Sperm that enter the female reproductive tract travel up through the uterus into the fallopian tube, where fertilization typically occurs. The resulting zygote then travels down the tube and implants in the uterine wall (endometrium) about 6–10 days later. Fertilization in the uterus or ovary is abnormal and can be dangerous (ectopic pregnancy). Understanding the sequence of events in human reproduction — ovulation, fertilization, implantation, development — is a key LE reproductive biology topic.'
+      explanation: 'Fertilization normally happens in the oviduct (fallopian tube), which is structure B. The ovary (A) releases the egg, and the embryo later develops in the uterus (C).'
     },
     {
       number: 17, part: 'A',
@@ -190,12 +189,11 @@ export default {
     },
     {
       number: 23, part: 'A',
-      text: 'The diagram summarizes some of the steps in the development of humans: sperm + egg → A (zygote) → B (embryo) → C (fetus) → D (newborn). All the genetic information needed for the organism to develop is first present at',
+      text: 'The diagram summarizes some of the steps in the development of humans: egg (A) + sperm (B) → C (zygote) → D (embryo and fetus). All the genetic information needed for the organism to develop is first present at',
       choices: ['A', 'C', 'B', 'D'],
-      topic: 'Cell Biology', correct: 0,
+      topic: 'Cell Biology', correct: 1,
       image: '/images/exams/le-june-2018/q23.png',
-      explanation: 'All the genetic information (the full genome) is first present at fertilization in the zygote (stage A), formed by the union of sperm and egg.',
-      diveDeep: 'At fertilization, the sperm (haploid, n = 23) and egg (haploid, n = 23) fuse to form a zygote (diploid, 2n = 46). This single cell contains the complete genetic blueprint — all the DNA from both parents — needed to direct the development of the entire organism. Every subsequent cell in the developing embryo, fetus, and adult carries this same complete genetic information. No new genetic information is added after fertilization (barring mutations). The zygote is therefore the first cell to contain the full set of instructions. Understanding fertilization as the point of complete genetic assembly is a key LE reproductive biology concept.'
+      explanation: 'The egg (A) and the sperm (B) each carry half of the genetic information. They join to form the zygote (C), the first cell with the complete set.'
     },
     {
       number: 24, part: 'A',

@@ -6,6 +6,7 @@ export { STRATEGIES as strategies } from './strategies'
 
 import { TOPICS } from './questions'
 import { allQuestions, getByTopic, ES_EXAMS, ES_TOPIC_MAP } from './units'
+import { visibleQuestions } from '../regents-exams/hiddenQuestions'
 
 export const questions = allQuestions()
 
@@ -39,7 +40,7 @@ export const TOPIC_ORDER = [
 // can never drift out of sync.
 export function getExamContextQuestions(topic) {
   const normTopic = Object.values(TOPICS).includes(topic) ? topic : ES_TOPIC_MAP[topic]
-  const all = ES_EXAMS.flatMap((exam) => exam.questions ?? [])
+  const all = ES_EXAMS.flatMap(visibleQuestions)
   // Match the sub-topic units (Geology/Astronomy split) by subTopic; everything
   // else by the normalized topic map. Skill units (Science Practices) get none.
   const filtered = all.filter((q) => q.context && (q.subTopic === normTopic || ES_TOPIC_MAP[q.topic] === normTopic))

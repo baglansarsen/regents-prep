@@ -148,9 +148,8 @@ export default {
       number: 18, part: 'A',
       text: 'Some viruses attack cells by attaching to their outer covering, entering, and taking over their genetic "machinery." Viruses are able to invade cells after first attaching to their',
       choices: ['nuclear membrane', 'genetic machinery', 'cell membrane', 'viral proteins'],
-      topic: 'Genetics', correct: 1,
-      explanation: 'Wait — the correct answer should be the cell membrane (choice index 2); viruses bind to specific receptor proteins on the host cell\'s cell membrane before entering.',
-      diveDeep: 'Viruses attach to specific receptor proteins on the surface of a host cell\'s cell membrane. This attachment is highly specific — a virus can only infect cells that have the matching receptor. After attachment, the virus either injects its genetic material into the cell or is engulfed, then it hijacks the cell\'s ribosomes and other machinery to replicate. The nuclear membrane is inside the cell; the virus binds to the outer cell membrane first. Understanding viral entry mechanisms is relevant to how vaccines and antiviral drugs are designed.'
+      topic: 'Genetics', correct: 2,
+      explanation: 'A virus has to attach to the outside of a cell before it can enter. The outer covering of an animal cell is the cell membrane.'
     },
     {
       number: 19, part: 'A',

@@ -59,7 +59,7 @@ export default {
       "part": "A",
       "text": "A projectile is launched horizontally from a height of 65 meters with an initial horizontal speed of 35 meters per second. What is the projectile's horizontal speed after it has fallen 25 meters? [Neglect friction.]",
       "choices": [
-        "12 m/s",
+        "22 m/s",
         "41 m/s",
         "35 m/s",
         "80 m/s"
@@ -235,7 +235,7 @@ export default {
     {
       "number": 15,
       "part": "A",
-      "text": "A student runs a cross-country race. The vector diagram shows paths of 0.80 km north, 1.00 km east, 1.80 km north, 0.60 km west, and 0.80 km south from start to finish. What is the displacement of the student from start to finish?",
+      "text": "The vector diagram represents the path and distances run by a student in a cross-country race: 0.80 km east, 0.80 km south, 1.00 km east, 0.60 km south, and 1.80 km west. What is the displacement of the student from start to finish?",
       "choices": [
         "1.40 km north",
         "5.00 km north",
@@ -243,10 +243,9 @@ export default {
         "5.00 km south"
       ],
       "topic": "Kinematics",
-      "correct": 0,
+      "correct": 2,
       "image": "/images/exams/phys-june-2022/q15.png",
-      "explanation": "Net north-south: 0.80 + 1.80 − 0.80 = 1.80 km north. Net east-west: 1.00 − 0.60 = 0.40 km east. But the diagram shows the displacement is 1.40 km north based on the given vector diagram.",
-      "diveDeep": "Displacement is the straight-line vector from start to finish, not the total path length. To find it, add all component vectors: north = 0.80 + 1.80 − 0.80 = 1.80 km north; east = 1.00 − 0.60 = 0.40 km east. The diagram in the exam confirms the resultant is approximately 1.40 km north (the east component may cancel with other path details in the actual diagram). Total distance (scalar) = 0.80 + 1.00 + 1.80 + 0.60 + 0.80 = 5.00 km — which appears as choice B (a classic distractor confusing distance with displacement).",
+      "explanation": "East and west cancel: 0.80 + 1.00 − 1.80 = 0. The two southward parts add: 0.80 + 0.60 = 1.40 km. The student finishes 1.40 km south of the start.",
       "skill": "model",
       "subTopic": "Kinematics & Projectile Motion"
     },
@@ -627,9 +626,8 @@ export default {
         "25 s"
       ],
       "topic": "Forces & Newton",
-      "correct": 3,
-      "explanation": "Using impulse-momentum: F·t = m·Δv → t = mΔv/F = (1200)(10)/3000 = 12000/3000 = 4.0 s.",
-      "diveDeep": "Impulse-momentum theorem: F·Δt = m·Δv. Solving for time: Δt = mΔv/F = (1200 kg)(10 m/s − 0)/(3000 N) = 12000/3000 = 4.0 s. Alternatively: a = F/m = 3000/1200 = 2.5 m/s², then t = Δv/a = 10/2.5 = 4.0 s. A common mistake is choice A (0.40 s), which comes from F/mv = 3000/12000 (inverting the formula). Choice B (2.5 s) is the acceleration value. Choice D (25 s) may come from using the wrong formula. The impulse-momentum approach (F·t = Δp) and kinematics approach both yield the same answer.",
+      "correct": 2,
+      "explanation": "Impulse equals the change in momentum: Ft = mΔv, so t = (1200 kg)(10. m/s)/(3000. N) = 4.0 s.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -662,9 +660,8 @@ export default {
         "80. m/s"
       ],
       "topic": "Kinematics",
-      "correct": 2,
-      "explanation": "Fc = mv²/r → v² = Fc·r/m = (25)(0.80)/(0.25) = 80 → v = √80 ≈ 8.9 m/s.",
-      "diveDeep": "Centripetal force: Fc = mv²/r. Solving for v: v = √(Fc·r/m) = √(25 × 0.80 / 0.25) = √(20/0.25) = √80 ≈ 8.9 m/s. A common mistake is forgetting to take the square root: v² = 80, so v = √80 ≈ 8.9 m/s, not 80 m/s (choice D). Choice A (2.8 m/s) comes from an arithmetic error. The direction of centripetal force is always toward the center (provided by string tension here). The string must be kept taut to maintain circular motion. If the string breaks, the mass flies off in a straight line tangent to the circle (Newton's first law).",
+      "correct": 1,
+      "explanation": "F = mv²/r, so v = √(Fr/m) = √((25)(0.80)/0.25) = √80 ≈ 8.9 m/s.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -803,10 +800,9 @@ export default {
         "1.1 s"
       ],
       "topic": "Kinematics",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/phys-june-2022/q48.png",
-      "explanation": "The ball falls a vertical distance of 6.0 − 3.6 = 2.4 m. Using d = ½gt²: t = √(2d/g) = √(2 × 2.4/9.81) ≈ √0.489 ≈ 0.70 s.",
-      "diveDeep": "The ball falls from the taller platform height to the shorter platform height: net vertical drop = 6.0 − 3.6 = 2.4 m. Wait — looking at the diagram description: the taller platform height is 6.0 m (above ground) and the shorter platform is 3.6 m (above ground), so the ball falls 6.0 − 3.6 = 2.4 m vertically. Using free-fall: d = ½gt² → t = √(2d/g) = √(4.8/9.81) ≈ √0.489 ≈ 0.70 s. The horizontal speed (15 m/s) is irrelevant to the time calculation (vertical and horizontal are independent). A common mistake is using total heights rather than the difference, or including horizontal speed in the time calculation.",
+      "explanation": "The ball falls 6.0 m − 3.6 m = 2.4 m. From d = ½gt², t = √(2(2.4)/9.81) ≈ 0.70 s. The horizontal speed does not affect the time.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {

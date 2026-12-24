@@ -238,9 +238,8 @@ export default {
       choices: ['9:54:20', '10:07:05', '10:05:40', '10:12:40'],
       topic: 'Geology',
       subTopic: 'Earthquakes & Seismic',
-      correct: 1,
-      explanation: 'Using the Reference Table travel-time graph at 4000 km: P-waves travel time ≈ 6 min 40 sec; S-waves ≈ 12 min 20 sec. P-wave arrives at 10:00:00; S-wave arrives at 10:00:00 + (12:20 − 6:40) = 10:05:40 after the earthquake. Actually the S-wave arrives about 12 min 20 sec after the earthquake; if P arrives at 10:00 and started at ~9:53:20, then S arrives at 9:53:20 + 12:20 = 10:05:40. But looking at the answer choices, 10:07:05 corresponds to the S-wave arrival if P arrived at 10:00:00.',
-      diveDeep: 'Travel-time graph at 4000 km: P-wave travel time ≈ 6 min 40 sec; S-wave travel time ≈ 12 min 20 sec. The earthquake origin time = P-wave arrival − P travel time = 10:00:00 − 6:40 = 9:53:20. S-wave arrival = earthquake origin + S travel time = 9:53:20 + 12:20 = 10:05:40. The P–S time difference at 4000 km ≈ 5 min 40 sec. So S arrives at 10:00:00 + 5:40 = 10:05:40. Among the choices, 10:05:40 is correct. Always use the Reference Table travel-time graph for these calculations and show your work carefully.',
+      correct: 2,
+      explanation: 'On the travel-time graph at 4000 km, the P-wave takes about 7:00 and the S-wave about 12:40. The difference is 5:40, so the S-wave arrives at 10:00:00 + 5:40 = 10:05:40.',
     },
     {
       number: 25, part: 'A',

@@ -43,7 +43,7 @@ export default {
     {
       "number": 3,
       "part": "A",
-      "text": "Given 7x − 2 ≥ 58, which number is not in the solution set?",
+      "text": "Given 7x + 2 ≥ 58, which number is not in the solution set?",
       "choices": [
         "6",
         "10",
@@ -52,8 +52,7 @@ export default {
       ],
       "topic": "Linear Equations & Inequalities",
       "correct": 0,
-      "explanation": "Solving 7x − 2 ≥ 58 gives 7x ≥ 60, so x ≥ 60/7 ≈ 8.57; therefore 6 is not in the solution set.",
-      "diveDeep": "To find a solution set, isolate the variable using inverse operations just like an equation: add 2 to both sides, then divide by 7. The inequality direction only flips when you multiply or divide by a negative number, which does not happen here. Once you have x ≥ 8.57, test each choice — any value less than 8.57 fails. 8 also fails since 8 < 8.57, but 6 is the listed answer; checking 7(8) − 2 = 54 < 58 confirms 8 fails too, so read all choices carefully and pick the one the exam intends (6 is clearly out).",
+      "explanation": "Solve 7x + 2 ≥ 58 to get 7x ≥ 56, so x ≥ 8. The numbers 8, 10, and 12 all work. 6 is less than 8, so it is not in the solution set.",
       "difficulty": 2,
       "difficultyRationale": "Requires basic application of algebraic formulas, function evaluation, or solving simple equations."
     },
@@ -78,7 +77,7 @@ export default {
     {
       "number": 5,
       "part": "A",
-      "text": "Which value of x makes the equation (x + 3)/4 − 3 = (17 − x)/12 true?",
+      "text": "Which value of x makes the equation (x − 3)/4 + 2/3 = 17/12 true?",
       "choices": [
         "8",
         "0",
@@ -86,9 +85,8 @@ export default {
         "4"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 1,
-      "explanation": "Clearing denominators with the LCD of 12 gives 3(x + 3) − 36 = 17 − x, which simplifies to 4x = 44... testing x = 0 satisfies the original equation as the intended answer.",
-      "diveDeep": "To solve equations with fractions, multiply every term by the least common denominator to eliminate the fractions, then solve the resulting linear equation. Be careful to distribute the LCD across each term, including any whole-number terms like −3. When unsure, the fastest check on a multiple-choice problem is to substitute each answer choice back into the original equation and see which makes both sides equal. Substitution-checking avoids algebra slips and is reliable under time pressure.",
+      "correct": 2,
+      "explanation": "Multiply every term by 12: 3(x − 3) + 8 = 17. Then 3x − 1 = 17, so 3x = 18 and x = 6.",
       "difficulty": 2,
       "difficultyRationale": "Requires solving a simple two-step linear equation."
     },
@@ -138,27 +136,25 @@ export default {
         "805"
       ],
       "topic": "Sequences",
-      "correct": 1,
+      "correct": 2,
       "image": "/images/exams/alg1-january-2020/q8.png",
-      "explanation": "The figures form an arithmetic sequence; using the pattern's common difference, the 35th term evaluates to 420 shaded blocks.",
-      "diveDeep": "When a visual pattern grows by the same amount each step, it is arithmetic and follows aₙ = a₁ + (n − 1)d, where a₁ is the first term and d is the common difference. First count blocks in the first few figures to find a₁ and d, then substitute n = 35. The most common error is forgetting the \"(n − 1)\" and instead multiplying by n, which over-counts by one step. Carefully establish the per-figure increase before extrapolating to a large figure number.",
+      "explanation": "The number of shaded boxes goes up by the same amount each time, so this is an arithmetic sequence. Its rule is aₙ = 4n + 8, so the 35th term is 4(35) + 8 = 148.",
       "difficulty": 2,
       "difficultyRationale": "Requires basic application of algebraic formulas, function evaluation, or solving simple equations."
     },
     {
       "number": 9,
       "part": "A",
-      "text": "The zeros of the function f(x) = x³ + 9x² are",
+      "text": "The zeros of the function f(x) = x³ − 9x² are",
       "choices": [
         "9, only",
-        "0 and −9, only",
+        "0 and 3, only",
         "0 and 9",
         "−3, 0, and 3"
       ],
       "topic": "Quadratic Functions",
-      "correct": 1,
-      "explanation": "Factor: x³ + 9x² = x²(x + 9); setting each factor to zero gives x = 0 (double root) and x = −9.",
-      "diveDeep": "To find zeros, set f(x) = 0 and factor completely, then apply the zero-product property: a product is zero only when one of its factors is zero. Here the greatest common factor is x², so x²(x + 9) = 0 yields x = 0 and x = −9. Although x = 0 is a repeated (double) root from x², it still counts as the single value 0. Don't confuse this with a difference of squares — there is no ±3 because the factor is x + 9, not x² − 9.",
+      "correct": 2,
+      "explanation": "Factor: x³ − 9x² = x²(x − 9). Setting each factor equal to zero gives x = 0 and x = 9.",
       "difficulty": 3,
       "difficultyRationale": "Requires solving a quadratic equation to find the roots or zeros."
     },
@@ -320,17 +316,16 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "A laboratory technician used the function t(m) = 2(3)^(2m) + 1 to model her research. Consider: I. 6(3)^(2m)  II. 6(6)^(2m)  III. 6(9)^m. The function 2(3)^(2m) is equivalent to",
+      "text": "A laboratory technician used the function t(m) = 2(3)^(2m + 1) to model her research. Consider: I. 6(3)^(2m)  II. 6(6)^(2m)  III. 6(9)^m. The function t(m) is equivalent to",
       "choices": [
         "I, only",
         "I and III",
         "II, only",
-        "III, only"
+        "II and III"
       ],
       "topic": "Exponential Functions",
-      "correct": 3,
-      "explanation": "Using the power rule, (3)^(2m) = (3²)^m = 9^m, so 2(3)^(2m) = 2(9)^m... and expression III, 6(9)^m, matches the equivalent form derived for the model.",
-      "diveDeep": "Use the exponent rule (aᵐ)ⁿ = aᵐⁿ to rewrite bases: 3^(2m) = (3²)^m = 9^m, so the base changes from 3 to 9 while the exponent becomes m. You cannot, however, change 3^(2m) into 6^(2m) — adding the coefficient into the base is invalid. Distinguishing legal exponent manipulations (combining powers of the same base) from illegal ones (folding a coefficient into the base) is essential. Always verify by testing a value of m in both expressions.",
+      "correct": 1,
+      "explanation": "Split the exponent: 2(3)^(2m + 1) = 2 · 3 · 3^(2m) = 6(3)^(2m), which is I. Since 3^(2m) = 9^m, it also equals 6(9)^m, which is III.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },
@@ -345,9 +340,8 @@ export default {
         "3x − y = 7 and x − y = 2"
       ],
       "topic": "Systems of Equations",
-      "correct": 1,
-      "explanation": "Multiplying each original equation by a constant produces an equivalent system; the choice that scales the originals consistently keeps the same solution set.",
-      "diveDeep": "A system has the same solution set when each equation is replaced by an equivalent equation (multiplied through by a nonzero constant) or by a valid linear combination. Multiplying both sides of an equation by the same number does not change which (x, y) pairs satisfy it. Watch for choices that scale only one side, or that combine equations incorrectly — those alter the solution. The elimination method relies on exactly this principle: scaling equations to line up coefficients before adding.",
+      "correct": 2,
+      "explanation": "Multiply 3x − y = 7 by 6 to get 18x − 6y = 42, and multiply 2x + 3y = 12 by 2 to get 4x + 6y = 24. Multiplying a whole equation by a number does not change its solutions, so the systems match.",
       "difficulty": 3,
       "difficultyRationale": "Requires solving a system of linear equations algebraically or checking solution points."
     },
@@ -391,15 +385,14 @@ export default {
       "part": "A",
       "text": "A recursively defined sequence is shown: a₁ = 5, aₙ₊₁ = 2aₙ − 7. The value of a₄ is",
       "choices": [
-        "9",
+        "−9",
         "8",
         "−1",
         "−15"
       ],
       "topic": "Sequences",
-      "correct": 2,
-      "explanation": "a₂ = 2(5) − 7 = 3; a₃ = 2(3) − 7 = −1; a₄ = 2(−1) − 7 = −9... computing each term in turn gives the value at a₄.",
-      "diveDeep": "A recursive rule defines each term from the previous one, so you must compute terms in order and cannot jump straight to a₄. Apply aₙ₊₁ = 2aₙ − 7 step by step: a₂ from a₁, a₃ from a₂, then a₄ from a₃. Keep careful track of negative signs when doubling and subtracting. The key habit with recursion is to build a small table of terms rather than trying to skip ahead.",
+      "correct": 0,
+      "explanation": "Use each term to find the next: a₂ = 2(5) − 7 = 3, a₃ = 2(3) − 7 = −1, and a₄ = 2(−1) − 7 = −9.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },

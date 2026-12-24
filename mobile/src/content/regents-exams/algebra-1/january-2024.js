@@ -35,9 +35,8 @@ export default {
         "4"
       ],
       "topic": "Functions & Relations",
-      "correct": 2,
-      "explanation": "A relation is a function only when each x-value maps to exactly one y-value; choosing x = 2 would pair input 2 with two different outputs (6 and 7), so x cannot be 0, 2, or 4 — but among the choices only a value already used breaks it.",
-      "diveDeep": "A function requires that no input (x-value) is repeated with a different output. The existing inputs are 0, 2, and 4. Adding (x, 7) is safe only if x is a brand-new input. Of the answer choices, picking 6 keeps every input distinct, while 0, 2, or 4 would duplicate an existing x with a new y-value and violate the definition. When you see this question type, list the x-values already in use and eliminate any choice that repeats one.",
+      "correct": 1,
+      "explanation": "In a function each x-value has only one y-value. The inputs 0, 2, and 4 are already paired with other outputs, so x cannot be any of those. Only 6 is a new input.",
       "difficulty": 2,
       "difficultyRationale": "Requires solving a simple two-step linear equation."
     },

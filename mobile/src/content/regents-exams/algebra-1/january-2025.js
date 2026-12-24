@@ -118,7 +118,7 @@ export default {
         "(2, 22)",
         "(4, 2)"
       ],
-      "topic": "Linear Equations & Inequalities",
+      "topic": "Systems of Equations",
       "correct": 3,
       "explanation": "A point is a solution to a system of inequalities only if it lies in the overlapping shaded region of all the inequalities; (4, 2) is the point that falls within that common region.",
       "diveDeep": "To find a solution to a graphed system of inequalities, locate the region where all shaded areas overlap, then check which listed point lands inside it. Pay attention to whether boundary lines are solid (≤ or ≥, points on the line count) or dashed (< or >, points on the line do not count). A common mistake is choosing a point that satisfies only one inequality. You can always verify by substituting the point into each inequality algebraically.",
@@ -307,14 +307,13 @@ export default {
       "text": "Which ordered pair is a solution to the equation y − 1 = 2(x + ¼)?",
       "choices": [
         "(0.75, 0)",
-        "(2.5, 6.5)",
+        "(2.5, −6.5)",
         "(1.25, 4)",
-        "(4, 9.5)"
+        "(4, −9.5)"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 1,
-      "explanation": "Substituting x = 2.5: y − 1 = 2(2.5 + 0.25) = 2(2.75) = 5.5, so y = 6.5, making (2.5, 6.5) a solution.",
-      "diveDeep": "To test whether an ordered pair is a solution, substitute the x-value and y-value into the equation and check that both sides are equal. Here, plug x = 2.5 into 2(x + ¼): 2(2.5 + 0.25) = 5.5, then y − 1 = 5.5 gives y = 6.5, matching the pair. A common mistake is mixing up which coordinate is x versus y, or arithmetic slips with the fraction ¼ = 0.25 inside the parentheses.",
+      "correct": 2,
+      "explanation": "Test (1.25, 4): the left side is 4 − 1 = 3 and the right side is 2(1.25 + 0.25) = 2(1.5) = 3. Both sides match, so this point is a solution.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },
@@ -346,9 +345,8 @@ export default {
         "18"
       ],
       "topic": "Statistics & Probability",
-      "correct": 2,
-      "explanation": "Ordering the data (77, 78, 81, 84, 86, 88, 93, 95), Q1 = 79.5 and Q3 = 90.5, so the IQR = 90.5 − 79.5 = 11.",
-      "diveDeep": "The interquartile range (IQR) measures the spread of the middle 50% of data: IQR = Q3 − Q1. First order all values, then find the median to split the data, and find the median of the lower half (Q1) and upper half (Q3). With 8 values, Q1 is the average of the 2nd and 3rd (78, 81 → 79.5) and Q3 is the average of the 6th and 7th (88, 93 → 90.5), so IQR = 11. A common mistake is forgetting to order the data first, or confusing IQR with the full range (max − min).",
+      "correct": 1,
+      "explanation": "In order, the data are 77, 78, 81, 84, 86, 88, 93, 95. Q1 = (78 + 81)/2 = 79.5 and Q3 = (88 + 93)/2 = 90.5, so the interquartile range is 90.5 − 79.5 = 11.",
       "image": "/images/exams/alg1-january-2025/q20.png",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."

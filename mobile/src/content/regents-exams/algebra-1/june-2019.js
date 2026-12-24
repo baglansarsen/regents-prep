@@ -330,17 +330,16 @@ export default {
     {
       "number": 18,
       "part": "A",
-      "text": "Which ordered pair does not represent a point on the graph of y = 3x² − x − 7?",
+      "text": "Which ordered pair does not represent a point on the graph of y = 3x² − x + 7?",
       "choices": [
-        "(1.5, 15.25)",
-        "(−1.25, 10.25)",
-        "(0.5, −7.25)",
-        "(−2.5, 14.25)"
+        "(−1.5, 15.25)",
+        "(1.25, 10.25)",
+        "(0.5, 7.25)",
+        "(2.5, 23.25)"
       ],
       "topic": "Functions & Relations",
-      "correct": 0,
-      "explanation": "Substituting x = 1.5 gives y = 3(2.25) − 1.5 − 7 = 6.75 − 1.5 − 7 = −1.75, not 15.25, so (1.5, 15.25) is not on the graph.",
-      "diveDeep": "A point lies on a graph only if its coordinates satisfy the equation, so plug each x-value into the function and check whether the computed y matches the listed y. Order of operations is critical: square x first, multiply by 3, then subtract x and 7. Using a calculator table or testing each pair systematically prevents arithmetic slips with the negative inputs.",
+      "correct": 1,
+      "explanation": "Substitute x = 1.25: 3(1.5625) − 1.25 + 7 = 10.4375, not 10.25. That point is not on the graph. The other three points all make the equation true.",
       "skill": "graphing",
       "subTopic": "Interpreting Graphs",
       "difficulty": 3,

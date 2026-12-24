@@ -121,11 +121,10 @@ export default {
     },
     {
       number: 15, image: '/images/exams/le-june-2017/q15.png', part: 'A',
-      text: 'Which life process carried out by a green plant is represented in the diagram? Energy released, Carbon Dioxide + Water → Life Process → Oxygen + Food',
+      text: 'Which life process carried out by a green plant is represented in the diagram? Oxygen + Food → Life Process → Energy released, Carbon Dioxide + Water',
       choices: ['respiration', 'digestion', 'photosynthesis', 'replication'],
-      topic: 'General', correct: 2,
-      explanation: 'The diagram shows carbon dioxide and water being combined using energy (sunlight) to produce oxygen and food (glucose) — this is the equation for photosynthesis.',
-      diveDeep: 'Photosynthesis: CO₂ + H₂O + light energy → glucose + O₂. This process occurs in chloroplasts using chlorophyll to capture light energy. It is an anabolic process (building up complex molecules from simpler ones). Respiration is the reverse — it breaks down glucose to release energy (CO₂ and H₂O are produced, not consumed). Digestion breaks down food molecules. Replication copies DNA. Recognizing the reactants and products of photosynthesis versus respiration is one of the most tested concepts on the LE Regents.'
+      topic: 'General', correct: 0,
+      explanation: 'Respiration combines food with oxygen and releases energy, producing carbon dioxide and water. Green plants carry out respiration as well as photosynthesis.'
     },
     {
       number: 16, part: 'A',

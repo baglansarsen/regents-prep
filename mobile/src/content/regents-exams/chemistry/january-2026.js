@@ -238,13 +238,13 @@ export default {
       "choices": [
         "CaCl₂",
         "Li₂S",
-        "KClO₃",
+        "KClO₂",
         "MnO₂"
       ],
       "correct": 2,
       "topic": "Chemical Bonding",
-      "explanation": "KClO₃ contains an ionic bond between the K⁺ ion and the polyatomic ClO₃⁻ ion, while the Cl–O bonds within the chlorate ion are covalent.",
-      "diveDeep": "Compounds containing a polyatomic ion almost always have both bond types: ionic between the metal cation and the polyatomic anion, and covalent within the polyatomic ion itself. CaCl₂, Li₂S, and MnO₂ are simple metal-nonmetal ionic compounds with no covalent bonds. Spotting a polyatomic ion (like ClO₃⁻, NO₃⁻, SO₄²⁻, OH⁻) on Reference Table E is the fast way to identify \"both bond types\" questions.",
+      "explanation": "KClO₂ contains an ionic bond between the K⁺ ion and the polyatomic ClO₂⁻ ion, while the Cl–O bonds within the chlorite ion are covalent.",
+      "diveDeep": "Compounds containing a polyatomic ion almost always have both bond types: ionic between the metal cation and the polyatomic anion, and covalent within the polyatomic ion itself. CaCl₂, Li₂S, and MnO₂ are simple metal-nonmetal ionic compounds with no covalent bonds. Spotting a polyatomic ion (like ClO₂⁻, NO₃⁻, SO₄²⁻, OH⁻) on Reference Table E is the fast way to identify \"both bond types\" questions.",
       "subTopic": "Ionic Bonding"
     },
     {

@@ -427,10 +427,9 @@ export default {
         "x³ - xy² + (xy² - y³)i",
         "x³ + y³i"
       ],
-      "correct": 3,
+      "correct": 0,
       "topic": "Complex Numbers",
-      "explanation": "Distributing and using i² = -1, the imaginary cross terms combine and the real terms simplify to x³ + y³i (the imaginary parts collapse to leave y³i).",
-      "diveDeep": "Multiplying complex expressions requires distributing every term and replacing i² with -1 wherever it appears. Group the result into real and imaginary parts at the end. Here the products generate terms with i and i² that partially cancel, leaving a clean x³ + y³i. The most common mistakes are mishandling i² (treating it as +1) or losing track of signs across the multiple cross-products. Organize the expansion systematically—FOIL-style or with a grid—then collect real and imaginary parts separately.",
+      "explanation": "Multiply out: x³ − x²yi − xy² + x²yi − xy²i² − y³i. Since i² = −1, the xy² terms cancel and so do the x²yi terms, leaving x³ − y³i.",
       "subTopic": "Complex Operations",
       "difficulty": 2,
       "difficultyRationale": "Basic complex number arithmetic and simplification.",
