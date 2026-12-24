@@ -73,7 +73,8 @@ describe('lesson codes', () => {
       for (const c of '0123456789ABCDEFGHJKMNPQRSTVWXYZ') {
         if (code[i] === '-' || code[i] === c) continue
         const quiz = readShareCode(code.slice(0, i) + c + code.slice(i + 1))
-        if (quiz?.quizParams) opened++
+        // A taught lesson always asks the same questions, so some typos still open that same quiz.
+        if (quiz?.quizParams && texts(quiz.quizParams.questionSet).join() !== texts(questions).join()) opened++
       }
     }
     expect(opened).toBeLessThanOrEqual(1)

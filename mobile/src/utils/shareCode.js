@@ -57,10 +57,11 @@ export function lessonShareCode({ subject, topic, lessonIndex, questions }) {
   const unit = units[unitIndex]
   if (!unit || unitIndex > 31 || lessonIndex > Math.min(unit.lessonCount, 7)) return null
   // The student may have been asked extra easier questions along the way.
-  const asked = new Set(questions.map((q) => q?.text))
+  // Count them: a few English questions have the same wording.
+  const count = (list, text) => list.filter((q) => q?.text === text).length
   for (let pick = 0; pick < PICKS; pick++) {
     const set = lessonQuestions(subject, unit, lessonIndex, pick)
-    if (set.length && set.every((q) => asked.has(q.text))) {
+    if (set.length && set.every((q) => count(questions, q.text) >= count(set, q.text))) {
       return toCode(subject, 0, (unitIndex << 3 | lessonIndex) << 5 | pick, set)
     }
   }
