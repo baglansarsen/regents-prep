@@ -26,6 +26,15 @@ service cloud.firestore {
       return get(/databases/$(database)/documents/classrooms/$(classId)).data.teacherUid == request.auth.uid;
     }
 
+    // True if an update touches nothing but the list `field`, and the only entry
+    // it adds or removes there is the requesting user's own uid.
+    function onlyChangesSelfIn(field) {
+      let before = resource.data.get(field, []).toSet();
+      let after = request.resource.data.get(field, []).toSet();
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly([field]) &&
+             before.difference(after).union(after.difference(before)).hasOnly([request.auth.uid]);
+    }
+
     // ── User documents ────────────────────────────────────────────────────────
     // Own data: full read/write as before.
     // Teacher read: powers the dashboard — teacher can read any sub-doc
@@ -69,8 +78,12 @@ service cloud.firestore {
       allow read:   if request.auth != null;
       allow create: if request.auth != null &&
                        request.resource.data.teacherUid == request.auth.uid;
+      // The teacher runs the class, but cannot hand it to another account.
       allow update: if request.auth != null &&
-                       resource.data.teacherUid == request.auth.uid;
+                       resource.data.teacherUid == request.auth.uid &&
+                       request.resource.data.teacherUid == request.auth.uid;
+      // A student joins or leaves by adding or removing only themselves.
+      allow update: if request.auth != null && onlyChangesSelfIn('students');
       allow delete: if request.auth != null &&
                        resource.data.teacherUid == request.auth.uid;
 
@@ -134,9 +147,12 @@ service cloud.firestore {
       allow write: if request.auth != null && request.resource.data.uid == request.auth.uid;
     }
 
-    // Mobile Beta signups — anyone authenticated can read and write
+    // Mobile Beta signups — client create-only. They hold names and email
+    // addresses, so only the owner can read them.
     match /mobileBetaSignups/{docId} {
-      allow read, write: if request.auth != null;
+      allow create: if request.auth != null;
+      allow read:   if isAdmin();
+      allow update, delete: if false;
     }
 
     // ── Product analytics events — client create-only, never readable ────────
@@ -152,14 +168,17 @@ service cloud.firestore {
       allow read, write: if request.auth != null;
     }
 
-    // B2B Classrooms
-    match /classrooms/{classCode} {
-      allow read, write: if request.auth != null;
-    }
-
-    // B2B Assignments
+    // ── Assignments ───────────────────────────────────────────────────────────
+    // The class teacher manages them. A student may only mark their own work
+    // as done, or undo that.
     match /assignments/{assignmentId} {
-      allow read, write: if request.auth != null;
+      allow read:   if request.auth != null;
+      allow create: if request.auth != null && isTeacher(request.resource.data.classCode);
+      allow delete: if request.auth != null && isTeacher(resource.data.classCode);
+      allow update: if request.auth != null && onlyChangesSelfIn('completedStudents');
+      allow update: if request.auth != null &&
+                       isTeacher(resource.data.classCode) &&
+                       request.resource.data.classCode == resource.data.classCode;
     }
   }
 }
