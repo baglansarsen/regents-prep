@@ -284,7 +284,6 @@ export default function GoalSetupScreen({ navigation }) {
         daysToExam={days}
         baselineScore={committed?.baselineScore ?? null}
         streak={streak}
-        name={user?.displayName?.split(' ')[0] ?? null}
       />
     </SafeAreaView>
   )

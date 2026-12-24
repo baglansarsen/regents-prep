@@ -13,6 +13,7 @@
  * @returns {object} { getExamPool, getLessonQuestions, getByTopic, buildDiagnosticSet, allQuestions }
  */
 import { orderByDifficulty, isEasy, difficultyOf } from './difficulty'
+import { pickForLesson } from './lessonPick'
 import { visibleQuestions } from '../regents-exams/hiddenQuestions'
 
 export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
@@ -106,7 +107,7 @@ export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
     if (lessonIndex >= lessonCount) return orderByDifficulty(p)
     const chunkSize = Math.ceil(p.length / lessonCount) || 1
     const slice = p.slice(lessonIndex * chunkSize, lessonIndex * chunkSize + chunkSize)
-    return orderByDifficulty([...slice].sort(() => Math.random() - 0.5).slice(0, lessonSize))
+    return orderByDifficulty(pickForLesson(slice, lessonSize))
   }
 
   /**
@@ -128,7 +129,7 @@ export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
     const slice = topicPool.slice(start, start + chunkSize)
 
     // Cap to lessonSize via a random pick, then order the chosen set easy→hard.
-    const mc = orderByDifficulty([...slice].sort(() => Math.random() - 0.5).slice(0, lessonSize))
+    const mc = orderByDifficulty(pickForLesson(slice, lessonSize))
 
     // Capstone: append exactly one open-ended question for this topic. Picked
     // deterministically by lessonIndex so re-attempting a lesson shows the same

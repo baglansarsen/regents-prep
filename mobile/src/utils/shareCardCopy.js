@@ -30,7 +30,7 @@ const PASS_SCORE = 65
  *                    scaled, from, to, target, subjectName, …)
  * @returns {{
  *   sheetTitle, kicker, ringValue, ringLabel, ringColor,
- *   copy, subCopy, footerLine, fallbackMessage, showStreak,
+ *   copy, subCopy, footerLine, fallbackMessage, showStreak, pose (Reggie's),
  * }}
  */
 export function shareCardContent(variant = 'quiz_result', p = {}) {
@@ -43,6 +43,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       const delta = Math.max(0, to - from)
       return {
         sheetTitle: 'Show your climb 📈',
+        pose:       'encourage',
         kicker:     'PREDICTED REGENTS SCORE',
         ringValue:  `${to}`,
         ringLabel:  delta > 0 ? `▲ up ${delta} points` : 'and climbing',
@@ -60,6 +61,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       const target = p.target ?? 65
       return {
         sheetTitle: 'Make it official 🤝',
+        pose:       'encourage',
         kicker:     'MY REGENTS GOAL',
         ringValue:  `${target}`,
         ringLabel:  'target score',
@@ -79,6 +81,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       if (passed) {
         return {
           sheetTitle: 'Flex your exam 💪',
+          pose:       'celebrate',
           kicker:     'PRACTICE REGENTS EXAM',
           ringValue:  `${scaled}`,
           ringLabel:  'scaled score',
@@ -94,6 +97,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       // Low / not-yet-passing score → positive framing, no number on the card
       return {
         sheetTitle: 'Share the grind 💪',
+        pose:       'encourage',
         kicker:     'PRACTICE REGENTS EXAM',
         ringValue:  '✓',
         ringLabel:  'exam complete',
@@ -111,6 +115,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       const streak = p.streak ?? 0
       return {
         sheetTitle: 'Flex your streak 🔥',
+        pose:       'celebrate',
         kicker:     'STUDY STREAK',
         ringValue:  `${streak}`,
         ringLabel:  streak === 1 ? 'day in a row' : 'days in a row',
@@ -128,6 +133,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       const topic = p.topic ?? 'my weakest topic'
       return {
         sheetTitle: 'Flex the comeback 💪',
+        pose:       'celebrate',
         kicker:     'TOPIC MASTERED',
         ringValue:  p.pct != null ? `${p.pct}%` : '★',
         ringLabel:  'mastered',
@@ -147,6 +153,7 @@ export function shareCardContent(variant = 'quiz_result', p = {}) {
       const pct = p.pct ?? 0
       return {
         sheetTitle: 'Flex your score 💪',
+        pose:       pct >= 85 ? 'celebrate' : 'encourage',
         kicker:     null,
         ringValue:  `${pct}%`,
         ringLabel:  `${p.correct ?? 0} / ${p.total ?? 0} correct`,

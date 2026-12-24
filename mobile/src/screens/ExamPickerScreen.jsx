@@ -10,6 +10,9 @@ import { useExamScores, loadExamAttempt } from '../hooks/useExamScores'
 import { useMistakes } from '../hooks/useMistakes'
 import { getSubjectData } from '../utils/subjectData'
 import { shuffle } from '../utils/question'
+import { lessonRoute } from '../utils/openLesson'
+import { readShareCode } from '../utils/shareCode'
+import FriendCodeBox from '../components/FriendCodeBox'
 import PracticeTile from '../components/PracticeTile'
 import { visibleQuestions, isExamListed } from '../content/regents-exams/hiddenQuestions'
 
@@ -442,6 +445,20 @@ function loadExam(id) {
   return data?.default ?? data
 }
 
+const EXAMS_BY_SUBJECT = {
+  [SUBJECTS.LIVING_ENVIRONMENT]: LE_EXAMS,
+  [SUBJECTS.EARTH_SCIENCE]:      ES_EXAMS,
+  [SUBJECTS.CHEMISTRY]:          CHEM_EXAMS,
+  [SUBJECTS.PHYSICS]:            PHYS_EXAMS,
+  [SUBJECTS.ALGEBRA_1]:          A1_EXAMS,
+  [SUBJECTS.ALGEBRA_2]:          A2_EXAMS,
+  [SUBJECTS.GEOMETRY]:           GEO_EXAMS,
+  [SUBJECTS.LIFE_SCIENCE]:       LS_EXAMS,
+  [SUBJECTS.ENGLISH]:            ENG_EXAMS,
+  [SUBJECTS.GLOBAL_HISTORY]:     GH_EXAMS,
+  [SUBJECTS.US_HISTORY]:         USH_EXAMS,
+}
+
 export default function ExamPickerScreen({ navigation }) {
   const { C } = useTheme()
   const { subject } = useSubject()
@@ -450,19 +467,6 @@ export default function ExamPickerScreen({ navigation }) {
 
   useFocusEffect(React.useCallback(() => { refresh() }, []))
 
-  const EXAMS_BY_SUBJECT = {
-    [SUBJECTS.LIVING_ENVIRONMENT]: LE_EXAMS,
-    [SUBJECTS.EARTH_SCIENCE]:      ES_EXAMS,
-    [SUBJECTS.CHEMISTRY]:          CHEM_EXAMS,
-    [SUBJECTS.PHYSICS]:            PHYS_EXAMS,
-    [SUBJECTS.ALGEBRA_1]:          A1_EXAMS,
-    [SUBJECTS.ALGEBRA_2]:          A2_EXAMS,
-    [SUBJECTS.GEOMETRY]:           GEO_EXAMS,
-    [SUBJECTS.LIFE_SCIENCE]:       LS_EXAMS,
-    [SUBJECTS.ENGLISH]:            ENG_EXAMS,
-    [SUBJECTS.GLOBAL_HISTORY]:     GH_EXAMS,
-    [SUBJECTS.US_HISTORY]:         USH_EXAMS,
-  }
   const exams = React.useMemo(() => {
     const rawList = EXAMS_BY_SUBJECT[subject] ?? LE_EXAMS
     const list = rawList
@@ -498,6 +502,25 @@ export default function ExamPickerScreen({ navigation }) {
     } catch (e) {
       Alert.alert('Could not load exam', e.message)
     }
+  }
+
+  // A friend's quiz code (utils/shareCode.js). Returns what to tell the student
+  // when it can't be opened.
+  function openFriendCode(text) {
+    const quiz = readShareCode(text)
+    if (!quiz) return 'That code doesn’t look right. Check each letter and number.'
+    const notHere = 'We can’t find that quiz. Check the code, and make sure you both have the latest Regentify.'
+    if (quiz.kind === 'lesson') {
+      if (!quiz.quizParams) return notHere
+      runPractice(...lessonRoute(quiz.quizParams))
+      return null
+    }
+    const exam = (EXAMS_BY_SUBJECT[quiz.subject] ?? []).find((e) => e.label === quiz.label)
+    const data = exam && loadExam(exam.id)
+    const questions = visibleQuestions(data)
+    if (!data || !isExamListed(data) || !quiz.matches(questions)) return notHere
+    navigation.navigate('Exam', { exam, questions, subject: quiz.subject })
+    return null
   }
 
   // Reopen the saved last attempt in read-only review mode.
@@ -552,6 +575,7 @@ export default function ExamPickerScreen({ navigation }) {
 
   const PracticeHeader = (
     <View style={{ marginBottom: 8 }}>
+      <FriendCodeBox onOpen={openFriendCode} />
       <Text style={[T.label, { color: C.textMuted, textTransform: 'none', letterSpacing: 0, fontSize: 13, marginBottom: 10 }]}>Quick Practice</Text>
       <View style={s.practiceGrid}>
         <PracticeTile icon="⚡" label={'Quick\nQuiz'} color={C.brand} darkColor={C.brandDark} onPress={practiceQuiz} />
@@ -589,6 +613,7 @@ export default function ExamPickerScreen({ navigation }) {
         contentContainerStyle={s.list}
         ListHeaderComponent={PracticeHeader}
         showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
         initialNumToRender={10}
         maxToRenderPerBatch={10}
         windowSize={5}
