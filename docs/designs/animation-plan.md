@@ -17,6 +17,7 @@ Scope: `mobile/` only. Native, web PWA and iPhone Duo must all work.
 | 4 Rewards travel | ✅ | RewardFlight (RP → top bar), streak flicker, LevelUpCelebration |
 | 5 Reggie alive | ✅ code-only | AnimatedReggie (breathe/blink/pose cross-fade), useReggieReaction. **Rive version still needs art.** |
 | 7 Reggie, jointed | ✅ code-only | ReggieRig: the same SVG cut into layers, so arms, tail, cap, pupil, lids and mouth move on their own (`reggieMoves.js` holds the choreography). He answers taps, stands by the current lesson on Home, coaches the "Learn it first" question, and gives tips in a lesson. Not yet measured on an older phone. |
+| 8 Opening and setup | ✅ code-only | `LaunchReveal`: the launch screen is Reggie's face, asleep; he wakes and we go in through his pupil. About 0.6 s for a returning student, about 1.7 s on a first visit, a short fade under Reduce Motion. Its first frame must match `SplashScreenLogo` and `splash-icon.png`. `SetupScreen` teaches one idea before it asks for an account. Not yet checked on an iPhone. |
 | 6 Guardrails | ✅ | Reduce Motion verified on every surface (web, `prefers-reduced-motion`); fold/unfold mid-celebration responsive at Duo sizes; Home idle ≈61 commits/s on web (same as before the work) |
 
 In-app toggles shipped (§5.4): Profile → Settings → **Sound Effects** and **Reduce Animations** (device-level; the OS Reduce Motion setting still wins and locks the switch on).

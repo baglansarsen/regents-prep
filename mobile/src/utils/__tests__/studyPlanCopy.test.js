@@ -90,6 +90,12 @@ describe('planProgressLine', () => {
     expect(planProgressLine(plan(), { committedAt: lateTonight, today: TODAY }))
       .toBe('Week 1 of 33 · Ahead of pace')
   })
+  test('nobody is behind on the day they set the goal', () => {
+    const p = { ...plan(), pace: { status: 'behind', shortfallLessons: 12 } }
+    const at = (d) => new Date(2026, 10, d, 9).toISOString()
+    expect(planProgressLine(p, { committedAt: at(8), today: TODAY })).toBe('Week 1 of 33')
+    expect(planProgressLine(p, { committedAt: at(7), today: TODAY })).toBe('Week 1 of 33 · 12 lessons behind')
+  })
   test('without a commit date it is just the pace', () => {
     expect(planProgressLine(plan(), { today: TODAY })).toBe('Ahead of pace')
   })

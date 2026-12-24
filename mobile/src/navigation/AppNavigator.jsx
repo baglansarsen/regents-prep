@@ -8,6 +8,7 @@ import { doc, getDoc } from 'firebase/firestore'
 import { db } from '../firebase'
 import { useAuthContext } from '../context/AuthContext'
 import { useTheme } from '../context/ThemeContext'
+import { useSetupGate } from '../hooks/useSetupGate'
 import { PETS_ENABLED } from '../config/features'
 
 // expo-system-ui is a native module: guard it so Expo Go / tests never crash.
@@ -15,8 +16,7 @@ let SystemUI = null
 try { SystemUI = require('expo-system-ui') } catch { SystemUI = null }
 
 import LoginScreen              from '../screens/LoginScreen'
-import SchoolOnboardingScreen   from '../screens/SchoolOnboardingScreen'
-import ReggieOnboardingScreen   from '../screens/ReggieOnboardingScreen'
+import SetupScreen              from '../screens/SetupScreen'
 import PetPickerScreen, { petChosenKey } from '../screens/PetPickerScreen'
 import TabNavigator             from './TabNavigator'
 import FriendsStack             from './FriendsStack'
@@ -29,15 +29,8 @@ import PetEvolutionScreen       from '../screens/PetEvolutionScreen'
 
 const Stack = createNativeStackNavigator()
 
-function subjectChosenKey(uid) {
-  return `@subject_chosen_v1_${uid}`
-}
-
-function schoolChosenKey(uid) {
-  return `@school_chosen_v1_${uid}`
-}
-
-export default function AppNavigator() {
+/** onReady: called once, when the first screen (not the spinner) is rendered. */
+export default function AppNavigator({ onReady }) {
   const { user, loading } = useAuthContext()
   const { C, isDark, themeChosen } = useTheme()
   const readableStyle = useReadableContentStyle()
@@ -49,70 +42,35 @@ export default function AppNavigator() {
     SystemUI?.setBackgroundColorAsync?.(C.bg)?.catch?.(() => {})
   }, [C.bg])
 
+  const { loading: setupLoading, needsSetup, knownDevice, completeSetup } = useSetupGate(user)
+
   // null = still checking, true/false = resolved
-  const [petChosen,      setPetChosen]      = useState(null)
-  const [subjectChosen,  setSubjectChosen]  = useState(null)
-  const [schoolChosen,   setSchoolChosen]   = useState(null)
+  const [petChosen, setPetChosen] = useState(null)
 
   useEffect(() => {
-    if (!user) {
-      setPetChosen(null)
-      setSubjectChosen(null)
-      setSchoolChosen(null)
-      return
-    }
-    if (user.isAnonymous) {
-      // Guests still need subject + goal onboarding — skipping it silently leaves them
-      // on the Living Environment default (SubjectContext.js), the wrong course for
-      // most students. School stays skipped: it writes leaderboard/{uid}, and throwaway
-      // guest accounts shouldn't land on school leaderboards. They get asked on convert.
-      setPetChosen(true)
-      setSchoolChosen(true)
-      AsyncStorage.getItem(subjectChosenKey(user.uid))
-        .then((v) => setSubjectChosen(!!v))
-        .catch(() => setSubjectChosen(false))
-      return
-    }
-    async function checkFlags() {
+    if (!user) { setPetChosen(null); return }
+    if (!PETS_ENABLED || user.isAnonymous) { setPetChosen(true); return }
+    async function checkPet() {
       try {
-        const [petVal, subVal, schVal] = await Promise.all([
-          AsyncStorage.getItem(petChosenKey(user.uid)),
-          AsyncStorage.getItem(subjectChosenKey(user.uid)),
-          AsyncStorage.getItem(schoolChosenKey(user.uid)),
-        ])
-
-        // Fallback to Firestore for flags missing from AsyncStorage (new device / reinstall)
-        const [petSnap, subSnap, schSnap] = await Promise.all([
-          !petVal ? getDoc(doc(db, 'users', user.uid, 'meta', 'pet')) : Promise.resolve(null),
-          !subVal ? getDoc(doc(db, 'users', user.uid, 'meta', 'subject')) : Promise.resolve(null),
-          !schVal ? getDoc(doc(db, 'users', user.uid, 'meta', 'school')) : Promise.resolve(null),
-        ])
-
-        const petDone = !!petVal || petSnap?.exists()
-        const subDone = !!subVal || subSnap?.exists()
-        const schDone = !!schVal || schSnap?.exists()
-
-        // Re-stamp AsyncStorage so next launch is instant
-        if (petDone && !petVal) AsyncStorage.setItem(petChosenKey(user.uid), '1').catch(() => {})
-        if (subDone && !subVal) AsyncStorage.setItem(subjectChosenKey(user.uid), '1').catch(() => {})
-        if (schDone && !schVal) AsyncStorage.setItem(schoolChosenKey(user.uid), '1').catch(() => {})
-
-        setPetChosen(petDone)
-        setSubjectChosen(subDone)
-        setSchoolChosen(schDone)
+        let done = !!(await AsyncStorage.getItem(petChosenKey(user.uid)))
+        if (!done) {
+          // New phone or reinstall: fall back to the account, and remember it here
+          done = (await getDoc(doc(db, 'users', user.uid, 'meta', 'pet'))).exists()
+          if (done) AsyncStorage.setItem(petChosenKey(user.uid), '1').catch(() => {})
+        }
+        setPetChosen(done)
       } catch {
         setPetChosen(false)
-        setSubjectChosen(false)
-        setSchoolChosen(false)
       }
     }
-    checkFlags()
+    checkPet()
   }, [user])
 
   const isLoading =
     (loading && !user) ||
     themeChosen === null ||
-    (!!user && (petChosen === null || subjectChosen === null || schoolChosen === null))
+    setupLoading ||
+    (!!user && petChosen === null)
 
   const [forceLoad, setForceLoad] = useState(false)
 
@@ -123,13 +81,19 @@ export default function AppNavigator() {
     }
   }, [isLoading])
 
-  if (isLoading && !forceLoad) {
+  const showApp = !isLoading || forceLoad
+  useEffect(() => { if (showApp) onReady?.() }, [showApp])
+
+  if (!showApp) {
     return (
       <View style={[s.loader, { backgroundColor: C.bg }]}>
         <ActivityIndicator size="large" color={C.brand} />
       </View>
     )
   }
+
+  const login = <Stack.Screen key="login" name="Login" component={LoginScreen} />
+  const setup = <Stack.Screen key="setup" name="Setup" component={SetupScreen} />
 
   return (
     <NavigationContainer
@@ -147,46 +111,21 @@ export default function AppNavigator() {
     >
       <Stack.Navigator screenOptions={{ headerShown: false, animation: 'fade', contentStyle: readableStyle }}>
 
-        {/* ── 1. Auth flow (theme picker onboarding removed — dark by default) ── */}
         {!user ? (
-          <Stack.Screen name="Login" component={LoginScreen} />
+          // The first screen listed is the one that opens.
+          knownDevice ? [login, setup] : [setup, login]
 
         ) : (PETS_ENABLED && !petChosen) ? (
-          /* ── 3. Pet picker — once per user (hidden while pets are disabled) ── */
           <Stack.Screen name="PetPicker" options={{ animation: 'slide_from_bottom' }}>
             {(props) => <PetPickerScreen {...props} onComplete={() => setPetChosen(true)} />}
           </Stack.Screen>
 
-        ) : !subjectChosen ? (
-          /* ── 4. Reggie-led onboarding — intro, subject, exam date, goal ──── */
-          <Stack.Screen name="ReggieOnboarding" options={{ animation: 'fade' }}>
-            {(props) => (
-              <ReggieOnboardingScreen
-                {...props}
-                onComplete={async () => {
-                  await AsyncStorage.setItem(subjectChosenKey(user.uid), '1')
-                  setSubjectChosen(true)
-                }}
-              />
-            )}
-          </Stack.Screen>
-
-        ) : !schoolChosen ? (
-          /* ── 5. School picker — once per user ───────────────────────────── */
-          <Stack.Screen name="SchoolOnboarding" options={{ animation: 'fade' }}>
-            {(props) => (
-              <SchoolOnboardingScreen
-                {...props}
-                onComplete={async () => {
-                  await AsyncStorage.setItem(schoolChosenKey(user.uid), '1')
-                  setSchoolChosen(true)
-                }}
-              />
-            )}
+        ) : needsSetup ? (
+          <Stack.Screen name="FinishSetup">
+            {() => <SetupScreen signedIn onComplete={completeSetup} />}
           </Stack.Screen>
 
         ) : (
-          /* ── 6. Main app ──────────────────────────────────────────────────── */
           <>
             {/* Tabs stay full-width: the tab stacks constrain their own content,
                 and TourHost/celebration overlays need window-sized coords. */}

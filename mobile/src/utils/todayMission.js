@@ -42,6 +42,7 @@ const ICONS = {
  * @param {boolean} args.level0Snoozed — student dismissed Level 0 for today ("Not now")
  * @param {boolean} args.hasNextLesson — an unlocked, incomplete lesson exists (firstActiveLesson)
  * @param {string|null} args.nextLessonTopic — topic of that lesson, for the plan's "learn" task
+ * @param {boolean} args.nextLessonTaught — that lesson opens with teaching ("Learn it first")
  * @param {boolean} args.trapAvailable — today's Daily Trap question exists and hasn't been played
  * @param {boolean} args.streakAtRisk  — streak would break today (no freeze, hasn't studied)
  * @param {number}  args.streakDays    — current streak length, for the urgency copy
@@ -71,6 +72,7 @@ export function pickTodayMission({
   level0Snoozed        = false,
   hasNextLesson        = true,
   nextLessonTopic      = null,
+  nextLessonTaught     = false,
   trapAvailable        = false,
   streakAtRisk         = false,
   streakDays           = 0,
@@ -80,7 +82,7 @@ export function pickTodayMission({
 } = {}) {
   const mission = pickBase({
     hasGoal, coldStart, daysToExam, hasTakenPracticeExam, dueCount, weakestUnit,
-    needsLevel0, mathSubject, level0Snoozed, hasNextLesson, nextLessonTopic, trapAvailable,
+    needsLevel0, mathSubject, level0Snoozed, hasNextLesson, nextLessonTopic, nextLessonTaught, trapAvailable,
     passedGoalMonth, passedGoalOutcome, planPhase,
   })
   // Streak pressure decorates whichever action already won — it never changes
@@ -94,7 +96,7 @@ export function pickTodayMission({
 
 function pickBase({
   hasGoal, coldStart, daysToExam, hasTakenPracticeExam, dueCount, weakestUnit,
-  needsLevel0, mathSubject, level0Snoozed, hasNextLesson, nextLessonTopic, trapAvailable,
+  needsLevel0, mathSubject, level0Snoozed, hasNextLesson, nextLessonTopic, nextLessonTaught, trapAvailable,
   passedGoalMonth = null,
   passedGoalOutcome = null,   // 'took' | 'missed' | 'moved' once the student answers
   planPhase = null,   // utils/studyPlan phase; null keeps the original ladder
@@ -173,7 +175,21 @@ function pickBase({
     }
   }
 
-  // ③ Cold start — student has a goal but no data to estimate from yet
+  // ③ Cold start — student has a goal but no data to estimate from yet.
+  // Teach before testing: the checkup waits when the first lesson can teach.
+  if (coldStart && hasNextLesson && nextLessonTaught) {
+    return {
+      id:               'first_lesson',
+      icon:             '📖',
+      title:            'Start your first lesson',
+      subtitle:         'Learn the idea first, then try the questions.',
+      cta:              'Start Lesson',
+      priority:         2,
+      actionType:       'next_lesson',
+      topic:            nextLessonTopic,
+      estimatedMinutes: 5,
+    }
+  }
   if (coldStart) {
     return {
       id:               'checkup',
@@ -378,6 +394,7 @@ export function buildTodayPlan({
   dueCount             = 0,
   weakestUnit          = null,
   nextLessonTopic      = null,
+  nextLessonTaught     = false,
   predicted            = null,
   target               = null,
   band                 = 'steady',
@@ -396,7 +413,7 @@ export function buildTodayPlan({
 } = {}) {
   const lead = pickTodayMission({
     hasGoal, coldStart, daysToExam, hasTakenPracticeExam, dueCount, weakestUnit,
-    needsLevel0, mathSubject, level0Snoozed, hasNextLesson, nextLessonTopic, trapAvailable,
+    needsLevel0, mathSubject, level0Snoozed, hasNextLesson, nextLessonTopic, nextLessonTaught, trapAvailable,
     streakAtRisk, streakDays, planPhase, passedGoalMonth, passedGoalOutcome,
   })
 

@@ -1,40 +1,29 @@
-import React, { useState, useRef, useEffect } from 'react'
+import React, { useState, useRef } from 'react'
 import {
   View, Text, TextInput, TouchableOpacity, StyleSheet,
   KeyboardAvoidingView, Platform, ScrollView, ActivityIndicator, Alert, Image, Animated,
 } from 'react-native'
 import { Ionicons } from '@expo/vector-icons'
 import { SafeAreaView } from 'react-native-safe-area-context'
-import * as AppleAuthentication from 'expo-apple-authentication'
 import { useTheme } from '../context/ThemeContext'
 import { useAuth } from '../hooks/useAuth'
 import { T, duoBtnOutline, cardShadow } from '../styles/duo'
 import PressableDuo from '../motion/PressableDuo'
+import SignInButtons from '../components/SignInButtons'
 
 
-export default function LoginScreen({ navigation }) {
+export default function LoginScreen({ navigation, route }) {
   const { C } = useTheme()
-  const { signInWithEmail, signUpWithEmail, signInAsGuest, signInWithApple, signInWithGoogle } = useAuth()
+  const { signInWithEmail, signUpWithEmail, signInAsGuest } = useAuth()
 
-  const [mode, setMode]         = useState('login')
+  const [mode, setMode]         = useState(route?.params?.mode ?? 'login')
   const [email, setEmail]       = useState('')
   const [password, setPassword] = useState('')
   const [name, setName]         = useState('')
   const [loading, setLoading]   = useState(false)
   const [focusedField, setFocusedField] = useState(null)
-  const [appleAvailable, setAppleAvailable] = useState(false)
 
-  // Sign in with Apple is iOS 13+ only; show the button only where it's supported.
-  useEffect(() => {
-    let mounted = true
-    AppleAuthentication.isAvailableAsync()
-      .then((ok) => { if (mounted) setAppleAvailable(ok) })
-      .catch(() => {})
-    return () => { mounted = false }
-  }, [])
-
-  const googleScale = useRef(new Animated.Value(1)).current
-  const guestScale  = useRef(new Animated.Value(1)).current
+  const guestScale = useRef(new Animated.Value(1)).current
 
   async function handleSubmit() {
     if (!email.trim() || !password.trim()) {
@@ -64,19 +53,9 @@ export default function LoginScreen({ navigation }) {
     finally { setLoading(false) }
   }
 
-  async function handleApple() {
+  async function runSignIn(attempt) {
     setLoading(true)
-    try {
-      await signInWithApple()
-    } catch (e) {
-      // User closed the sheet — don't show an error. expo-apple-authentication 7.x
-      // rejects with ERR_REQUEST_CANCELED; older/native variants use ERR_CANCELED.
-      if (e.code !== 'ERR_REQUEST_CANCELED' && e.code !== 'ERR_CANCELED') {
-        Alert.alert('Sign in failed', e.message)
-      }
-    } finally {
-      setLoading(false)
-    }
+    try { await attempt() } finally { setLoading(false) }
   }
 
   const s = makeStyles(C)
@@ -85,6 +64,12 @@ export default function LoginScreen({ navigation }) {
     <SafeAreaView style={s.safe}>
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
         <ScrollView contentContainerStyle={s.scroll} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
+
+          {navigation.canGoBack() && (
+            <TouchableOpacity onPress={navigation.goBack} style={s.back} accessibilityRole="button" accessibilityLabel="Back">
+              <Ionicons name="chevron-back" size={26} color={C.textMuted} />
+            </TouchableOpacity>
+          )}
 
           {/* Hero */}
           <View style={s.hero}>
@@ -201,48 +186,7 @@ export default function LoginScreen({ navigation }) {
             <View style={s.divLine} />
           </View>
 
-          {/* Apple Sign-In — grouped with Google; required by App Store Guideline 4.8. */}
-          {appleAvailable && Platform.OS === 'ios' && (
-            <AppleAuthentication.AppleAuthenticationButton
-              buttonType={AppleAuthentication.AppleAuthenticationButtonType.SIGN_IN}
-              buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
-              cornerRadius={14}
-              style={s.appleBtn}
-              onPress={handleApple}
-            />
-          )}
-
-          {/* Google Sign-In */}
-          <Animated.View style={{ transform: [{ scale: googleScale }], width: '100%' }}>
-            <TouchableOpacity accessibilityRole="button"
-              style={[s.googleBtn, { width: '100%' }]}
-              onPress={async () => {
-                setLoading(true)
-                try { await signInWithGoogle() }
-                catch (e) { Alert.alert('Sign in failed', e.message) }
-                finally { setLoading(false) }
-              }}
-              disabled={loading}
-              onPressIn={() => {
-                Animated.timing(googleScale, {
-                  toValue: 0.96,
-                  duration: 80,
-                  useNativeDriver: true,
-                }).start()
-              }}
-              onPressOut={() => {
-                Animated.spring(googleScale, {
-                  toValue: 1,
-                  tension: 180,
-                  friction: 12,
-                  useNativeDriver: true,
-                }).start()
-              }}
-            >
-              <Text style={s.googleG}>G</Text>
-              <Text style={[T.btn, { color: '#3c4043', fontSize: 14 }]}>CONTINUE WITH GOOGLE</Text>
-            </TouchableOpacity>
-          </Animated.View>
+          <SignInButtons disabled={loading} run={runSignIn} />
 
           <Animated.View style={{ transform: [{ scale: guestScale }], width: '100%' }}>
             <TouchableOpacity accessibilityRole="button"
@@ -269,7 +213,7 @@ export default function LoginScreen({ navigation }) {
             </TouchableOpacity>
           </Animated.View>
           <Text style={[T.label, { color: C.textDim, textAlign: 'center', marginTop: 10, textTransform: 'none', letterSpacing: 0 }]}>
-            Progress saved locally. Link an account any time.
+            Without an account, your progress stays on this phone only.
           </Text>
 
           <View style={{ height: 32 }} />
@@ -283,6 +227,7 @@ function makeStyles(C) {
   return StyleSheet.create({
     safe:       { flex: 1, backgroundColor: C.bg },
     scroll:     { flexGrow: 1, padding: 24, paddingTop: 16 },
+    back:       { position: 'absolute', top: 8, left: 12, width: 44, height: 44, alignItems: 'center', justifyContent: 'center', zIndex: 1 },
     hero:       { alignItems: 'center', marginBottom: 32, marginTop: 8 },
     logo:       { width: 100, height: 100, borderRadius: 22 },
     toggle:     { flexDirection: 'row', backgroundColor: C.surface2, borderRadius: 14, padding: 4, marginBottom: 24 },
@@ -293,12 +238,5 @@ function makeStyles(C) {
     input:      { flex: 1, paddingVertical: 14, color: C.text, fontFamily: 'Nunito_600SemiBold', fontSize: 15 },
     divider:    { flexDirection: 'row', alignItems: 'center', marginVertical: 22, gap: 12 },
     divLine:    { flex: 1, height: 1.5, backgroundColor: C.border },
-    googleBtn:  {
-      flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10,
-      backgroundColor: '#fff', borderRadius: 14, paddingVertical: 14,
-      borderWidth: 1.5, borderColor: '#dadce0',
-    },
-    googleG:    { fontSize: 18, fontWeight: '700', color: '#4285F4', width: 20, textAlign: 'center' },
-    appleBtn:   { width: '100%', height: 52, marginBottom: 10 },
   })
 }

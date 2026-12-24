@@ -33,7 +33,8 @@ const feet = (pose) => pose === 'sleep'
   : `<ellipse cx="214" cy="416" rx="38" ry="17" fill="${C.yellowDk}"/><ellipse cx="296" cy="416" rx="38" ry="17" fill="${C.yellow}"/>`
 const bodyShape = () => `<path d="${BODY}" fill="url(#bodyG)"/><path d="M252 412 C198 412 152 376 136 326 C150 360 196 384 252 384 C308 384 354 360 368 326 C352 376 306 412 252 412 Z" fill="${C.shade}" opacity=".55"/>`
 const belly = () => `<ellipse cx="256" cy="320" rx="86" ry="82" fill="${C.belly}"/><path d="M196 286 q-22 30 0 64" fill="none" stroke="${C.bellyEdge}" stroke-width="10" stroke-linecap="round"/>`
-const snout = () => `<ellipse cx="356" cy="288" rx="26" ry="22" fill="${C.body}"/><circle cx="372" cy="282" r="5" fill="${C.deep}"/>`
+const nostril = () => `<circle cx="372" cy="282" r="5" fill="${C.deep}"/>`
+const snout = () => `<ellipse cx="356" cy="288" rx="26" ry="22" fill="${C.body}"/>${nostril()}`
 
 function arm(key) {
   const F = C.body, S = C.shade
@@ -172,6 +173,7 @@ const LAYERS = {
   body: () => bodyShape() + belly() + snout(),
   feet,
   arm,
+  nostril,
   cap: () => cap(0),
   eyeWhite,
   pupil,

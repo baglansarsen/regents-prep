@@ -134,6 +134,8 @@ export function planProgressLine(plan, { committedAt = null, today } = {}) {
   if (start != null && now != null && exam > start && now >= start) {
     const totalWeeks = Math.max(1, Math.ceil((exam - start) / 7))
     const week = Math.min(totalWeeks, Math.floor((now - start) / 7) + 1)
+    // Nobody is behind on a plan they made today.
+    if (now === start && pace?.endsWith('behind')) pace = null
     return pace ? `Week ${week} of ${totalWeeks} · ${pace}` : `Week ${week} of ${totalWeeks}`
   }
   return pace

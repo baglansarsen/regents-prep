@@ -24,6 +24,12 @@ describe('pickTodayMission — priority cascade', () => {
     expect(typeof m.cta).toBe('string')
   })
 
+  test('② a first lesson that teaches comes before the checkup', () => {
+    const args = { hasGoal: true, coldStart: true, hasNextLesson: true, nextLessonTopic: 'Lines' }
+    expect(pickTodayMission({ ...args, nextLessonTaught: true })).toMatchObject({ id: 'first_lesson', actionType: 'next_lesson', topic: 'Lines' })
+    expect(pickTodayMission({ ...args, nextLessonTaught: false }).actionType).toBe('checkup')
+  })
+
   test('② checkup when goal is set but coldStart (ignores exam/mistakes/weakUnit)', () => {
     const m = pickTodayMission({
       hasGoal: true,

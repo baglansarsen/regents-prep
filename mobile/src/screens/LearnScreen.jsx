@@ -3,12 +3,11 @@ import { View, Text, TouchableOpacity, ScrollView, StyleSheet } from 'react-nati
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { T } from '../styles/duo'
+import GuidedChoices from '../components/GuidedChoices'
 import LessonFigure from '../components/LessonFigure'
 import PressableDuo from '../motion/PressableDuo'
-import AnswerChoice from '../motion/AnswerChoice'
 import ReactingReggie from '../motion/ReactingReggie'
 import SpeechBubble from '../motion/SpeechBubble'
-import { hapticSuccess, hapticTick } from '../utils/haptics'
 
 /**
  * "Learn it first": the idea, one worked example and one guided question,
@@ -28,13 +27,6 @@ export default function LearnScreen({ route, navigation }) {
   const coachLine = picked == null
     ? 'Your turn. This one isn’t scored, so take a guess if you’re not sure.'
     : `${tryIt.feedback[picked]}${solved ? '' : ' Try again.'}`
-
-  function pick(i) {
-    if (solved) return
-    setPicked(i)
-    if (i === tryIt.correct) hapticSuccess()
-    else hapticTick()
-  }
 
   // replace, not navigate: Back from the quiz should return to the path.
   const startQuiz = () => navigation.replace('Quiz', quizParams)
@@ -89,30 +81,7 @@ export default function LearnScreen({ route, navigation }) {
         <View style={s.card}>
           <Text style={s.problem}>{tryIt.question}</Text>
           {tryIt.figure && <LessonFigure figure={tryIt.figure} />}
-          {tryIt.choices.map((choice, i) => {
-            const isPicked = picked === i
-            const right = isPicked && solved
-            const wrong = isPicked && !solved
-            return (
-              <AnswerChoice key={choice} selected={isPicked} verdict={right ? 'correct' : wrong ? 'wrong' : null}>
-                <TouchableOpacity
-                  onPress={() => pick(i)}
-                  disabled={solved}
-                  activeOpacity={0.8}
-                  accessibilityRole="button"
-                  accessibilityLabel={choice}
-                  accessibilityState={{ selected: isPicked, disabled: solved }}
-                  style={[
-                    s.choice,
-                    right && { borderColor: C.correct, backgroundColor: C.correctBg },
-                    wrong && { borderColor: C.wrong, backgroundColor: C.wrongBg },
-                  ]}
-                >
-                  <Text style={s.choiceText}>{choice}</Text>
-                </TouchableOpacity>
-              </AnswerChoice>
-            )
-          })}
+          <GuidedChoices choices={tryIt.choices} correct={tryIt.correct} picked={picked} onPick={setPicked} />
           <View style={s.coach}>
             <ReactingReggie
               key={picked ?? 'intro'}
@@ -166,8 +135,6 @@ function makeStyles(C) {
     why:     { ...T.small, fontSize: 14, lineHeight: 20, color: C.textMuted },
     check:   { ...T.small, fontSize: 14, lineHeight: 20, color: C.text, borderTopWidth: 1, borderTopColor: C.border, paddingTop: 12 },
 
-    choice:  { borderWidth: 2, borderColor: C.border, borderRadius: 14, paddingVertical: 13, paddingHorizontal: 16, marginBottom: 10 },
-    choiceText: { ...T.body, fontSize: 16, color: C.text },
     coach:   { flexDirection: 'row', alignItems: 'flex-end', gap: 12, marginTop: 8, marginLeft: -6 },
     coachBubble: { flex: 1, marginBottom: 14 },
 
