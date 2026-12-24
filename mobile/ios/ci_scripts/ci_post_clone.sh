@@ -39,16 +39,45 @@ echo "    mobile_dir: $mobile_dir"
 echo "    podfile_path: $podfile_path"
 echo "    package_json_path: $package_json_path"
 
-# Homebrew is preinstalled on Xcode Cloud runners.
-# Install Node 20 (matches Expo SDK 52 / RN 0.76) and CocoaPods.
-echo "==> Installing Node 20 and CocoaPods via Homebrew"
-brew install node@20
-brew link --overwrite --force node@20
-brew install cocoapods
+# Node comes straight from nodejs.org, not Homebrew: Homebrew disables old Node
+# formulas and has no prebuilt packages for Intel Macs, which Xcode Cloud may
+# assign, so `brew install` can fail the build.
+NODE_VERSION=24.24.0
+case "$(uname -m)" in
+  arm64)  node_arch=arm64 ;;
+  x86_64) node_arch=x64 ;;
+  *) echo "Unsupported runner architecture: $(uname -m)"; exit 1 ;;
+esac
+node_name="node-v$NODE_VERSION-darwin-$node_arch"
+node_root="$HOME/node"
 
-node --version
-npm --version
-pod --version
+echo "==> Installing $node_name from nodejs.org"
+mkdir -p "$node_root"
+cd "$node_root"
+curl -fsSL --retry 5 --retry-delay 5 -O "https://nodejs.org/dist/v$NODE_VERSION/$node_name.tar.gz"
+curl -fsSL --retry 5 --retry-delay 5 -O "https://nodejs.org/dist/v$NODE_VERSION/SHASUMS256.txt"
+grep " $node_name.tar.gz\$" SHASUMS256.txt | shasum -a 256 -c -
+tar -xzf "$node_name.tar.gz"
+node_bin="$node_root/$node_name/bin"
+export PATH="$node_bin:$PATH"
+
+# Xcode's build phases run later with their own PATH. .xcode.env.local is read
+# after .xcode.env, so this points them at the same Node.
+{
+  echo "export PATH=\"$node_bin:\$PATH\""
+  echo "export NODE_BINARY=\"$node_bin/node\""
+} > "$ios_dir/.xcode.env.local"
+
+# Keep the runner's own CocoaPods when it has one; upgrading it through
+# Homebrew can mean building it from source.
+echo "==> Checking CocoaPods"
+if ! command -v pod >/dev/null 2>&1; then
+  echo "    not found; installing via Homebrew"
+  HOMEBREW_NO_AUTO_UPDATE=1 brew install cocoapods
+fi
+
+echo "    runner: $(uname -m), macOS $(sw_vers -productVersion)"
+echo "    node $(node --version), npm $(npm --version), CocoaPods $(pod --version)"
 
 # Install JS dependencies (patch-package runs via postinstall).
 echo "==> npm ci in mobile/"
