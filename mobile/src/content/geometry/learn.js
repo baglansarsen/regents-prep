@@ -35,6 +35,10 @@ const parallelLines = (a, b, e, marks, label) => ({
 const px = (x) => 75 + x * 15
 const py = (y) => 115 - y * 15
 
+// Coordinate plane for the circle example: 1 unit = 12, origin at (80, 42).
+const cx = (x) => 80 + x * 12
+const cy = (y) => 42 - y * 12
+
 export const LEARN = {
   [TOPICS.LINES_ANGLES]: [
     {
@@ -174,6 +178,180 @@ export const LEARN = {
     },
   ],
 
+  [TOPICS.TRIANGLE_CONG]: [
+    {
+      title: 'Prove two triangles congruent',
+      idea: 'Congruent triangles have the same size and shape, so rigid motions can move one exactly onto the other. You don’t need to check all six pairs of sides and angles. Three pairs are enough, if they are the right three.',
+      note: 'These always work:\nSSS: three sides\nSAS: two sides and the angle between them\nASA or AAS: two angles and a matching side\nHL: the hypotenuse and a leg of right triangles\n\nThese do not: AAA shows only the same shape, and SSA can make two different triangles.\n\nThe order of the letters shows what matches. In △ABC ≅ △DEF, AB matches DE and ∠C matches ∠F.',
+      example: {
+        problem: 'AB ∥ DC and AB ≅ DC. Prove △ABC ≅ △CDA.',
+        figure: {
+          label: 'Quadrilateral ABCD with diagonal AC. Sides AB and DC are marked as congruent.',
+          width: 220, height: 130,
+          lines: [
+            { from: [60, 28], to: [195, 28] }, { from: [25, 102], to: [160, 102] },
+            { from: [60, 28], to: [25, 102] }, { from: [195, 28], to: [160, 102] },
+            { from: [60, 28], to: [160, 102], accent: true },
+            { from: [127, 23], to: [127, 33] }, { from: [92, 97], to: [92, 107] },
+          ],
+          labels: [
+            { at: [52, 20], text: 'A' }, { at: [198, 20], text: 'B' },
+            { at: [162, 119], text: 'C' }, { at: [14, 119], text: 'D' },
+          ],
+        },
+        steps: [
+          { math: 'AB ≅ CD', why: 'This is given. It is one pair of sides.' },
+          { math: '∠BAC ≅ ∠DCA', why: 'AB ∥ DC, so these alternate interior angles are equal.' },
+          { math: 'AC ≅ CA', why: 'Both triangles use this side, so it matches itself.' },
+          { math: '△ABC ≅ △CDA by SAS', why: 'The angle is between the two sides in each triangle.' },
+        ],
+        check: 'Check the letter order: A matches C, B matches D, and C matches A.',
+      },
+      tryIt: {
+        question: 'In △ABC and △DEF, ∠A ≅ ∠D and ∠B ≅ ∠E. Which extra fact proves △ABC ≅ △DEF?',
+        choices: ['∠C ≅ ∠F', 'AB ≅ EF', 'BC ≅ EF', 'AC ≅ DE'],
+        correct: 2,
+        feedback: [
+          'That is AAA. It shows the same shape, but one triangle could be larger. You need a side.',
+          'These sides don’t match. By the letter order, AB matches DE.',
+          'Yes. BC and EF match, so this is AAS: two angles and a matching side.',
+          'These sides don’t match. By the letter order, AC matches DF.',
+        ],
+      },
+      practice: [
+        'Quadrilateral MATH is congruent to quadrilateral WXYZ',
+        'Triangle ABC is mapped onto △A\'B\'C\' after a sequence of rigid motions',
+        'In the diagram below, a line reflection followed by a rotation maps △ABC onto △DEF',
+        'Given the information marked on the diagrams, which pair of triangles cannot',
+        'Triangles JOE and SAM are drawn such that ∠E ≅ ∠M',
+        'Triangle HUS is shown below. If point G is located on US',
+        'Parallelogram ABCD with diagonal DB is drawn below. Line segment EF',
+        'Triangles YEG and POM are two distinct non-right triangles',
+      ],
+      written: 'In the diagram, right triangle PQR is transformed by a sequence of rigid motions',
+    },
+    {
+      title: 'Midsegments and perpendicular bisectors',
+      idea: 'A midsegment joins the midpoints of two sides of a triangle. It is parallel to the third side and half as long.',
+      note: 'A perpendicular bisector crosses a segment at its midpoint and makes a right angle. Every point on it is the same distance from both ends of the segment. Joining such a point to the ends makes an isosceles triangle: two equal sides, with equal angles across from them.',
+      example: {
+        problem: 'D and E are the midpoints of AB and AC. DE = x + 4 and BC = 3x + 2. Find BC.',
+        figure: {
+          label: 'Triangle ABC with midsegment DE parallel to BC. DE is x plus 4 and BC is 3x plus 2.',
+          width: 220, height: 165,
+          lines: [
+            { from: [90, 20], to: [30, 140] }, { from: [90, 20], to: [190, 140] }, { from: [30, 140], to: [190, 140] },
+            { from: [60, 80], to: [140, 80], accent: true },
+          ],
+          points: [{ at: [60, 80], accent: true }, { at: [140, 80], accent: true }],
+          labels: [
+            { at: [86, 13], text: 'A' }, { at: [43, 80], text: 'D' }, { at: [147, 80], text: 'E' },
+            { at: [14, 146], text: 'B' }, { at: [196, 146], text: 'C' },
+            { at: [82, 73], text: 'x + 4', accent: true }, { at: [90, 157], text: '3x + 2' },
+          ],
+        },
+        steps: [
+          { math: 'BC = 2 · DE', why: 'DE is a midsegment, so it is half of BC.' },
+          { math: '3x + 2 = 2(x + 4)', why: 'Put in the expressions. The 2 multiplies all of DE.' },
+          { math: '3x + 2 = 2x + 8', why: 'Multiply out the parentheses.' },
+          { math: 'x = 6', why: 'Subtract 2x and 2 from both sides.' },
+          { math: 'BC = 3(6) + 2 = 20', why: 'The question asks for BC, not x.' },
+        ],
+        check: 'Check: DE = 6 + 4 = 10, and 10 is half of 20.',
+      },
+      tryIt: {
+        question: 'RT is the perpendicular bisector of PQ. RP = 13 and PT = 5. What is the perimeter of △PQR?',
+        figure: {
+          label: 'Triangle PQR with RT drawn from R to T, the midpoint of PQ, at a right angle. RP is 13 and PT is 5.',
+          width: 200, height: 165,
+          lines: [
+            { from: [100, 22], to: [50, 142] }, { from: [100, 22], to: [150, 142] }, { from: [50, 142], to: [150, 142] },
+            { from: [100, 22], to: [100, 142], accent: true },
+            { from: [100, 132], to: [110, 132], accent: true }, { from: [110, 132], to: [110, 142], accent: true },
+          ],
+          labels: [
+            { at: [96, 15], text: 'R' }, { at: [36, 148], text: 'P' }, { at: [155, 148], text: 'Q' }, { at: [96, 159], text: 'T' },
+            { at: [54, 82], text: '13' }, { at: [70, 157], text: '5' },
+          ],
+        },
+        choices: ['18', '26', '31', '36'],
+        correct: 3,
+        feedback: [
+          'That is only RP + PT. Go all the way around the triangle: RP, PQ and RQ.',
+          'That is RP + RQ. Add the third side, PQ.',
+          'You found RQ = 13. But PT is only half of PQ, so PQ = 10.',
+          'Yes. RQ = RP = 13 and PQ = 2 · 5 = 10, so the perimeter is 13 + 13 + 10 = 36.',
+        ],
+      },
+      practice: [
+        'In a diagram of triangle ABC, points D and E are the midpoints of CA and CB',
+        'In △ABC below, midsegment DE is drawn. If DE = x + 3',
+        'In the diagram of equilateral triangle ABC shown below, E and F are the midpoints',
+        'In △ABC below, DE is a midsegment, and BD ≅ DE',
+        'In quadrilateral ABCD, AB ∥ CD, and E, H, and F are the midpoints',
+        'In triangle ABC, CE is the perpendicular bisector of AEB',
+        'Segment AB is the perpendicular bisector of CD at point M',
+        'In triangle MAH, MT is the perpendicular bisector of AH',
+      ],
+    },
+  ],
+
+  [TOPICS.PROOFS_REASONING]: [
+    {
+      title: 'Know what proves a shape',
+      idea: 'To prove a shape is special, show a fact that only that kind of shape can have. A fact that other shapes share is not enough.',
+      note: 'Any one of these proves a parallelogram:\n• both pairs of opposite sides are parallel\n• both pairs of opposite sides are congruent\n• one pair of opposite sides is parallel and congruent\n• the diagonals bisect each other\n\nIf it is already a parallelogram:\nRectangle: a right angle, or congruent diagonals\nRhombus: two congruent sides that meet, or perpendicular diagonals\nSquare: one fact from each of those two lines\n\nTo show that lines are parallel, look for equal corresponding angles or equal alternate interior angles.',
+      example: {
+        problem: 'ABCD is a parallelogram, M is the midpoint of AB, and MD ≅ MC. Prove ABCD is a rectangle.',
+        figure: {
+          label: 'Parallelogram ABCD with M at the midpoint of the top side AB. Segments MD and MC are drawn to the bottom corners.',
+          width: 210, height: 140,
+          lines: [
+            { from: [35, 28], to: [175, 28] }, { from: [175, 28], to: [175, 112] },
+            { from: [175, 112], to: [35, 112] }, { from: [35, 112], to: [35, 28] },
+            { from: [105, 28], to: [35, 112], accent: true }, { from: [105, 28], to: [175, 112], accent: true },
+          ],
+          points: [{ at: [105, 28], accent: true }],
+          labels: [
+            { at: [22, 22], text: 'A' }, { at: [180, 22], text: 'B' }, { at: [180, 126], text: 'C' }, { at: [22, 126], text: 'D' },
+            { at: [100, 18], text: 'M', accent: true },
+          ],
+        },
+        steps: [
+          { math: 'AM ≅ BM', why: 'M is the midpoint of AB.' },
+          { math: 'AD ≅ BC', why: 'Opposite sides of a parallelogram are congruent.' },
+          { math: '△AMD ≅ △BMC by SSS', why: 'MD ≅ MC is given, so all three pairs of sides match.' },
+          { math: '∠A ≅ ∠B', why: 'Matching parts of congruent triangles are congruent. This reason is often shortened to CPCTC.' },
+          { math: 'm∠A = m∠B = 90°', why: 'AD ∥ BC, so ∠A and ∠B add up to 180°. They are equal, so each one is 90°.' },
+          { math: 'ABCD is a rectangle', why: 'It is a parallelogram with a right angle.' },
+        ],
+        check: 'Notice the plan: congruent triangles first, then matching parts, then the shape. Many exam proofs follow it.',
+      },
+      tryIt: {
+        question: 'PQRS is a rectangle. Which extra fact proves it is a square?',
+        choices: ['PR ≅ QS', 'PQ ≅ QR', 'PQ ∥ SR', '∠P ≅ ∠R'],
+        correct: 1,
+        feedback: [
+          'PR and QS are the diagonals. They are congruent in every rectangle, so this adds nothing new.',
+          'Yes. PQ and QR meet at Q. A rectangle with two congruent sides that meet is a square.',
+          'Opposite sides are parallel in every rectangle, so this adds nothing new.',
+          'All four angles are equal in every rectangle, so this adds nothing new.',
+        ],
+      },
+      practice: [
+        'In quadrilateral QRST, diagonals QS and RT intersect at M',
+        'In the diagram below, AC and BD intersect at E. Which information is always sufficient',
+        'If ABCD is a parallelogram, which additional information is sufficient',
+        'Parallelogram BETH, with diagonals BT and HE',
+        'Which congruence statement is sufficient to prove parallelogram MARK',
+        'Which information is not sufficient to prove that a parallelogram is a square',
+        'In the diagram, lines k and ℓ intersect lines m and n',
+        'Lines ℓ and m intersect lines n and p to create a shaded quadrilateral',
+      ],
+      written: 'Given: Parallelogram PQRS, QT ⊥ PS',
+    },
+  ],
+
   [TOPICS.SIMILARITY_RATIOS]: [
     {
       title: 'Dilate a figure or a line',
@@ -219,7 +397,7 @@ export const LEARN = {
         'If the line represented by y = −(1/4)x − 2 is dilated',
         'The line represented by 2y = x + 8 is dilated',
         'Line t is represented by the equation y = 2x − 1',
-        'The line 3x − 4y = 8 is transformed by a dilation',
+        'The line −3x + 4y = 8 is transformed by a dilation',
         'A line is dilated by a scale factor of 1/3 centered at a point on the line',
         'A line whose equation is y = −2x + 3 is dilated',
       ],
@@ -293,6 +471,58 @@ export const LEARN = {
         'In △ABC, DE is drawn such that D and E are on AB and AC',
       ],
       written: 'In the diagram, AE = 15, EB = 27, AF = 20, and FC = 36',
+    },
+  ],
+
+  [TOPICS.CIRCLE_EQUATIONS]: [
+    {
+      title: 'Find the center and radius of a circle',
+      idea: 'The equation (x − h)² + (y − k)² = r² is a circle with center (h, k) and radius r. If the equation is multiplied out, complete the square to get it back into this form.',
+      note: 'To complete the square, take half of the number in front of x, square it, and add the result to both sides. Then do the same for y.\n\nWatch the signs: (x + 3)² means the center’s x-coordinate is −3. The right side is r², so take its square root to find the radius.\n\nA tangent line touches the circle at one point. The radius is the distance from the center straight to that line.',
+      example: {
+        problem: 'Find the center and radius of the circle x² + y² − 4x + 6y = 12.',
+        figure: {
+          label: 'A circle on a set of axes with center (2, −3) and radius 5.',
+          width: 200, height: 165,
+          lines: [
+            { from: [cx(-6), cy(0)], to: [cx(9), cy(0)], muted: true },
+            { from: [cx(0), cy(3)], to: [cx(0), cy(-9)], muted: true },
+            ...polygon(60, cx(2), cy(-3), 60),
+            { from: [cx(2), cy(-3)], to: [cx(7), cy(-3)], accent: true },
+          ],
+          points: [{ at: [cx(2), cy(-3)], accent: true }],
+          labels: [{ at: [cx(2) - 4, cy(-3) + 20], text: '(2, −3)', accent: true }, { at: [cx(4.3), cy(-3) - 6], text: '5', accent: true }],
+        },
+        steps: [
+          { math: '(x² − 4x) + (y² + 6y) = 12', why: 'Group the x terms together and the y terms together.' },
+          { math: '(x² − 4x + 4) + (y² + 6y + 9) = 12 + 4 + 9', why: 'Half of −4 is −2, and (−2)² = 4. Half of 6 is 3, and 3² = 9. Add both numbers to both sides.' },
+          { math: '(x − 2)² + (y + 3)² = 25', why: 'Write each group as a square.' },
+          { math: 'Center (2, −3), radius 5', why: 'The signs in the center are the opposite of those in the parentheses, and √25 = 5.' },
+        ],
+        check: 'Check with the point 5 units above the center, (2, 2): 4 + 4 − 8 + 12 = 12.',
+      },
+      tryIt: {
+        question: 'What are the center and radius of the circle x² + y² + 10x − 2y = 10?',
+        choices: ['Center (5, −1), radius 6', 'Center (−5, 1), radius √10', 'Center (−5, 1), radius 6', 'Center (−5, 1), radius 36'],
+        correct: 2,
+        feedback: [
+          'The radius is right. The signs in the center are flipped: (x + 5)² gives −5, and (y − 1)² gives 1.',
+          'The center is right. When you add 25 and 1 on the left, add them on the right too.',
+          'Yes. (x + 5)² + (y − 1)² = 10 + 25 + 1 = 36, and √36 = 6.',
+          'The center is right. 36 is r², so take its square root.',
+        ],
+      },
+      practice: [
+        'The equation of a circle is x² + y² + 12x = −27',
+        'What are the coordinates of the center and length of the radius of the circle whose equation is x² + y² + 2x − 16y',
+        'What are the coordinates of the center and length of the radius of the circle whose equation is x² + y² − 12y',
+        'An equation of a circle is x² + y² − 6x + 2y = 14',
+        'What are the coordinates of the center and the length of the radius of the circle whose equation is x² − 16x + y² + 20y',
+        'What are the coordinates of the center and the length of the radius of the circle whose equation is x² + y² = 8x − 6y',
+        'What are the coordinates of the center and the length of the radius of the circle whose equation is x² + y² = 45',
+        'What is an equation of a circle whose center is at (2, −4)',
+      ],
+      written: 'The equation of a circle is x² + y² + 8x − 6y + 7 = 0',
     },
   ],
 }

@@ -203,18 +203,18 @@ export default {
     {
       "number": 12,
       "part": "A",
-      "text": "Line h is represented by the equation y = −(2/3)x − 4. Which equation represents the line that is perpendicular to line h and passes through the point (6,1)?",
+      "text": "Line h is represented by the equation y = (2/3)x − 4. Which equation represents the line that is perpendicular to line h and passes through the point (6,1)?",
       "choices": [
-        "y − 1 = −(2/3)(x − 6)",
-        "y − 1 = (3/2)(x − 6)",
-        "y + 1 = −(2/3)(x + 6)",
-        "y + 1 = (3/2)(x + 6)"
+        "y − 1 = (2/3)(x − 6)",
+        "y + 1 = (2/3)(x + 6)",
+        "y − 1 = −(3/2)(x − 6)",
+        "y + 1 = −(3/2)(x + 6)"
       ],
       "topic": "Coordinate Geometry",
       "subTopic": "Lines & Slope",
-      "correct": 1,
-      "explanation": "The slope of line h is −2/3, so a perpendicular line has the negative reciprocal slope 3/2; in point-slope form through (6,1): y − 1 = (3/2)(x − 6).",
-      "diveDeep": "Perpendicular slopes are negative reciprocals: flip the fraction and change the sign, so −2/3 becomes +3/2. Then use point-slope form y − y₁ = m(x − x₁) with the given point, being careful with signs: the point (6,1) produces (x − 6) and (y − 1), not (x + 6) or (y + 1). Two traps appear here at once — using the wrong (parallel) slope, and sign errors in plugging the point into point-slope form.",
+      "correct": 2,
+      "explanation": "The slope of line h is 2/3, so a perpendicular line has the negative reciprocal slope −3/2; in point-slope form through (6,1): y − 1 = −(3/2)(x − 6).",
+      "diveDeep": "Perpendicular slopes are negative reciprocals: flip the fraction and change the sign, so 2/3 becomes −3/2. Then use point-slope form y − y₁ = m(x − x₁) with the given point, being careful with signs: the point (6,1) produces (x − 6) and (y − 1), not (x + 6) or (y + 1). Two traps appear here at once — using the wrong (parallel) slope, and sign errors in plugging the point into point-slope form.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."
     },
@@ -241,14 +241,14 @@ export default {
       "part": "A",
       "text": "In △ABC below, midsegment DE is drawn. If DE = x + 3 and AC = 3x − 5, what is the length of DE?",
       "choices": [
-        "8",
-        "7",
+        "28",
         "14",
+        "7",
         "4"
       ],
       "topic": "Triangles & Congruence",
       "subTopic": "Triangle Congruence & Constructions",
-      "correct": 2,
+      "correct": 1,
       "explanation": "A midsegment is half as long as the third side: x + 3 = ½(3x − 5). Then 2x + 6 = 3x − 5, so x = 11 and DE = 11 + 3 = 14.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

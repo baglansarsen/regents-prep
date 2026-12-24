@@ -346,18 +346,18 @@ export default {
     {
       "number": 20,
       "part": "A",
-      "text": "What is an equation of a circle whose center is at (−2, 4) and is tangent to the line x = 2?",
+      "text": "What is an equation of a circle whose center is at (2, −4) and is tangent to the line x = −2?",
       "choices": [
-        "(x + 2)² + (y − 4)² = 4",
-        "(x + 2)² + (y − 4)² = 16",
         "(x − 2)² + (y + 4)² = 4",
-        "(x − 2)² + (y + 4)² = 16"
+        "(x − 2)² + (y + 4)² = 16",
+        "(x + 2)² + (y − 4)² = 4",
+        "(x + 2)² + (y − 4)² = 16"
       ],
       "topic": "Circles",
       "subTopic": "Equations of Circles",
       "correct": 1,
-      "explanation": "The center is (−2, 4) and the tangent line is x = 2. The radius is the horizontal distance |−2 − 2| = 4. Equation: (x + 2)² + (y − 4)² = 16.",
-      "diveDeep": "For a circle tangent to a vertical line x = k, the radius equals |x_center − k|. Here r = |−2 − 2| = 4, so r² = 16. Standard form: (x − h)² + (y − k)² = r². With center (−2, 4): (x − (−2))² + (y − 4)² = (x + 2)² + (y − 4)² = 16. The most common error is confusing the sign inside the parentheses — remember (x − h)² means h is the x-coordinate of the center, so center x = −2 gives (x + 2)², not (x − 2)².",
+      "explanation": "The center is (2, −4) and the tangent line is x = −2. The radius is the horizontal distance |2 − (−2)| = 4. Equation: (x − 2)² + (y + 4)² = 16.",
+      "diveDeep": "For a circle tangent to a vertical line x = k, the radius equals |x_center − k|. Here r = |2 − (−2)| = 4, so r² = 16. Standard form: (x − h)² + (y − k)² = r². With center (2, −4): (x − 2)² + (y − (−4))² = (x − 2)² + (y + 4)² = 16. The most common error is confusing the sign inside the parentheses — remember (x − h)² means h is the x-coordinate of the center, so center x = 2 gives (x − 2)², not (x + 2)².",
       "difficulty": 2,
       "difficultyRationale": "Basic application of circle properties."
     },
