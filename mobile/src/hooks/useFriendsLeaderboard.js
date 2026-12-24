@@ -1,7 +1,8 @@
 import { useState, useEffect, useCallback } from 'react'
-import { doc, getDoc, getDocs, setDoc, collection } from 'firebase/firestore'
+import { doc, getDoc, getDocs, collection } from 'firebase/firestore'
 import { db } from '../firebase'
 import { getWeekKey } from './useRP'
+import { nameForPerson, nicknameFor } from '../utils/nickname'
 
 /**
  * Fetches weekly XP for the current user + all their friends from
@@ -11,7 +12,7 @@ import { getWeekKey } from './useRP'
  * Stale weeklyXP (from a past week) is treated as 0 so the ranking
  * is always "this week only."
  */
-export function useFriendsLeaderboard(uid, user) {
+export function useFriendsLeaderboard(uid) {
   const [weeklyRanking, setWeeklyRanking] = useState([])
   const [loading,       setLoading]       = useState(false)
 
@@ -31,22 +32,14 @@ export function useFriendsLeaderboard(uid, user) {
         allUids.map((u) => getDoc(doc(db, 'leaderboard', u)).catch(() => null))
       )
 
-      // 3. Fetch friend display names from their friendCodes docs as fallback
-      //    (the friendCode doc was created with { uid, displayName } in useFriends)
-      const friendNameMap = {}
-      friendsSnap.docs.forEach((d) => {
-        const data = d.data()
-        friendNameMap[d.id] = data.displayName ?? null
-      })
+      // 3. Friends made before nicknames keep the name in my private friends list
+      const friendList = friendsSnap.docs.map((d) => ({ id: d.id, ...d.data() }))
 
       // 4. Build ranking rows
       const rows = allUids.map((u, i) => {
         const lb = lbDocs[i]?.exists() ? lbDocs[i].data() : {}
 
-        // Name priority: leaderboard doc > friends subcollection displayName > fallback
-        const name =
-          lb.displayName ??
-          (u === uid ? (user?.displayName ?? 'You') : (friendNameMap[u] ?? 'Friend'))
+        const name = u === uid ? nicknameFor(uid) : nameForPerson(u, friendList)
 
         // Reset stale weekly XP to 0 so past weeks don't pollute this week's rank
         const weeklyXP = lb.weekKey === week ? (lb.weeklyXP ?? 0) : 0
@@ -59,23 +52,11 @@ export function useFriendsLeaderboard(uid, user) {
       rows.sort((a, b) => b.weeklyXP - a.weeklyXP || b.totalXP - a.totalXP)
 
       setWeeklyRanking(rows)
-
-      // 6. Bootstrap own leaderboard doc with displayName if missing
-      if (user?.displayName) {
-        const ownLb = lbDocs[0]?.exists() ? lbDocs[0].data() : {}
-        if (!ownLb.displayName) {
-          setDoc(
-            doc(db, 'leaderboard', uid),
-            { displayName: user.displayName },
-            { merge: true },
-          ).catch(() => {})
-        }
-      }
     } catch (e) {
       console.warn('[useFriendsLeaderboard]', e)
     }
     setLoading(false)
-  }, [uid, user])
+  }, [uid])
 
   useEffect(() => { load() }, [load])
 

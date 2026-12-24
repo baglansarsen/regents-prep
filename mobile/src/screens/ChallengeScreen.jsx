@@ -4,6 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
 import { useSubject } from '../context/SubjectContext'
+import { nicknameFor } from '../utils/nickname'
 import { useChallenges } from '../hooks/useChallenges'
 import { getBattleQuestions, BATTLE_SIZE } from '../utils/battleQuestions'
 import { SUBJECT_META } from '../content/subjects'
@@ -24,12 +25,15 @@ export default function ChallengeScreen({ route, navigation }) {
   const { user } = useAuthContext()
   const uid = user?.uid
   const { subject } = useSubject()
-  const { createChallenge, submitResult, getChallenge } = useChallenges(uid, user)
+  const { createChallenge, submitResult, getChallenge } = useChallenges(uid)
 
   const [phase,     setPhase]     = useState('loading')   // 'loading' | 'intro' | 'playing' | 'submitting'
   const [questions, setQuestions] = useState([])
   const [challenge, setChallenge] = useState(null)        // responder's source doc
   const [battleSubject, setBattleSubject] = useState(subject)
+
+  // Never the name stored on the battle: older ones hold the student's real name.
+  const opponent = friendName ?? nicknameFor(challenge?.fromUid ?? friendUid)
 
   const [index,    setIndex]    = useState(0)
   const [selected, setSelected] = useState(null)
@@ -69,26 +73,25 @@ export default function ChallengeScreen({ route, navigation }) {
       await submitResult(challenge, finalScore)
       navigation.replace('ChallengeResult', {
         challengeId: challenge?.id ?? challengeId,
-        friendName: challenge?.fromName ?? friendName ?? 'Friend',
+        friendName: opponent,
         score: finalScore,
         friendScore: challenge?.fromScore ?? 0,
       })
     } else {
       const newId = await createChallenge({
         toUid: friendUid,
-        toName: friendName,
         subject: battleSubject,
         questions,
         fromScore: finalScore,
       })
       navigation.replace('ChallengeResult', {
         challengeId: newId,   // lets the result screen live-update when the friend finishes
-        friendName: friendName ?? 'Friend',
+        friendName: opponent,
         score: finalScore,
         friendScore: null,   // pending until the friend plays
       })
     }
-  }, [isResponder, challenge, challengeId, friendUid, friendName, battleSubject, questions, createChallenge, submitResult, navigation])
+  }, [isResponder, challenge, challengeId, friendUid, opponent, battleSubject, questions, createChallenge, submitResult, navigation])
 
   function onAnswer(choiceIdx) {
     if (selected !== null) return
@@ -140,13 +143,13 @@ export default function ChallengeScreen({ route, navigation }) {
           <Text style={s.emoji}>⚔️</Text>
           <Text style={s.title}>Battle</Text>
           <Text style={s.subtitle}>
-            {isResponder ? `${challenge?.fromName ?? friendName ?? 'Friend'} challenged you!` : `vs ${friendName ?? 'Friend'}`}
+            {isResponder ? `${opponent} challenged you!` : `vs ${opponent}`}
           </Text>
           <Text style={s.subjectChip}>{meta.icon ?? '📚'} {meta.name ?? 'Mixed'}</Text>
           <Text style={s.desc}>
             {BATTLE_SIZE} multiple-choice questions.{'\n'}
             {isResponder
-              ? `Beat ${challenge?.fromName ?? 'their'} score of ${challenge?.fromScore ?? 0}/${questions.length}!`
+              ? `Beat their score of ${challenge?.fromScore ?? 0}/${questions.length}!`
               : 'Your friend will play the same questions — highest score wins!'}
           </Text>
           <TouchableOpacity style={s.startBtn} onPress={() => setPhase('playing')} activeOpacity={0.85}>

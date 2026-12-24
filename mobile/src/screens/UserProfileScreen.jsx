@@ -8,6 +8,7 @@ import { doc, getDoc, getDocs, query, collection, orderBy, limit } from 'firebas
 import { db } from '../firebase'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
+import { nicknameFor } from '../utils/nickname'
 import { useFriends, timeAgo } from '../hooks/useFriends'
 import { getLevel } from '../hooks/useRP'
 import { getWeekKey } from '../hooks/useRP'
@@ -38,7 +39,7 @@ export default function UserProfileScreen({ route, navigation }) {
   const uid = user?.uid
   const isSelf = targetUid === uid
 
-  const { friends, sentRequests, sendRequestByUid } = useFriends(uid, user)
+  const { friends, sentRequests, sendRequestByUid } = useFriends(uid)
 
   // ── Remote data ───────────────────────────────────────────────────────────
   const [profile,  setProfile]  = useState(null)   // leaderboard doc
@@ -48,7 +49,7 @@ export default function UserProfileScreen({ route, navigation }) {
   useEffect(() => {
     ;(async () => {
       try {
-        // Public leaderboard doc: { displayName, rp  weeklyXP, weekKey }
+        // Public leaderboard doc: { xp, weeklyXP, weekKey }
         const lbSnap = await getDoc(doc(db, 'leaderboard', targetUid))
         setProfile(lbSnap.exists() ? lbSnap.data() : {})
 
@@ -69,7 +70,7 @@ export default function UserProfileScreen({ route, navigation }) {
   }, [targetUid])
 
   // ── Derived stats ─────────────────────────────────────────────────────────
-  const name      = profile?.displayName ?? paramName ?? 'Student'
+  const name      = paramName ?? nicknameFor(targetUid)
   const totalRP   = profile?.xp ?? 0
   const weeklyRP  = profile?.weekKey === getWeekKey() ? (profile?.weeklyXP ?? 0) : 0
   const level     = getLevel(totalRP)

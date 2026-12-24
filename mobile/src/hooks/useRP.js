@@ -2,7 +2,8 @@ import { useState, useEffect, useCallback, useRef } from 'react'
 import { Platform } from 'react-native'
 import { doc, getDoc, setDoc, increment } from 'firebase/firestore'
 import AsyncStorage from '@react-native-async-storage/async-storage'
-import { auth, db } from '../firebase'
+import { db } from '../firebase'
+import { nicknameFor } from '../utils/nickname'
 import { logActivity } from '../utils/activityLogger'
 
 const AS_KEY = '@regents_rp_v1'
@@ -224,7 +225,7 @@ export function useRP(uid) {
         lbUpdate.lastWeekXP  = lastWeekRP
         lbUpdate.lastWeekKey = lastWeekKey
       }
-      lbUpdate.displayName = auth.currentUser?.displayName ?? 'Student'
+      lbUpdate.displayName = nicknameFor(uid)
       lbUpdate.updatedAt   = Date.now()
       lbUpdate.platform    = Platform.OS   // 'ios' | 'android' — lets admin filter mobile vs web
       await setDoc(doc(db, 'leaderboard', uid), lbUpdate, { merge: true })

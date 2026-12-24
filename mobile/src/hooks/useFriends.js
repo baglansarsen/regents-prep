@@ -4,6 +4,7 @@ import {
   collection, query, where, orderBy, limit, serverTimestamp,
 } from 'firebase/firestore'
 import { db } from '../firebase'
+import { nicknameFor } from '../utils/nickname'
 
 // 6-char code from an unambiguous alphabet. The old
 // `Math.random().toString(36).substring(2, 8)` could return FEWER than 6 chars
@@ -27,7 +28,7 @@ export function timeAgo(ms) {
   return `${Math.floor(d / 86_400_000)}d ago`
 }
 
-export function useFriends(uid, user) {
+export function useFriends(uid) {
   const [friends,          setFriends]   = useState([])
   const [incomingRequests, setIncoming]  = useState([])
   const [sentRequests,     setSent]      = useState([])
@@ -68,7 +69,7 @@ export function useFriends(uid, user) {
     try {
       await setDoc(doc(db, 'friendCodes', code), {
         uid,
-        displayName: user?.displayName ?? 'Anonymous',
+        displayName: nicknameFor(uid),
       }, { merge: true })
     } catch {}
     setFriendCode(code)
@@ -201,16 +202,16 @@ export function useFriends(uid, user) {
 
       await addDoc(collection(db, 'friendRequests'), {
         fromUid: uid,
-        fromName: user?.displayName ?? 'Someone',
+        fromName: nicknameFor(uid),
         toUid: target.uid,
         status: 'pending',
         timestamp: serverTimestamp(),
       })
-      setSent((prev) => [...prev, { fromUid: uid, toUid: target.uid, toName: target.displayName }])
+      setSent((prev) => [...prev, { fromUid: uid, toUid: target.uid, toName: nicknameFor(target.uid) }])
     } catch (e) {
       setAddError(e.message)
     }
-  }, [uid, user])
+  }, [uid])
 
   // Send a friend request directly by UID (used from leaderboard / profile views)
   const sendRequestByUid = useCallback(async (toUid, toName) => {
@@ -224,7 +225,7 @@ export function useFriends(uid, user) {
     try {
       await addDoc(collection(db, 'friendRequests'), {
         fromUid: uid,
-        fromName: user?.displayName ?? 'Someone',
+        fromName: nicknameFor(uid),
         toUid,
         status: 'pending',
         timestamp: serverTimestamp(),
@@ -234,7 +235,7 @@ export function useFriends(uid, user) {
     } catch (e) {
       return 'error'
     }
-  }, [uid, user, friends, sentRequests])
+  }, [uid, friends, sentRequests])
 
   const acceptRequest = useCallback(async (request) => {
     try {
@@ -243,7 +244,7 @@ export function useFriends(uid, user) {
       // Add the requester to MY friends list (my own subtree — always allowed).
       await setDoc(doc(db, 'users', uid, 'friends', request.fromUid), {
         uid: request.fromUid,
-        displayName: request.fromName ?? 'Friend',
+        displayName: nicknameFor(request.fromUid),
         addedAt: serverTimestamp(),
       })
 
@@ -253,7 +254,7 @@ export function useFriends(uid, user) {
       // is one-sided, so surface the error rather than swallowing it.
       await setDoc(doc(db, 'users', request.fromUid, 'friends', uid), {
         uid,
-        displayName: user?.displayName ?? 'Friend',
+        displayName: nicknameFor(uid),
         addedAt: serverTimestamp(),
       })
 
@@ -264,7 +265,7 @@ export function useFriends(uid, user) {
       console.error('[useFriends] acceptRequest error:', e.message)
       return 'error'
     }
-  }, [uid, user])
+  }, [uid])
 
   const declineRequest = useCallback(async (request) => {
     try {

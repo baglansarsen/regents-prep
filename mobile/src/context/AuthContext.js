@@ -4,6 +4,7 @@ import { auth } from '../firebase'
 import { clearLocalUserData } from '../utils/clearLocalUserData'
 import { resetGlobalRP } from '../hooks/useRP'
 import { resetPendingProgress } from '../hooks/useProgress'
+import { replacePublicNames } from '../utils/publicIdentity'
 
 const AuthContext = createContext(null)
 
@@ -29,6 +30,7 @@ export function AuthProvider({ children }) {
       prevUserRef.current = u ?? null
       setUser(u)
       setLoading(false)
+      if (u?.uid) replacePublicNames(u.uid)
     })
     return unsub
   }, [])

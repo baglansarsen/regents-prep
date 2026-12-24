@@ -112,7 +112,7 @@ export default function SchoolOnboardingScreen({ navigation, onComplete }) {
       <View style={s.header}>
         <Text style={s.emoji}>🏫</Text>
         <Text style={s.title}>Welcome, {firstName}!</Text>
-        <Text style={s.subtitle}>Pick your school to join the leaderboard.</Text>
+        <Text style={s.subtitle}>Pick your school to join its leaderboard. Classmates see a nickname, not your name.</Text>
       </View>
 
       {/* GPS locate button */}

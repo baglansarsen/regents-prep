@@ -22,6 +22,7 @@ import {
 } from 'firebase/firestore'
 import { db } from '../firebase'
 import { getWeekKey } from './useRP'
+import { nicknameFor } from '../utils/nickname'
 
 // ── Tier definitions ──────────────────────────────────────────────────────────
 export const TIERS = ['bronze', 'silver', 'gold', 'diamond']
@@ -215,7 +216,7 @@ export function useLeague(uid) {
         const weekXP = data.weekKey === weekKey ? (data.weeklyXP ?? 0) : 0
         return {
           uid:         d.id,
-          displayName: data.displayName ?? 'Student',
+          displayName: nicknameFor(d.id),
           weeklyXP:    weekXP,
           rp:          data.xp ?? 0,
           xp:          data.xp ?? 0,

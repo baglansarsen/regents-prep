@@ -4,6 +4,7 @@ import {
   collection, query, where, serverTimestamp,
 } from 'firebase/firestore'
 import { db } from '../firebase'
+import { nicknameFor } from '../utils/nickname'
 
 /**
  * useChallenges — async same-set PvP battles via the `challenges` collection.
@@ -18,7 +19,7 @@ import { db } from '../firebase'
  * and their score (status 'pending'). The friend later plays the SAME set →
  * submitResult(...) records their score, computes the winner, marks 'complete'.
  */
-export function useChallenges(uid, user) {
+export function useChallenges(uid) {
   const [incoming,  setIncoming]  = useState([])   // pending, addressed to me, awaiting my play
   const [completed, setCompleted] = useState([])   // finished battles involving me
 
@@ -53,14 +54,14 @@ export function useChallenges(uid, user) {
   useEffect(() => { load() }, [load])
 
   // Challenger creates the battle after playing their round.
-  const createChallenge = useCallback(async ({ toUid, toName, subject, questions, fromScore }) => {
+  const createChallenge = useCallback(async ({ toUid, subject, questions, fromScore }) => {
     if (!uid) return null
     try {
       const ref = await addDoc(collection(db, 'challenges'), {
         fromUid:   uid,
-        fromName:  user?.displayName ?? 'Someone',
+        fromName:  nicknameFor(uid),
         toUid,
-        toName:    toName ?? 'Friend',
+        toName:    nicknameFor(toUid),
         subject:   subject ?? null,
         questions,
         fromScore,
@@ -74,7 +75,7 @@ export function useChallenges(uid, user) {
       console.error('[useChallenges] createChallenge error:', e.message)
       return null
     }
-  }, [uid, user])
+  }, [uid])
 
   // Friend submits their score; winner is computed and the battle closes.
   const submitResult = useCallback(async (challenge, toScore) => {

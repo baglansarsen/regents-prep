@@ -22,10 +22,10 @@ const DISPLAY_CAP = 25
  *   needs no composite index and stays cache-friendly. Sorting by weeklyXP
  *   happens client-side; FETCH_CAP bounds the read. Fine while school cohorts
  *   are small — revisit with a school+weeklyXP index if cohorts outgrow it.
- * - Rows expose only uid / displayName / weekly & total RP (see
+ * - Rows expose only uid / nickname / weekly & total RP (see
  *   rankSchoolWeekly) — nothing else from the raw docs.
  */
-export function useLeaderboard(uid, user) {
+export function useLeaderboard(uid) {
   const [leaderboard, setLeaderboard] = useState([])
   const [school,      setSchool]      = useState(null)
   const [loading,     setLoading]     = useState(false)
@@ -58,7 +58,7 @@ export function useLeaderboard(uid, user) {
       if (!docs.some((d) => d.uid === uid)) {
         const ownSnap = await getDoc(doc(db, 'leaderboard', uid)).catch(() => null)
         const own = ownSnap?.exists() ? ownSnap.data() : {}
-        docs.push({ uid, displayName: user?.displayName ?? own.displayName, ...own })
+        docs.push({ ...own, uid })
         setDoc(doc(db, 'leaderboard', uid), { school: schoolName }, { merge: true }).catch(() => {})
       }
 
@@ -68,7 +68,7 @@ export function useLeaderboard(uid, user) {
     } finally {
       setLoading(false)
     }
-  }, [uid, user?.displayName])
+  }, [uid])
 
   useEffect(() => { load() }, [load])
 

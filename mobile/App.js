@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { View, StyleSheet, TurboModuleRegistry, Platform } from 'react-native'
+import { View, StyleSheet, Platform } from 'react-native'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import { StatusBar } from 'expo-status-bar'
 import * as SplashScreen from 'expo-splash-screen'
@@ -29,7 +29,7 @@ import { TourProvider } from './src/context/TourContext'
 import { PreferencesProvider } from './src/context/PreferencesContext'
 import AppNavigator from './src/navigation/AppNavigator'
 import { GoalNotificationBridge } from './src/hooks/useGoalNotificationScheduler'
-import { requestAdTracking } from './src/utils/adTracking'
+import { initAds } from './src/utils/ads'
 
 if (Platform.OS !== 'web') SplashScreen.preventAutoHideAsync()
 
@@ -78,44 +78,8 @@ function Inner() {
   )
 }
 
-const ADS_AVAILABLE = !!TurboModuleRegistry?.get?.('RNGoogleMobileAdsModule')
-
-let _ads = null
-function getAds() {
-  if (!ADS_AVAILABLE) return {}
-  if (_ads) return _ads
-  try { _ads = require('react-native-google-mobile-ads') } catch { _ads = {} }
-  return _ads
-}
-
 export default function App() {
-  useEffect(() => {
-    if (!ADS_AVAILABLE) return
-    let cancelled = false
-    ;(async () => {
-      // Apple (ATT, guideline 2.1): the App Tracking Transparency prompt must be
-      // shown BEFORE the IDFA is accessed — i.e. before AdMob initializes. Await
-      // it (a decline still resolves) so ads run non-personalized if not granted.
-      try { await requestAdTracking() } catch (_) {}
-      if (cancelled) return
-      try {
-        const { default: mobileAds } = getAds()
-        if (typeof mobileAds === 'function') {
-          mobileAds()
-            .initialize()
-            .then(adapterStatuses => {
-              console.log('[AdMob] SDK Initialized', adapterStatuses)
-            })
-            .catch(err => {
-              console.warn('[AdMob] SDK Initialization Error', err)
-            })
-        }
-      } catch (err) {
-        console.warn('[AdMob] Failed to load/initialize AdMob', err)
-      }
-    })()
-    return () => { cancelled = true }
-  }, [])
+  useEffect(() => { initAds() }, [])
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>

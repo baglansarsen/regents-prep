@@ -13,6 +13,7 @@ import { useLeaderboard } from '../hooks/useLeaderboard'
 import { useFriendsLeaderboard } from '../hooks/useFriendsLeaderboard'
 import { T, cardShadow } from '../styles/duo'
 import { useLeague, TIER_META } from '../hooks/useLeague'
+import { nameForPerson, nicknameFor } from '../utils/nickname'
 
 const TABS = [
   { key: 'Leaderboard', icon: '🏆' },
@@ -260,16 +261,18 @@ export default function FriendsScreen({ navigation, route }) {
   // key increments on refresh so Podium unmounts/remounts → animation replays
   const [podiumKey, setPodiumKey]   = useState(0)
 
-  const { friends, incomingRequests, sentRequests, friendCode, feed, acceptRequest, declineRequest, removeFriend, refreshFeed, refreshRequests, refreshFriends } = useFriends(uid, user)
-  const { incoming: incomingBattles, completed: completedBattles, refresh: refreshBattles } = useChallenges(uid, user)
-  const { leaderboard, school, loading: schoolLoading, refresh: refreshSchool } = useLeaderboard(uid, user)
-  const { weeklyRanking, loading: weekLoading, refresh: refreshWeekly } = useFriendsLeaderboard(uid, user)
+  const { friends, incomingRequests, sentRequests, friendCode, feed, acceptRequest, declineRequest, removeFriend, refreshFeed, refreshRequests, refreshFriends } = useFriends(uid)
+  const { incoming: incomingBattles, completed: completedBattles, refresh: refreshBattles } = useChallenges(uid)
+  const { leaderboard, school, loading: schoolLoading, refresh: refreshSchool } = useLeaderboard(uid)
+  const { weeklyRanking, loading: weekLoading, refresh: refreshWeekly } = useFriendsLeaderboard(uid)
   const { tier, members: leagueMembers, refresh: refreshLeague } = useLeague(uid)
   const leagueMeta = TIER_META[tier] ?? TIER_META.bronze
 
   // Re-read the school leaderboard on focus — picks up a school chosen in the
   // SchoolPicker screen (one cached meta read + one small query when unchanged).
   useFocusEffect(useCallback(() => { refreshSchool() }, [refreshSchool]))
+
+  const nameOf = (personUid) => nameForPerson(personUid, friends)
 
   function confirmRemoveFriend(f) {
     Alert.alert('Remove Friend', `Remove ${f.displayName ?? 'this friend'}?`, [
@@ -299,6 +302,11 @@ export default function FriendsScreen({ navigation, route }) {
     <SafeAreaView style={s.safe} edges={['bottom']}>
       <View style={s.modalHeader}>
         <Text style={[T.h1, { color: C.text }]}>Social</Text>
+        {uid && (
+          <Text style={[T.small, { color: C.textMuted, flexShrink: 1, marginLeft: 12, textAlign: 'right' }]}>
+            Others see you as {nicknameFor(uid)}
+          </Text>
+        )}
       </View>
 
       {/* Pending requests — always visible (notification-level priority) */}
@@ -307,7 +315,7 @@ export default function FriendsScreen({ navigation, route }) {
           {incomingRequests.map((req) => (
             <View key={req.id} style={[s.requestRow, cardShadow(C.shadow)]}>
               <Text style={{ fontSize: 20 }}>🤝</Text>
-              <Text style={[T.small, { color: C.text, flex: 1 }]}>{req.fromName} wants to be friends</Text>
+              <Text style={[T.small, { color: C.text, flex: 1 }]}>{nicknameFor(req.fromUid)} wants to be friends</Text>
               <View style={s.requestBtns}>
                 <TouchableOpacity style={[s.requestBtn, { backgroundColor: C.brand }]} onPress={() => acceptRequest(req)}>
                   <Text style={[s.requestBtnText, { color: '#fff' }]}>✓</Text>
@@ -329,11 +337,11 @@ export default function FriendsScreen({ navigation, route }) {
               key={b.id}
               style={[s.requestRow, cardShadow(C.shadow)]}
               activeOpacity={0.8}
-              onPress={() => navigation.navigate('Challenge', { challengeId: b.id, friendName: b.fromName })}
+              onPress={() => navigation.navigate('Challenge', { challengeId: b.id, friendName: nameOf(b.fromUid) })}
             >
               <Text style={{ fontSize: 20 }}>⚔️</Text>
               <Text style={[T.small, { color: C.text, flex: 1 }]}>
-                {b.fromName} challenged you to a battle!
+                {nameOf(b.fromUid)} challenged you to a battle!
               </Text>
               <View style={[s.requestBtn, { backgroundColor: C.brand, paddingHorizontal: 14 }]}>
                 <Text style={[s.requestBtnText, { color: '#fff', fontSize: 12 }]}>Play</Text>
@@ -601,7 +609,7 @@ export default function FriendsScreen({ navigation, route }) {
             {/* Outgoing requests you've sent (awaiting acceptance) */}
             {sentRequests.length > 0 && (
               <Text style={[T.label, { color: C.textMuted, marginBottom: 6, textTransform: 'none', letterSpacing: 0 }]}>
-                ⏳ Pending: {sentRequests.map((r) => r.toName ?? 'Friend').join(', ')}
+                ⏳ Pending: {sentRequests.map((r) => nicknameFor(r.toUid)).join(', ')}
               </Text>
             )}
 
@@ -684,10 +692,10 @@ export default function FriendsScreen({ navigation, route }) {
                 key={b.id}
                 style={[s.lbRow, { borderColor: C.brand + '60' }, cardShadow(C.shadow)]}
                 activeOpacity={0.8}
-                onPress={() => navigation.navigate('Challenge', { challengeId: b.id, friendName: b.fromName })}
+                onPress={() => navigation.navigate('Challenge', { challengeId: b.id, friendName: nameOf(b.fromUid) })}
               >
                 <Text style={{ fontSize: 20, width: 32, textAlign: 'center' }}>⚔️</Text>
-                <Text style={[s.lbName, { color: C.text, flex: 1 }]} numberOfLines={1}>{b.fromName} challenged you</Text>
+                <Text style={[s.lbName, { color: C.text, flex: 1 }]} numberOfLines={1}>{nameOf(b.fromUid)} challenged you</Text>
                 <View style={[s.battlePill, { backgroundColor: C.brand }]}>
                   <Text style={[s.battlePillText, { color: '#fff' }]}>Play</Text>
                 </View>
@@ -702,8 +710,8 @@ export default function FriendsScreen({ navigation, route }) {
               const iAmFrom    = b.fromUid === uid
               const myScore    = iAmFrom ? b.fromScore : b.toScore
               const theirScore = iAmFrom ? b.toScore : b.fromScore
-              const oppName    = iAmFrom ? b.toName : b.fromName
               const oppUid     = iAmFrom ? b.toUid : b.fromUid
+              const oppName    = nameOf(oppUid)
               const outcome    = b.winnerUid === 'tie' ? 'tie' : b.winnerUid === uid ? 'won' : 'lost'
               const icon = outcome === 'won' ? '🏆' : outcome === 'tie' ? '🤝' : '😤'
               const color = outcome === 'won' ? C.correct : outcome === 'tie' ? C.textMuted : C.wrong
@@ -711,7 +719,7 @@ export default function FriendsScreen({ navigation, route }) {
                 <View key={b.id} style={[s.lbRow, cardShadow(C.shadow)]}>
                   <Text style={{ fontSize: 20, width: 32, textAlign: 'center' }}>{icon}</Text>
                   <View style={{ flex: 1 }}>
-                    <Text style={[s.lbName, { color: C.text }]} numberOfLines={1}>vs {oppName ?? 'Friend'}</Text>
+                    <Text style={[s.lbName, { color: C.text }]} numberOfLines={1}>vs {oppName}</Text>
                     <Text style={[T.small, { color }]}>
                       {outcome === 'won' ? 'You won' : outcome === 'tie' ? 'Tie' : 'You lost'} · {myScore ?? 0}–{theirScore ?? 0}
                     </Text>
@@ -757,8 +765,7 @@ export default function FriendsScreen({ navigation, route }) {
 
               // Attribution: "You" vs friend display name
               const isSelf = item.fromUid === uid
-              const friend = friends.find((f) => f.uid === item.fromUid || f.id === item.fromUid)
-              const actor = isSelf ? 'You' : (friend?.displayName ?? 'A friend')
+              const actor = isSelf ? 'You' : nameOf(item.fromUid)
 
               let timestamp = 'just now'
               if (item.timestamp) {
