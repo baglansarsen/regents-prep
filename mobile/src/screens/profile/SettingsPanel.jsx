@@ -96,8 +96,10 @@ export default function SettingsPanel({ navigation }) {
   }
 
   function handleSignOut() {
-    Alert.alert('Sign Out', 'Are you sure?', [
+    const guest = !!user?.isAnonymous
+    Alert.alert('Sign Out', guest ? 'You’re using a guest account. If you sign out, your progress is gone for good.' : 'Are you sure?', [
       { text: 'Cancel', style: 'cancel' },
+      ...(guest ? [{ text: 'Save my progress', onPress: () => navigation.navigate('SaveProgress') }] : []),
       { text: 'Sign Out', style: 'destructive', onPress: async () => {
         // Wipe non-uid-scoped local caches first so the next account on this
         // device doesn't inherit this user's streak/RP/pet/lives/goal.
@@ -414,7 +416,7 @@ export default function SettingsPanel({ navigation }) {
       <View style={[s.settingsCard, cardShadow(C.shadow)]}>
         <View style={s.settingRow}>
           <Text style={[T.body, { color: C.text }]}>Email</Text>
-          <Text style={[T.small, { color: C.textMuted }]}>{user?.email ?? 'Guest'}</Text>
+          <Text style={[T.small, { color: C.textMuted }]}>{user?.isAnonymous ? 'Guest' : user?.email ?? user?.providerData?.[0]?.email ?? 'Not shared'}</Text>
         </View>
         <View style={[s.settingRow, { borderTopWidth: 1, borderTopColor: C.border }]}>
           <Text style={[T.body, { color: C.text }]}>Type</Text>

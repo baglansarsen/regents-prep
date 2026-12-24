@@ -213,7 +213,7 @@ export default function LoginScreen({ navigation, route }) {
             </TouchableOpacity>
           </Animated.View>
           <Text style={[T.label, { color: C.textDim, textAlign: 'center', marginTop: 10, textTransform: 'none', letterSpacing: 0 }]}>
-            Without an account, your progress stays on this phone only.
+            You can save your progress to an account later, in Profile.
           </Text>
 
           <View style={{ height: 32 }} />

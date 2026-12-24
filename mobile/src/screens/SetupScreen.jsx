@@ -168,7 +168,7 @@ export default function SetupScreen({ navigation, signedIn = false, onComplete }
             <PressableDuo color={C.brand} darkColor={C.brandDark} onPress={() => run(signInAsGuest)} disabled={busy}>
               {busy ? <ActivityIndicator color="#fff" /> : <Text style={[T.btn, { color: '#fff' }]}>Start without an account</Text>}
             </PressableDuo>
-            <Text style={s.fine}>Your progress will stay on this phone only.</Text>
+            <Text style={s.fine}>You can save your progress to an account later, in Profile.</Text>
           </View>
         )}
       </Slide>

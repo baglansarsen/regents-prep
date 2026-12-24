@@ -7,9 +7,10 @@ import { T } from '../styles/duo'
 
 /**
  * Sign in with Apple (iOS 13+) and Google. `run` wraps the attempt, so the
- * screen can disable itself while one is under way.
+ * screen can disable itself while one is under way. `onApple` and `onGoogle`
+ * replace signing in, e.g. to attach the account to a guest instead.
  */
-export default function SignInButtons({ disabled, run }) {
+export default function SignInButtons({ disabled, run, onApple, onGoogle }) {
   const { signInWithApple, signInWithGoogle } = useAuth()
   const [appleAvailable, setAppleAvailable] = useState(false)
 
@@ -40,10 +41,10 @@ export default function SignInButtons({ disabled, run }) {
           buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.WHITE_OUTLINE}
           cornerRadius={14}
           style={s.apple}
-          onPress={attempt(signInWithApple)}
+          onPress={attempt(onApple ?? signInWithApple)}
         />
       )}
-      <PressScale onPress={attempt(signInWithGoogle)} disabled={disabled} style={s.google} accessibilityLabel="Continue with Google">
+      <PressScale onPress={attempt(onGoogle ?? signInWithGoogle)} disabled={disabled} style={s.google} accessibilityLabel="Continue with Google">
         <Text style={s.googleG}>G</Text>
         <Text style={[T.btn, { color: '#3c4043', fontSize: 14 }]}>CONTINUE WITH GOOGLE</Text>
       </PressScale>
