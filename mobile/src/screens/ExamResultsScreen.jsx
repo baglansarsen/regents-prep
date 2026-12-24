@@ -11,6 +11,7 @@ import { useAuthContext } from '../context/AuthContext'
 import { useRP } from '../hooks/useRP'
 import { T, duoBtn, duoBtnOutline, cardShadow } from '../styles/duo'
 import ShareCardSheet from '../components/ShareCardSheet'
+import { examShareCode } from '../utils/shareCode'
 import * as leData   from '../content/living-environment/index'
 import * as esData   from '../content/earth-science/index'
 import * as chemData from '../content/chemistry/index'
@@ -373,6 +374,7 @@ export default function ExamResultsScreen({ route, navigation }) {
         variant="practice_exam"
         scaled={scaled}
         subject={exam.subject}
+        code={showShare ? examShareCode({ exam, questions }) : null}
       />
 
       {/* Dive Deep modal */}

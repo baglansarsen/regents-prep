@@ -2,6 +2,7 @@ import React from 'react'
 import { View, Text, StyleSheet } from 'react-native'
 import { T } from '../styles/duo'
 import { SUBJECT_META } from '../content/subjects'
+import ShareCardFooter from './ShareCardFooter'
 import { tierFor } from '../data/goalConfig'
 
 // Fixed brand palette — matches ShareCard so every shared image is consistent
@@ -29,7 +30,7 @@ function formatExamDate(dateStr) {
  *
  * <CommitmentCard subject="living-environment" target={75}
  *                 examDateStr="2026-06-16" daysToExam={23}
- *                 baselineScore={58} streak={5} name="Aisha" />
+ *                 baselineScore={58} streak={5} />
  */
 export default function CommitmentCard({
   subject = 'living-environment',
@@ -38,7 +39,6 @@ export default function CommitmentCard({
   daysToExam = null,
   baselineScore = null,
   streak = 0,
-  name = null,
 }) {
   const meta = SUBJECT_META[subject] ?? { name: 'Regents', icon: '🎓', color: CARD.brand }
   const tier = tierFor(target)
@@ -49,7 +49,7 @@ export default function CommitmentCard({
       <View style={s.header}>
         <Text style={[T.h3, { color: CARD.brand, letterSpacing: 1 }]}>REGENTIFY</Text>
         <View style={[s.subjectPill, { borderColor: meta.color + '80', backgroundColor: meta.color + '22' }]}>
-          <Text style={[T.small, { color: CARD.text }]}>{meta.icon} {meta.name}</Text>
+          <Text style={[T.small, { color: CARD.text }]} numberOfLines={1} adjustsFontSizeToFit>{meta.icon} {meta.name}</Text>
         </View>
       </View>
 
@@ -62,7 +62,7 @@ export default function CommitmentCard({
       </View>
 
       <Text style={[T.h2, { color: CARD.text, textAlign: 'center' }]}>
-        {name ? `${name} is` : "I'm"} committing to it. 🎯
+        I'm committing to it. 🎯
       </Text>
 
       {/* Exam date */}
@@ -87,11 +87,7 @@ export default function CommitmentCard({
         </View>
       )}
 
-      {/* Footer */}
-      <View style={s.footer}>
-        <Text style={[T.body, { color: CARD.text }]}>Hold me to it. 🤝</Text>
-        <Text style={[T.label, { color: CARD.muted }]}>Regentify · NY Regents Prep</Text>
-      </View>
+      <ShareCardFooter line="Hold me to it. 🤝" />
     </View>
   )
 }
@@ -103,7 +99,7 @@ const s = StyleSheet.create({
     borderRadius: 24,
     borderWidth: 1,
     borderColor: CARD.border,
-    padding: 24,
+    padding: 20,
     alignItems: 'center',
     gap: 12,
   },
@@ -112,11 +108,13 @@ const s = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
+    gap: 6,
   },
   subjectPill: {
     borderWidth: 1,
     borderRadius: 999,
-    paddingHorizontal: 12,
+    flexShrink: 1,
+    paddingHorizontal: 7,
     paddingVertical: 5,
   },
   ring: {
@@ -138,14 +136,5 @@ const s = StyleSheet.create({
     borderRadius: 999,
     paddingHorizontal: 14,
     paddingVertical: 7,
-  },
-  footer: {
-    alignSelf: 'stretch',
-    alignItems: 'center',
-    gap: 4,
-    borderTopWidth: 1,
-    borderTopColor: CARD.border,
-    paddingTop: 14,
-    marginTop: 6,
   },
 })

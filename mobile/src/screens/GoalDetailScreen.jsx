@@ -219,7 +219,6 @@ export default function GoalDetailScreen({ navigation }) {
         daysToExam={days}
         baselineScore={goal.baselineScore}
         streak={streak}
-        name={user?.displayName?.split(' ')[0] ?? null}
       />
 
       {/* Predicted-score-improved share card */}

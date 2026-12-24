@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react'
+import React, { useState, useRef, useEffect, useMemo } from 'react'
 import { formatTime } from '../hooks/useStudyTime'
 import { View, Text, TouchableOpacity, ScrollView, StyleSheet, Animated, Modal } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
@@ -26,6 +26,7 @@ import NudgeBanner from '../components/NudgeBanner'
 import { getEngagementNudge } from '../hooks/useEngagementNudge'
 import { shuffle } from '../utils/question'
 import { lessonRoute } from '../utils/openLesson'
+import { lessonShareCode } from '../utils/shareCode'
 import * as leData   from '../content/living-environment/index'
 import * as esData   from '../content/earth-science/index'
 import * as chemData from '../content/chemistry/index'
@@ -213,6 +214,11 @@ export default function ResultsScreen({ route, navigation }) {
     rpAnim.stopAnimation()
     setDisplayRP(rpEarned)
   }
+
+  const shareCode = useMemo(
+    () => (showShare ? lessonShareCode({ subject, topic, lessonIndex, questions: results.map((r) => r.question) }) : null),
+    [showShare],
+  )
 
   // Denominator for share-rate: every results view, with score context
   useEffect(() => {
@@ -508,6 +514,7 @@ export default function ResultsScreen({ route, navigation }) {
         subject={subject}
         streak={streak}
         topic={firstMastery && masteredTopic ? masteredTopic : topic}
+        code={shareCode}
       />
 
       {/* ── Dive Deep modal ── */}

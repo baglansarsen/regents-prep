@@ -1,11 +1,14 @@
 import React, { useEffect } from 'react'
 import { View, Text, TouchableOpacity, Modal, StyleSheet } from 'react-native'
 import { useTheme } from '../context/ThemeContext'
-import { T, duoBtn, duoBtnOutline } from '../styles/duo'
+import { T } from '../styles/duo'
 import ShareCard from './ShareCard'
+import CardPreview from './CardPreview'
+import ShareActions from './ShareActions'
 import { useShareCard } from '../hooks/useShareCard'
 import { SUBJECT_META } from '../content/subjects'
 import { shareCardContent } from '../utils/shareCardCopy'
+import { shareMessage } from '../utils/shareCode'
 import { logEvent } from '../utils/analytics'
 
 /**
@@ -20,13 +23,16 @@ import { logEvent } from '../utils/analytics'
  */
 export default function ShareCardSheet({ visible, onClose, variant = 'quiz_result', ...cardProps }) {
   const { C } = useTheme()
-  const { cardRef, sharing, shareCard } = useShareCard()
+  const { cardRef, sharing, shareCard, shareText } = useShareCard()
   const meta = SUBJECT_META[cardProps.subject] ?? { name: 'Regents' }
   const spec = shareCardContent(variant, { ...cardProps, subjectName: meta.name })
 
   useEffect(() => {
     if (visible) logEvent('share_sheet_opened', { variant, pct: cardProps.pct, subject: cardProps.subject })
   }, [visible])
+
+  const message = shareMessage(spec.fallbackMessage, cardProps.code)
+  const logShared = (as) => logEvent('share_completed', { variant, pct: cardProps.pct, subject: cardProps.subject, as })
 
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
@@ -35,32 +41,17 @@ export default function ShareCardSheet({ visible, onClose, variant = 'quiz_resul
         <View style={[s.handle, { backgroundColor: C.border }]} />
         <Text style={[T.h3, { color: C.text, marginBottom: 14 }]}>{spec.sheetTitle}</Text>
 
-        {/* collapsable={false} is required for captureRef on Android */}
-        <View ref={cardRef} collapsable={false}>
+        <CardPreview cardRef={cardRef}>
           <ShareCard variant={variant} {...cardProps} />
-        </View>
+        </CardPreview>
 
-        <View style={s.actions}>
-          <TouchableOpacity
-            style={duoBtnOutline(C.border, { flex: 1 })}
-            onPress={onClose}
-            activeOpacity={0.8}
-          >
-            <Text style={[T.btn, { color: C.text }]}>CLOSE</Text>
-          </TouchableOpacity>
-          <TouchableOpacity
-            style={duoBtn(C.brand, C.brandDark, { flex: 1.4, opacity: sharing ? 0.6 : 1 })}
-            onPress={async () => {
-              const ok = await shareCard({ message: spec.fallbackMessage })
-              // iOS can't distinguish share vs dismiss — treat as upper bound
-              if (ok) logEvent('share_completed', { variant, pct: cardProps.pct, subject: cardProps.subject })
-            }}
-            disabled={sharing}
-            activeOpacity={0.8}
-          >
-            <Text style={[T.btn, { color: '#fff' }]}>{sharing ? 'SHARING…' : '📤 SHARE'}</Text>
-          </TouchableOpacity>
-        </View>
+        <ShareActions
+          sharing={sharing}
+          onClose={onClose}
+          // iOS can't distinguish share vs dismiss for a picture: an upper bound
+          onPicture={async () => { if (await shareCard({ message })) logShared('picture') }}
+          onLink={async () => { if (await shareText(message)) logShared('link') }}
+        />
       </View>
     </Modal>
   )
@@ -80,5 +71,4 @@ const s = StyleSheet.create({
     alignItems: 'center',
   },
   handle: { width: 40, height: 4, borderRadius: 2, marginBottom: 14 },
-  actions: { flexDirection: 'row', gap: 12, alignSelf: 'stretch', marginTop: 18 },
 })
