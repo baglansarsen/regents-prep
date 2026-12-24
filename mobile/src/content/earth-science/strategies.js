@@ -1,4 +1,27 @@
 export const STRATEGIES = {
+  'es-stars': { // Stars & the Big Bang
+    mentalPrep: [
+      'Three ideas carry this unit: fusion powers stars, mass decides how a star lives, and the universe is expanding.',
+      'You get the reference tables in the exam. Know where the H-R diagram, the star life cycles and the element spectra are.',
+    ],
+    answeringTechniques: [
+      'Read the graph or table before the question, and say its pattern in one sentence.',
+      'When a question says “explain”, give the reason as well as the answer: more mass → hotter, denser core → faster fusion → shorter life.',
+    ],
+    guessingStrategy: [
+      'If a question compares star lifetimes, the more massive star lasts a shorter time.',
+      'If a question asks how galaxy speeds were measured, look for redshift or longer wavelengths.',
+    ],
+    processOfElimination: [
+      'Cross out supernova, neutron star and black hole when the star has the same mass as the Sun.',
+      'Cross out any choice that says a star’s fusion depends on its distance from Earth.',
+    ],
+    timeManagement: [
+      'Several questions share the same data. Spend a minute understanding it once, then answer them together.',
+      'Written answers are worth one point each. Two clear sentences are usually enough.',
+    ],
+  },
+
   'es-plateboundaries': { // Plate Boundaries (split out of Plate Tectonics)
     mentalPrep: [
       'Fix the three boundary types before anything else: convergent (plates collide), divergent (plates separate), transform (plates slide past).',
