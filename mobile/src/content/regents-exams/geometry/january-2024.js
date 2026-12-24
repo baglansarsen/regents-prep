@@ -384,7 +384,7 @@ export default {
       "subTopic": "Lines, Angles & Transformations",
       "correct": 3,
       "image": "/images/exams/geo-january-2024/q21.png",
-      "explanation": "Since ̅BC ≅ ̅BH, triangle BCH is isosceles, making its base angles equal; using parallel-line angle relationships with the given 62° and the isosceles base angles yields m∠PHK = 56°.",
+      "explanation": "∠BCH and ∠NCD are vertical angles, so m∠BCH = 62°. Since BC ≅ BH, m∠BHC = 62° too, and m∠CBH = 180° − 62° − 62° = 56°. ∠PHK and ∠CBH are corresponding angles on parallel lines, so m∠PHK = 56°.",
       "diveDeep": "This problem chains two ideas: parallel-line transversal angles (corresponding/alternate angles equal) and the isosceles-triangle base-angles theorem. From m∠NCD = 62° find the corresponding angle at the triangle, use the isosceles property to determine the matching base angle, then apply the triangle angle sum (180°) and vertical/alternate angles to reach ∠PHK. The trap is treating a base angle as the vertex angle or skipping the isosceles step. Carefully track which angles the congruent sides create.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

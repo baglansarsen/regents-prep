@@ -64,7 +64,7 @@ export default {
     {
       "number": 4,
       "part": "A",
-      "text": "Which equation represents the line that passes through the point (2, 7) and is perpendicular to the line y = (3/4)x + 4?",
+      "text": "Which equation represents the line that passes through the point (2, −7) and is perpendicular to the line whose equation is y = (3/4)x + 4?",
       "choices": [
         "y + 7 = (3/4)(x − 2)",
         "y + 7 = −(4/3)(x − 2)",
@@ -72,9 +72,9 @@ export default {
         "y − 7 = −(4/3)(x − 2)"
       ],
       "topic": "Coordinate Geometry",
-      "correct": 3,
-      "explanation": "Perpendicular lines have slopes that are negative reciprocals, so the slope is −4/3, and point-slope form through (2, 7) gives y − 7 = −(4/3)(x − 2).",
-      "diveDeep": "Perpendicular slopes multiply to −1; the perpendicular to slope 3/4 is −4/3 (flip and negate). Point-slope form is y − y₁ = m(x − x₁), so a point (2, 7) yields (x − 2) and (y − 7) — watch the signs carefully, since subtracting a positive coordinate is a common error. Distractors here mix up the original slope (3/4) with the perpendicular slope and flip the signs of the point. Always confirm both the slope AND that the point is correctly substituted.",
+      "correct": 1,
+      "explanation": "Perpendicular lines have slopes that are negative reciprocals, so the slope is −4/3, and point-slope form through (2, −7) gives y + 7 = −(4/3)(x − 2).",
+      "diveDeep": "Perpendicular slopes multiply to −1; the perpendicular to slope 3/4 is −4/3 (flip and negate). Point-slope form is y − y₁ = m(x − x₁), so the point (2, −7) yields (x − 2) and (y + 7). Watch the signs: subtracting −7 is the same as adding 7. Distractors here mix up the original slope (3/4) with the perpendicular slope and flip the signs of the point. Always confirm both the slope AND that the point is correctly substituted.",
       "subTopic": "Lines & Slope",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."
@@ -185,7 +185,7 @@ export default {
       ],
       "topic": "Angles & Lines",
       "correct": 0,
-      "explanation": "Since BD ⊥ AC, ∠BDC = 90°, so in △BDC the angle ∠DBC = 180° − 90° − 42° = 48°; AB bisecting ∠FBD relationships lead to m∠A = 24°.",
+      "explanation": "Since BD ⊥ AC, ∠BDC = 90°, so in △BDC the angle ∠DBC = 180° − 90° − 42° = 48°; ∠FBD is its supplement, 180° − 48° = 132°. AB bisects ∠FBD, so m∠ABD = 66°. In right △ABD, m∠A = 90° − 66° = 24°.",
       "diveDeep": "This problem chains several relationships: a perpendicular creates a 90° angle, the angle-sum theorem finds the third angle of a triangle, an exterior angle equals the sum of the two remote interior angles, and an angle bisector splits an angle into two equal halves. Work step by step, labeling each newly found angle on the diagram. The most common mistake is mishandling the exterior angle CBF or the bisected angle FBD — keep careful track of which angles are halves and which are full. Patient diagram annotation beats trying to do it all in your head.",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
@@ -434,17 +434,17 @@ export default {
     {
       "number": 24,
       "part": "A",
-      "text": "A line whose equation is y = 2x + 3 is dilated by a scale factor of 4 centered at (0, 3). Which equation represents the image of the line after the dilation?",
+      "text": "A line whose equation is y = −2x + 3 is dilated by a scale factor of 4 centered at (0, 3). Which equation represents the image of the line after the dilation?",
       "choices": [
-        "y = 2x + 3",
-        "y = 8x + 3",
-        "y = 2x + 12",
-        "y = 8x + 12"
+        "y = −2x + 3",
+        "y = −8x + 3",
+        "y = −2x + 12",
+        "y = −8x + 12"
       ],
       "topic": "Similarity & Proof",
       "correct": 0,
       "explanation": "The center of dilation (0, 3) lies on the line, so the line maps onto itself — same slope and same y-intercept, leaving the equation unchanged.",
-      "diveDeep": "When the center of dilation lies on the line being dilated, the line is invariant (it maps onto itself) because every point scales along the line, keeping it in place. Check whether the center satisfies the equation: (0,3) gives y = 2(0)+3 = 3 ✓, so it is on the line. The trap is assuming the slope or intercept must change under a dilation; dilations preserve a line's slope always, and only shift the line if the center is off the line. First test if the center is on the line — if so, the equation is unchanged.",
+      "diveDeep": "When the center of dilation lies on the line being dilated, the line is invariant (it maps onto itself) because every point scales along the line, keeping it in place. Check whether the center satisfies the equation: (0,3) gives y = −2(0)+3 = 3 ✓, so it is on the line. The trap is assuming the slope or intercept must change under a dilation; dilations preserve a line's slope always, and only shift the line if the center is off the line. First test if the center is on the line — if so, the equation is unchanged.",
       "subTopic": "Similarity",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

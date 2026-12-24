@@ -265,7 +265,7 @@ export default {
       "part": "A",
       "text": "In △KMP, CE is drawn parallel to MP. If KC = 8, CM = 3, and CE = 12, what is the length of MP?",
       "choices": [
-        "4",
+        "24",
         "16.5",
         "15",
         "4.5"

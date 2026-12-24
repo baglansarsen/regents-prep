@@ -8,6 +8,7 @@ import { TOPICS } from './questions'
  *   note       optional extra rule the practice questions depend on
  *   example    one worked problem; each step pairs the maths with its reason
  *   tryIt      one guided question; `feedback` has one line per choice
+ *              (either can carry a `figure`, drawn by components/LessonFigure)
  *   practice   opening words of the exam questions this lesson teaches
  *   written    opening words of the open-ended question that closes the lesson
  *
@@ -124,13 +125,4 @@ export const LEARN = {
 /** The teaching screen for a lesson, or null when the lesson has none. */
 export function getLearnLesson(topic, lessonIndex) {
   return LEARN[topic]?.[lessonIndex] ?? null
-}
-
-/** The exam questions a teaching screen prepares the student for. */
-export function pickPractice(lesson, questions, written) {
-  const find = (list, opening) => list.find((q) => q.text.startsWith(opening))
-  return {
-    questions: lesson.practice.map((p) => find(questions, p)).filter(Boolean),
-    written: lesson.written ? find(written, lesson.written) ?? null : null,
-  }
 }
