@@ -23,6 +23,7 @@ import { useUnitUnlocks } from '../hooks/useUnitUnlocks'
 import { useFocusEffect, useIsFocused } from '@react-navigation/native'
 import { localDateStr, yesterdayStr, toLocalDateStr } from '../utils/localDate'
 import { shuffle, buildUnitSampledSet, checkupTarget } from '../utils/question'
+import { lessonRoute } from '../utils/openLesson'
 import { SUBJECTS } from '../content/subjects'
 import * as leData from '../content/living-environment/index'
 import * as esData from '../content/earth-science/index'
@@ -703,11 +704,11 @@ export default function HomeScreen({ navigation }) {
     closeSheet(() => {
       livesGate(() => {
         const questionSet = sd.getLessonQuestions(unit.topic, lessonIndex, unit.lessonCount)
-        navigation.navigate('Quiz', {
+        navigation.navigate(...lessonRoute({
           questionSet, topic: unit.topic, subject, lessonIndex,
           isChallenge, nextUnitTopic: nextUnit?.topic ?? null,
           nextLessonMeta,
-        })
+        }))
       })
     })
   }

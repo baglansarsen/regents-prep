@@ -25,6 +25,7 @@ import { localDateStr } from '../utils/localDate'
 import NudgeBanner from '../components/NudgeBanner'
 import { getEngagementNudge } from '../hooks/useEngagementNudge'
 import { shuffle } from '../utils/question'
+import { lessonRoute } from '../utils/openLesson'
 import * as leData   from '../content/living-environment/index'
 import * as esData   from '../content/earth-science/index'
 import * as chemData from '../content/chemistry/index'
@@ -141,7 +142,7 @@ export default function ResultsScreen({ route, navigation }) {
         nextLessonMeta.lessonIndex,
         nextLessonMeta.lessonCount,
       )
-      navigation.replace('Quiz', {
+      navigation.replace(...lessonRoute({
         questionSet:    qs,
         topic:          nextLessonMeta.topic,
         subject,
@@ -149,7 +150,7 @@ export default function ResultsScreen({ route, navigation }) {
         isChallenge:    nextLessonMeta.isChallenge,
         nextUnitTopic:  nextLessonMeta.nextUnitTopic,
         nextLessonMeta: computeNextNextMeta(sd, nextLessonMeta),
-      })
+      }))
     }, 2500)
     return () => clearTimeout(t)
   }, [])
@@ -446,7 +447,7 @@ export default function ResultsScreen({ route, navigation }) {
                     nextLessonMeta.lessonIndex,
                     nextLessonMeta.lessonCount,
                   )
-                  navigation.replace('Quiz', {
+                  navigation.replace(...lessonRoute({
                     questionSet:    qs,
                     topic:          nextLessonMeta.topic,
                     subject,
@@ -454,7 +455,7 @@ export default function ResultsScreen({ route, navigation }) {
                     isChallenge:    nextLessonMeta.isChallenge,
                     nextUnitTopic:  nextLessonMeta.nextUnitTopic,
                     nextLessonMeta: computeNextNextMeta(sd, nextLessonMeta),
-                  })
+                  }))
                 }}
               >
                 <Text style={[T.btn, { color: '#fff' }]} numberOfLines={1}>

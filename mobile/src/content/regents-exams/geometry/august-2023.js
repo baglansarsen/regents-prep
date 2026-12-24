@@ -308,7 +308,7 @@ export default {
       "text": "What is the image of (4, 3) after a reflection over the line y = 1?",
       "choices": [
         "(−2, 3)",
-        "(4, 2)",
+        "(4, −3)",
         "(−4, 3)",
         "(4, −1)"
       ],

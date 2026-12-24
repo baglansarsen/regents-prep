@@ -139,7 +139,7 @@ export default {
     {
       "number": 8,
       "part": "A",
-      "text": "In △ABC below, DE is drawn such that D and E are on AB and AC, respectively. If DE || BC, which equation will always be true?",
+      "text": "In △ABC, DE is drawn such that D and E are on AB and AC, respectively. If DE || BC, which equation will always be true?",
       "choices": [
         "AD/DB = DE/BC",
         "AD/BC = DE/DB",
@@ -192,16 +192,16 @@ export default {
       "part": "A",
       "text": "Which polygon always has a minimum rotation of 180° about its center to carry it onto itself?",
       "choices": [
-        "regular pentagon",
-        "regular hexagon",
-        "parallelogram",
-        "regular octagon"
+        "rectangle",
+        "square",
+        "isosceles trapezoid",
+        "regular pentagon"
       ],
       "topic": "Transformations",
       "subTopic": "Lines, Angles & Transformations",
-      "correct": 2,
-      "explanation": "A general parallelogram has only 2-fold rotational symmetry, so its smallest carrying rotation is 360°/2 = 180°.",
-      "diveDeep": "A regular n-gon maps onto itself under a minimum rotation of 360°/n, which is less than 180° for any n ≥ 3, so regular pentagons, hexagons, and octagons all have smaller minimum rotations. A non-special parallelogram only has order-2 rotational symmetry, giving exactly 180°. To answer these, compute 360° divided by the order of rotational symmetry; a shape needs exactly order 2 to have a 180° minimum.",
+      "correct": 0,
+      "explanation": "A rectangle lands on itself after a 180° rotation about its center, and no smaller rotation always works. A square needs only 90° and a regular pentagon only 72°. An isosceles trapezoid needs a full 360° turn.",
+      "diveDeep": "A regular polygon with n sides has a minimum rotation of 360°/n, so a square (90°) and a regular pentagon (72°) turn onto themselves sooner than 180°. A rectangle matches itself twice in a full turn, so its minimum is 360°/2 = 180°. An isosceles trapezoid has a line of symmetry, but no rotation smaller than 360° carries it onto itself. Don't confuse reflection symmetry with rotation symmetry.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },

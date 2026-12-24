@@ -1,6 +1,8 @@
 import { TOPICS, TOPIC_ICONS } from './questions'
 import { makeLessonApi } from '../_shared/lessonEngine'
 import { isEasy } from '../_shared/difficulty'
+import { learnLessonQuestions } from '../_shared/learnLesson'
+import { getLearnLesson } from './learn'
 import a1Aug2019 from '../regents-exams/algebra-1/august-2019'
 import a1Jun2019 from '../regents-exams/algebra-1/june-2019'
 import a1Aug2022 from '../regents-exams/algebra-1/august-2022'
@@ -70,6 +72,8 @@ export const UNITS = [
 ]
 
 export function getLessonQuestions(topic, lessonIndex, lessonCount) {
+  const learn = getLearnLesson(topic, lessonIndex)
+  if (learn) return learnLessonQuestions(learn, getByTopic(topic), _api.getWritten())
   if (topic === TOPICS.PROBLEM_SOLVING) return _api.getSkillLessonQuestions(PSM_SKILLS, lessonIndex, lessonCount)
   if (SUBTOPIC_UNITS.includes(topic))   return _api.getSubTopicLessonQuestions(topic, lessonIndex, lessonCount)
   return _api.getLessonQuestions(topic, lessonIndex, lessonCount)

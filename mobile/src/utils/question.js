@@ -68,7 +68,7 @@ export function buildUnitSampledSet(units, getByTopic, target) {
   // 2. Fill remaining slots with a 2nd question from each unit (random order)
   const extras = shuffle(list).flatMap((u) => pick(u, 2).slice(1))
 
-  const combined = [...guaranteed, ...extras]
+  const combined = [...shuffle(guaranteed), ...extras]
   const used = new Set()
   const deduped = combined.filter((q) => {
     const k = questionKey(q)
@@ -77,8 +77,8 @@ export function buildUnitSampledSet(units, getByTopic, target) {
     return true
   })
 
-  // Shuffle and cap at target
-  return shuffle(deduped).slice(0, cappedTarget)
+  // Cap first, so the extras are cut before any unit loses its only question
+  return shuffle(deduped.slice(0, cappedTarget))
 }
 
 // Cold-start checkup length: a floor so small subjects still get a

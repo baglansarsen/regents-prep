@@ -298,7 +298,7 @@ export default {
     {
       "number": 17,
       "part": "A",
-      "text": "In △ABC below, points D and E are on AB and CB respectively, such that DE ∥ AC. If BD = 9, DA = 3, and EC = 4, what is the length of BC?",
+      "text": "In △ABC, points D and E are on AB and CB respectively, such that DE ∥ AC. If BD = 9, DA = 3, and EC = 4, what is the length of BC?",
       "choices": [
         "10",
         "14",

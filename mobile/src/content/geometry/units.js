@@ -1,6 +1,8 @@
 import { TOPICS, TOPIC_ICONS } from './questions'
 import { makeLessonApi } from '../_shared/lessonEngine'
 import { isEasy } from '../_shared/difficulty'
+import { learnLessonQuestions } from '../_shared/learnLesson'
+import { getLearnLesson } from './learn'
 import geoAug2019 from '../regents-exams/geometry/august-2019'
 import geoJun2019 from '../regents-exams/geometry/june-2019'
 import geoJan2020 from '../regents-exams/geometry/january-2020'
@@ -103,6 +105,8 @@ export const UNITS = [
 ]
 
 export function getLessonQuestions(topic, lessonIndex, lessonCount) {
+  const learn = getLearnLesson(topic, lessonIndex)
+  if (learn) return learnLessonQuestions(learn, getByTopic(topic), _api.getWritten())
   if (topic === TOPICS.PROOFS_REASONING) return _api.getSkillLessonQuestions(PR_SKILLS, lessonIndex, lessonCount)
   if (SUBTOPIC_UNITS.includes(topic))    return _api.getSubTopicLessonQuestions(topic, lessonIndex, lessonCount)
   return _api.getLessonQuestions(topic, lessonIndex, lessonCount)
