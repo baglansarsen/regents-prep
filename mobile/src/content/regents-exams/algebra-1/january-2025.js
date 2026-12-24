@@ -115,7 +115,7 @@ export default {
       "choices": [
         "(1, 1)",
         "(1, 8)",
-        "(2, 22)",
+        "(2, −2)",
         "(4, 2)"
       ],
       "topic": "Systems of Equations",

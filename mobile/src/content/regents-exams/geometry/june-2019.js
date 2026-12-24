@@ -86,7 +86,7 @@ export default {
     {
       "number": 5,
       "part": "A",
-      "text": "After a dilation centered at the origin, the image of CD is C'D'. If the coordinates of the endpoints of these segments are C(6,4), D(2,8), C'(9,6), and D'(3,12), the scale factor of the dilation is",
+      "text": "After a dilation centered at the origin, the image of CD is C'D'. If the coordinates of the endpoints of these segments are C(6,−4), D(2,−8), C'(9,−6), and D'(3,−12), the scale factor of the dilation is",
       "choices": [
         "3/2",
         "3",
@@ -95,8 +95,8 @@ export default {
       ],
       "topic": "Similarity & Proof",
       "correct": 0,
-      "explanation": "Each image coordinate is the preimage coordinate multiplied by the scale factor: C(6,4) → C'(9,6) means 9 = 6k, so k = 9/6 = 3/2.",
-      "diveDeep": "A dilation centered at the origin multiplies every coordinate by the scale factor k, so (x, y) → (kx, ky). To find k, divide any image coordinate by the matching preimage coordinate: 9/6, 6/4, 3/2, and 12/8 all equal 3/2, confirming the factor. A common mistake is dividing preimage by image (giving 2/3) or subtracting coordinates instead of dividing. Always set up k = image/preimage and verify with a second point.",
+      "explanation": "Each image coordinate is the preimage coordinate multiplied by the scale factor: C(6,−4) → C'(9,−6) means 9 = 6k, so k = 9/6 = 3/2.",
+      "diveDeep": "A dilation centered at the origin multiplies every coordinate by the scale factor k, so (x, y) → (kx, ky). To find k, divide any image coordinate by the matching preimage coordinate: 9/6, −6/−4, 3/2, and −12/−8 all equal 3/2, confirming the factor. A common mistake is dividing preimage by image (giving 2/3) or subtracting coordinates instead of dividing. Always set up k = image/preimage and verify with a second point.",
       "subTopic": "Similarity",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

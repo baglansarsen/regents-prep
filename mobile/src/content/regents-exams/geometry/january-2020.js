@@ -131,7 +131,7 @@ export default {
     {
       "number": 8,
       "part": "A",
-      "text": "The line represented by 2y = x − 8 is dilated by a scale factor of k centered at the origin, such that the image of the line has an equation of y = (1/2)x − 2. What is the scale factor?",
+      "text": "The line represented by 2y = x + 8 is dilated by a scale factor of k centered at the origin, such that the image of the line has an equation of y − (1/2)x = 2. What is the scale factor?",
       "choices": [
         "k = 1/2",
         "k = 1/4",
@@ -141,8 +141,8 @@ export default {
       "topic": "Similarity & Proof",
       "subTopic": "Similarity",
       "correct": 0,
-      "explanation": "Rewriting: 2y = x − 8 gives y = (1/2)x − 4. The image is y = (1/2)x − 2. The slope is unchanged; the y-intercept changed from −4 to −2, a ratio of 1/2. So k = 1/2.",
-      "diveDeep": "A dilation of a line not through the origin scales the intercept by k while the slope remains the same. Original y-intercept = −4; image y-intercept = −2; ratio = (−2)/(−4) = 1/2, confirming k = 1/2. If the line passed through the origin, dilation would map it onto itself for any k. A frequent mistake is thinking the slope also changes under dilation — it does not for a non-origin-centered dilation of a line (the line remains parallel to itself).",
+      "explanation": "Rewriting: 2y = x + 8 gives y = (1/2)x + 4. The image is y = (1/2)x + 2. The slope is unchanged; the y-intercept changed from 4 to 2, a ratio of 1/2. So k = 1/2.",
+      "diveDeep": "A dilation of a line not through the origin scales the intercept by k while the slope remains the same. Original y-intercept = 4; image y-intercept = 2; ratio = 2/4 = 1/2, confirming k = 1/2. If the line passed through the origin, dilation would map it onto itself for any k. A frequent mistake is thinking the slope also changes under dilation — it does not for a non-origin-centered dilation of a line (the line remains parallel to itself).",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },
