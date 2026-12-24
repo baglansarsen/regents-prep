@@ -40,10 +40,11 @@ echo "    podfile_path: $podfile_path"
 echo "    package_json_path: $package_json_path"
 
 # Homebrew is preinstalled on Xcode Cloud runners.
-# Install Node 20 (matches Expo SDK 52 / RN 0.76) and CocoaPods.
-echo "==> Installing Node 20 and CocoaPods via Homebrew"
-brew install node@20
-brew link --overwrite --force node@20
+# Install Node 24 and CocoaPods. Homebrew disables old Node versions, and
+# `brew install` then fails the build: node@24 is due to be disabled 2028-10-30.
+echo "==> Installing Node 24 and CocoaPods via Homebrew"
+brew install node@24
+brew link --overwrite --force node@24
 brew install cocoapods
 
 node --version
