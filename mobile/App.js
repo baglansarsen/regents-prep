@@ -16,7 +16,7 @@ import {
   Fredoka_700Bold,
 } from '@expo-google-fonts/fredoka'
 import { ThemeProvider, useTheme } from './src/context/ThemeContext'
-import { AuthProvider } from './src/context/AuthContext'
+import { AuthProvider, useAuthContext } from './src/context/AuthContext'
 import { SubjectProvider } from './src/context/SubjectContext'
 import { GoalProvider } from './src/context/GoalContext'
 import { DoubleRPProvider } from './src/context/DoubleRPContext'
@@ -27,6 +27,8 @@ import { SpeechProvider } from './src/context/SpeechContext'
 import { StreakProvider } from './src/context/StreakContext'
 import { TourProvider } from './src/context/TourContext'
 import { PreferencesProvider } from './src/context/PreferencesContext'
+import { LaunchContext } from './src/context/LaunchContext'
+import LaunchReveal from './src/motion/LaunchReveal'
 import AppNavigator from './src/navigation/AppNavigator'
 import { GoalNotificationBridge } from './src/hooks/useGoalNotificationScheduler'
 import { initAds } from './src/utils/ads'
@@ -46,9 +48,9 @@ function Inner() {
   })
   const [fontTimeout, setFontTimeout] = useState(false)
 
-  useEffect(() => {
-    if (fontsLoaded && Platform.OS !== 'web') SplashScreen.hideAsync()
-  }, [fontsLoaded])
+  const { user } = useAuthContext()
+  const [appReady, setAppReady] = useState(false)
+  const [launched, setLaunched] = useState(false)
 
   // On web, don't block forever if fonts fail — render after 3 s regardless
   useEffect(() => {
@@ -72,7 +74,15 @@ function Inner() {
       <View style={rootStyle}>
         <StatusBar style={isDark ? 'light' : 'dark'} />
         <GoalNotificationBridge />
-        <AppNavigator />
+        <LaunchContext.Provider value={launched}>
+          <AppNavigator onReady={() => setAppReady(true)} />
+        </LaunchContext.Provider>
+        <LaunchReveal
+          ready={appReady}
+          long={!user}
+          onShown={() => { if (Platform.OS !== 'web') SplashScreen.hideAsync() }}
+          onUncover={() => setLaunched(true)}
+        />
       </View>
     </View>
   )

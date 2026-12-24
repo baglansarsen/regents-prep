@@ -39,7 +39,8 @@ export function buildHomeAgenda({ ready = true, rescuePlan = null, ...args } = {
   // as before: without a goal or any history there's nothing for the plan to
   // work with).
   const rescueEligible = rescuePlan && args.daysToExam != null && args.daysToExam <= 30 &&
-    ranked.actionType !== 'set_goal' && ranked.actionType !== 'checkup' && ranked.actionType !== 'exam_outcome'
+    ranked.actionType !== 'set_goal' && ranked.actionType !== 'checkup' && ranked.actionType !== 'exam_outcome' &&
+    ranked.id !== 'first_lesson'
 
   const hero = rescueEligible
     ? pickRescueAction({

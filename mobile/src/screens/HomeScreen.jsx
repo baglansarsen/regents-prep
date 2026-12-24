@@ -200,6 +200,8 @@ export default function HomeScreen({ navigation }) {
   }
   const hasNextLesson   = !!firstActiveLesson
   const nextLessonTopic = firstActiveLesson?.unit?.topic ?? null
+  const isTaught = (unit, lessonIndex) => !!sd.getLearnLesson?.(unit.topic, lessonIndex)
+  const nextLessonTaught = hasNextLesson && isTaught(firstActiveLesson.unit, firstActiveLesson.lessonIndex)
   // Declared before the focus effect below — it reads pendingEvolution in its
   // dependency array, so this destructuring must run first or the const is in
   // its temporal dead zone at render time (crashes HomeScreen).
@@ -291,6 +293,7 @@ export default function HomeScreen({ navigation }) {
     level0Snoozed,
     hasNextLesson,
     nextLessonTopic,
+    nextLessonTaught,
     trapAvailable,
     streakAtRisk,
     streakDays:           streak,
@@ -305,7 +308,7 @@ export default function HomeScreen({ navigation }) {
   }), [
     goalLoaded, historyLoaded, regentsGoal, coldStart, daysToExam, hasTakenPracticeExam,
     dueCount, weakestAttemptedUnit, needsLevel0, subject, level0Snoozed, hasNextLesson,
-    nextLessonTopic, trapAvailable, streakAtRisk, streak, predicted, pacing, passedGoalMonth,
+    nextLessonTopic, nextLessonTaught, trapAvailable, streakAtRisk, streak, predicted, pacing, passedGoalMonth,
     passedGoalOutcome, studyPlan,
   ])
   const { hero: rankedHero, plan: todayPlan, chips: nextChips, rescue: rescueActive } = agenda
@@ -668,8 +671,9 @@ export default function HomeScreen({ navigation }) {
 
   // ── Quiz / Flashcards ────────────────────────────────────────────────────
   function startLesson(unit, lessonIndex, bypassPlacement = false) {
-    // Show placement test once before the user's first lesson
-    if (!bypassPlacement && placementDone === false && !user?.isAnonymous) {
+    // Show placement test once before the user's first lesson, unless that
+    // lesson teaches first: a new student shouldn't meet a test before it.
+    if (!bypassPlacement && placementDone === false && !user?.isAnonymous && !isTaught(unit, lessonIndex)) {
       setPendingLesson({ unit, lessonIndex })
       closeSheet(() => setShowPlacement(true))
       return
