@@ -373,17 +373,17 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "The solution to the equation ⅔(3x − 21) = x − 1 is",
+      "text": "The solution to the equation (2(3x − 1))/3 = x + 2 is",
       "choices": [
-        "13",
-        "4",
-        "−13",
-        "−4"
+        "1/3",
+        "2/3",
+        "4/3",
+        "8/3"
       ],
       "topic": "Linear Equations & Inequalities",
-      "correct": 0,
-      "explanation": "Distribute: 2x − 14 = x − 1, then subtract x from both sides to get x − 14 = −1, so x = 13.",
-      "diveDeep": "When a fraction multiplies a parenthesis, distribute it across each term: ⅔ · 3x = 2x and ⅔ · 21 = 14. Then move variable terms to one side and constants to the other using inverse operations. A common slip is mis-multiplying ⅔ by 3x or by 21. Always verify by substituting back: ⅔(3·13 − 21) = ⅔(18) = 12, and 13 − 1 = 12 — both sides match, confirming x = 13.",
+      "correct": 3,
+      "explanation": "Multiply both sides by 3: 2(3x − 1) = 3(x + 2), so 6x − 2 = 3x + 6. Then 3x = 8, so x = 8/3.",
+      "diveDeep": "Clear the fraction first by multiplying both sides by 3, and remember that the 3 multiplies every term on the right: 3(x + 2) = 3x + 6. Then move variable terms to one side and constants to the other. A common slip is multiplying only the x by 3 and leaving the 2 alone. Check by substituting x = 8/3: the left side is 2(8 − 1)/3 = 14/3, and the right side is 8/3 + 2 = 14/3, so both sides match.",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."

@@ -117,7 +117,7 @@ export default {
     {
       "number": 7,
       "part": "A",
-      "text": "The graphs below represent four polynomial functions. Which of these functions has zeros of −1 and 3?",
+      "text": "The graphs below represent four polynomial functions. Which of these functions has zeros of 2 and −3?",
       "choices": [
         "Graph A",
         "Graph B",
@@ -127,8 +127,8 @@ export default {
       "topic": "Quadratic Functions",
       "correct": 2,
       "image": "/images/exams/alg1-august-2022/q7.png",
-      "explanation": "The zeros of a function are where its graph crosses the x-axis; the correct graph crosses at x = −1 and x = 3.",
-      "diveDeep": "Zeros (also called roots or x-intercepts) are the x-values where the function equals zero, i.e., where the curve touches or crosses the x-axis. To match zeros to a graph, read the x-axis crossing points directly. For a quadratic with zeros −1 and 3, the factored form would be (x + 1)(x − 3), and its vertex sits halfway between the roots at x = 1. Confirm both crossings rather than just one.",
+      "explanation": "The zeros of a function are where its graph crosses the x-axis; the correct graph crosses at x = 2 and x = −3.",
+      "diveDeep": "Zeros (also called roots or x-intercepts) are the x-values where the function equals zero, i.e., where the curve touches or crosses the x-axis. To match zeros to a graph, read the x-axis crossing points directly. For a quadratic with zeros 2 and −3, the factored form would be (x − 2)(x + 3), and its vertex sits halfway between the roots at x = −1/2. Confirm both crossings rather than just one.",
       "subTopic": "Solving Quadratics",
       "difficulty": 2,
       "difficultyRationale": "Requires basic application of algebraic formulas, function evaluation, or solving simple equations."

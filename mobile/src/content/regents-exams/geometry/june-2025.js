@@ -50,7 +50,7 @@ export default {
         "Rotate △EQA 90° counterclockwise about the origin and then translate 9 units right and 1 unit down.",
         "Rotate △EQA 90° counterclockwise about the origin and then reflect over the line x = 4.",
         "Reflect △EQA over the x-axis and then rotate 90° clockwise about the origin.",
-        "Translate △EQA 10 units right and then reflect over the line x = 21."
+        "Translate △EQA 10 units right and then reflect over the line x = −1."
       ],
       "topic": "Transformations",
       "correct": 0,

@@ -22,10 +22,10 @@ describe('exam picker', () => {
     const navigate = jest.fn()
     await render(<ExamPickerScreen navigation={{ navigate }} />)
     expect(screen.queryByText('June 2022 Regents')).toBeNull()
-    await fireEvent.press(screen.getByText('August 2022 Regents'))
+    await fireEvent.press(screen.getByText('January 2020 Regents'))
     await waitFor(() => expect(navigate).toHaveBeenCalled())
     const { questions } = navigate.mock.calls[0][1]
-    expect(questions.some((q) => q.number === 5)).toBe(false)
+    expect(questions.some((q) => q.number === 7)).toBe(false)
     expect(screen.getAllByText(`${questions.length} Q`).length).toBeGreaterThan(0)
   })
 })

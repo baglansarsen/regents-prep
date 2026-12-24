@@ -160,7 +160,7 @@ export default {
     {
       "number": 9,
       "part": "A",
-      "text": "When solving p² + 5 = 8p + 7, Kate wrote p² − 2 = 8p. The property she used is",
+      "text": "When solving p² + 5 = 8p − 7, Kate wrote p² + 12 = 8p. The property she used is",
       "choices": [
         "the associative property",
         "the commutative property",
@@ -169,7 +169,7 @@ export default {
       ],
       "topic": "Linear Equations & Inequalities",
       "correct": 3,
-      "explanation": "Kate subtracted 7 from both sides of the equation, which is the addition (subtraction) property of equality.",
+      "explanation": "Kate added 7 to both sides of the equation, which is the addition property of equality.",
       "diveDeep": "The addition property of equality states you can add or subtract the same quantity from both sides of an equation without changing its solution. This differs from the commutative or associative properties, which only rearrange or regroup terms within one side. When you see a step that changes both sides equally, it is a property of equality, not a property that merely reorders terms.",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 3,
@@ -236,17 +236,17 @@ export default {
     {
       "number": 13,
       "part": "A",
-      "text": "When 3a + 7b = 2a − 8b is solved for a, the result is",
+      "text": "When 3a + 7b > 2a − 8b is solved for a, the result is",
       "choices": [
-        "a = b",
-        "a = 15b",
-        "a = −b",
-        "a = −15b"
+        "a > −b",
+        "a < −b",
+        "a < −15b",
+        "a > −15b"
       ],
       "topic": "Linear Equations & Inequalities",
       "correct": 3,
-      "explanation": "Subtract 2a from both sides to get a + 7b = −8b, then subtract 7b to get a = −15b.",
-      "diveDeep": "Solving a literal equation for one variable means isolating it using inverse operations while treating the other letters as constants. Move all a-terms to one side and all b-terms to the other, then combine. The sign management is where students slip — bringing 7b across the equals sign makes it −7b, and −8b − 7b combines to −15b.",
+      "explanation": "Subtract 2a from both sides to get a + 7b > −8b, then subtract 7b to get a > −15b.",
+      "diveDeep": "Solving for one variable means isolating it using inverse operations while treating the other letters as constants. Move all a-terms to one side and all b-terms to the other, then combine. The sign management is where students slip — bringing 7b across the equals sign makes it −7b, and −8b − 7b combines to −15b. The inequality sign stays the same because you only added and subtracted; it flips only when you multiply or divide by a negative number.",
       "subTopic": "Solving Equations & Inequalities",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing.",

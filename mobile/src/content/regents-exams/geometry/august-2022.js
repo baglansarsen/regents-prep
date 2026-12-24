@@ -159,17 +159,17 @@ export default {
     {
       "number": 9,
       "part": "A",
-      "text": "A square is graphed on the set of axes below, with vertices at (1,2), (1,−2), (−3,−2), and (−3,2). Which transformation would not carry the square onto itself?",
+      "text": "A square is graphed on the set of axes below, with vertices at (−1,2), (−1,−2), (3,−2), and (3,2). Which transformation would not carry the square onto itself?",
       "choices": [
         "a reflection over the y-axis",
-        "a rotation of 180 degrees around the point (−1, 0)",
+        "a rotation of 180 degrees around the point (1, 0)",
         "a reflection over the x-axis",
-        "a reflection over the line y = x + 1"
+        "a reflection over the line y = x − 1"
       ],
       "topic": "Transformations",
       "correct": 0,
       "image": "/images/exams/geo-august-2022/q9.png",
-      "explanation": "The center of the square is (−1, 0), not the origin. A reflection over the y-axis moves the square to the right, so it does not land on itself. The other three transformations all keep the center fixed and carry the square onto itself.",
+      "explanation": "The center of the square is (1, 0), not the origin. A reflection over the y-axis moves the square to the left, so it does not land on itself. The other three transformations all keep the center fixed and carry the square onto itself.",
       "skill": "graphing",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,
