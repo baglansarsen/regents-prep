@@ -1,27 +1,30 @@
 import React from 'react'
 import { render, screen, fireEvent } from '@testing-library/react-native'
 import LearnScreen from '../screens/LearnScreen'
-import { LEARN, getLearnLesson } from '../content/algebra-1/learn'
-import { UNITS, getLessonQuestions } from '../content/algebra-1/units'
+import { LEARN } from '../content/algebra-1/learn'
+import { LEARN as GEO_LEARN } from '../content/geometry/learn'
+import * as algebra1 from '../content/algebra-1/index'
+import * as geometry from '../content/geometry/index'
 import { lessonRoute } from '../utils/openLesson'
 
 jest.mock('../context/ThemeContext', () => ({ useTheme: () => ({ C: new Proxy({}, { get: () => '#000000' }) }) }))
 
-const unitFor = (topic) => UNITS.find((u) => u.topic === topic)
-const lessons = Object.entries(LEARN).flatMap(([topic, list]) => list.map((lesson, i) => [lesson.title, topic, i, lesson]))
+const units = [[algebra1, LEARN], [geometry, GEO_LEARN]].flatMap(([subject, learn]) =>
+  Object.entries(learn).map(([topic, list]) => [topic, subject, list, subject.UNITS.find((u) => u.topic === topic)]))
+const lessons = units.flatMap(([, subject, list, unit]) => list.map((lesson, i) => [lesson.title, subject, unit, i, lesson]))
 
 describe('"Learn it first" content', () => {
-  it.each(Object.keys(LEARN))('covers every lesson of %s', (topic) => {
-    expect(LEARN[topic]).toHaveLength(unitFor(topic).lessonCount)
+  it.each(units)('covers every lesson of %s', (_, subject, list, unit) => {
+    expect(list).toHaveLength(unit.lessonCount)
   })
 
-  it.each(lessons)('%s: every practice question it names is still in the app', (_, topic, i, lesson) => {
-    const set = getLessonQuestions(topic, i, unitFor(topic).lessonCount)
+  it.each(lessons)('%s: every practice question it names is still in the app', (_, subject, unit, i, lesson) => {
+    const set = subject.getLessonQuestions(unit.topic, i, unit.lessonCount)
     expect(set).toHaveLength(lesson.practice.length + (lesson.written ? 1 : 0))
     expect(new Set(set.map((q) => q.text)).size).toBe(set.length)
   })
 
-  it.each(lessons)('%s: the guided question has one feedback line per choice', (_, topic, i, { tryIt }) => {
+  it.each(lessons)('%s: the guided question has one feedback line per choice', (_, subject, unit, i, { tryIt }) => {
     expect(tryIt.feedback).toHaveLength(tryIt.choices.length)
     expect(tryIt.choices[tryIt.correct]).toBeTruthy()
   })
@@ -40,7 +43,7 @@ describe('lessonRoute', () => {
 
 describe('LearnScreen', () => {
   const topic = Object.keys(LEARN)[0]
-  const lesson = getLearnLesson(topic, 0)
+  const lesson = LEARN[topic][0]
   const quizParams = { questionSet: [{}, {}, {}], topic, subject: 'algebra-1', lessonIndex: 0 }
   const open = async () => {
     const navigation = { replace: jest.fn(), goBack: jest.fn() }

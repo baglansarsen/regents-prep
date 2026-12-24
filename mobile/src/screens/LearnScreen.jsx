@@ -3,6 +3,7 @@ import { View, Text, TouchableOpacity, ScrollView, StyleSheet } from 'react-nati
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { T } from '../styles/duo'
+import LessonFigure from '../components/LessonFigure'
 import PressableDuo from '../motion/PressableDuo'
 import AnswerChoice from '../motion/AnswerChoice'
 import { hapticSuccess, hapticTick } from '../utils/haptics'
@@ -66,6 +67,7 @@ export default function LearnScreen({ route, navigation }) {
         <Text style={s.section} accessibilityRole="header">Worked example</Text>
         <View style={s.card}>
           <Text style={s.problem}>{example.problem}</Text>
+          {example.figure && <LessonFigure figure={example.figure} />}
           {example.steps.map((step, i) => (
             <View key={step.math} style={s.step}>
               <View style={s.stepNum}><Text style={s.stepNumText}>{i + 1}</Text></View>
@@ -81,6 +83,7 @@ export default function LearnScreen({ route, navigation }) {
         <Text style={s.section} accessibilityRole="header">Your turn</Text>
         <View style={s.card}>
           <Text style={s.problem}>{tryIt.question}</Text>
+          {tryIt.figure && <LessonFigure figure={tryIt.figure} />}
           {tryIt.choices.map((choice, i) => {
             const isPicked = picked === i
             const right = isPicked && solved
