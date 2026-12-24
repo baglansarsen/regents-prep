@@ -2,6 +2,7 @@ export { TOPICS, TOPIC_ICONS, shuffled } from './questions'
 export { flashcards, FLASHCARD_TOPIC_LIST } from './flashcards'
 export { ACHIEVEMENTS as achievements } from './achievements'
 export { UNITS, getLessonQuestions, getByTopic, buildDiagnosticSet, getWritten, getBySkill, getEasyPool, writtenLabel } from './units'
+export { getLearnLesson } from './learn'
 export { STRATEGIES as strategies } from './strategies'
 
 import { TOPICS } from './questions'
