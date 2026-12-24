@@ -123,17 +123,17 @@ export default {
     {
       "number": 7,
       "part": "A",
-      "text": "The line 3x − 4y = 8 is transformed by a dilation centered at the origin. Which linear equation could represent its image?",
+      "text": "The line −3x + 4y = 8 is transformed by a dilation centered at the origin. Which linear equation could represent its image?",
       "choices": [
-        "y = (4/3)x − 8",
-        "y = (3/4)x − 8",
-        "y = −(3/4)x + 8",
-        "y = −(4/3)x + 8"
+        "y = (4/3)x + 8",
+        "y = (3/4)x + 8",
+        "y = −(3/4)x − 8",
+        "y = −(4/3)x − 8"
       ],
       "topic": "Similarity & Proof",
       "correct": 1,
-      "explanation": "A dilation produces a parallel line, which must have the same slope. Rewriting 3x − 4y = 8 as y = (3/4)x − 2 shows slope 3/4, matching y = (3/4)x − 8.",
-      "diveDeep": "A dilation centered at the origin maps a line not through the center to a parallel image line — same slope, different intercept. So solve the original for y to read its slope: 3x − 4y = 8 becomes y = (3/4)x − 2, slope 3/4. Only the choice with slope 3/4 qualifies; the intercept can differ because dilation scales the distance from the origin. A trap is picking a perpendicular slope (−4/3) or the negative reciprocal; remember parallel means identical slope.",
+      "explanation": "A dilation produces a parallel line, which must have the same slope. Rewriting −3x + 4y = 8 as y = (3/4)x + 2 shows slope 3/4, matching y = (3/4)x + 8.",
+      "diveDeep": "A dilation centered at the origin maps a line not through the center to a parallel image line — same slope, different intercept. So solve the original for y to read its slope: −3x + 4y = 8 becomes y = (3/4)x + 2, slope 3/4. Only the choice with slope 3/4 qualifies; the intercept can differ because dilation scales the distance from the origin. A trap is picking a perpendicular slope (−4/3) or the negative reciprocal; remember parallel means identical slope.",
       "subTopic": "Similarity",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -289,17 +289,17 @@ export default {
     {
       "number": 16,
       "part": "A",
-      "text": "Which equation represents a line parallel to the line whose equation is 2x + 3y = 4 and passes through the point (1,3)?",
+      "text": "Which equation represents a line parallel to the line whose equation is −2x + 3y = −4 and passes through the point (1,3)?",
       "choices": [
         "y − 3 = −(3/2)(x − 1)",
-        "y − 3 = −(2/3)(x − 1)",
         "y − 3 = (2/3)(x − 1)",
-        "y − 3 = (3/2)(x − 1)"
+        "y + 3 = −(3/2)(x + 1)",
+        "y + 3 = (2/3)(x + 1)"
       ],
       "topic": "Similarity & Proof",
       "correct": 1,
-      "explanation": "Parallel lines share slopes. Solving 2x + 3y = 4 gives y = −(2/3)x + 4/3, slope −2/3, so the point-slope form through (1,3) is y − 3 = −(2/3)(x − 1).",
-      "diveDeep": "Two steps: find the slope, then plug into point-slope form y − y₁ = m(x − x₁). Rewrite 2x + 3y = 4 in slope-intercept form: 3y = −2x + 4, y = −(2/3)x + 4/3, so m = −2/3. Parallel means the same slope (−2/3), not the negative reciprocal. With point (1,3): y − 3 = −(2/3)(x − 1). Trap choices use the perpendicular slope (−3/2 or 3/2) or the wrong sign; remember parallel keeps the slope identical, including its sign.",
+      "explanation": "Parallel lines share slopes. Solving −2x + 3y = −4 gives y = (2/3)x − 4/3, slope 2/3, so the point-slope form through (1,3) is y − 3 = (2/3)(x − 1).",
+      "diveDeep": "Two steps: find the slope, then plug into point-slope form y − y₁ = m(x − x₁). Rewrite −2x + 3y = −4 in slope-intercept form: 3y = 2x − 4, y = (2/3)x − 4/3, so m = 2/3. Parallel means the same slope (2/3), not the negative reciprocal. With point (1,3): y − 3 = (2/3)(x − 1). Trap choices use the perpendicular slope (−3/2) or put the point in with the wrong signs, as in y + 3 and x + 1.",
       "subTopic": "Triangle Relationships",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

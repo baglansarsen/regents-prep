@@ -189,17 +189,17 @@ export default {
     {
       "number": 11,
       "part": "A",
-      "text": "Triangle ABC is graphed on the set of axes below. The vertices of △ABC have coordinates A(−3,4), B(−5,1), and C(3,2). What is the area of △ABC?",
+      "text": "Triangle ABC is graphed on the set of axes below. The vertices of △ABC have coordinates A(−3,4), B(−5,−1), and C(3,−2). What is the area of △ABC?",
       "choices": [
         "16",
-        "11",
-        "8",
-        "14"
+        "20",
+        "21",
+        "24"
       ],
       "topic": "Coordinate Geometry",
       "subTopic": "Coordinate Proofs",
-      "correct": 1,
-      "explanation": "Using the coordinate area formula ½|x_A(y_B−y_C) + x_B(y_C−y_A) + x_C(y_A−y_B)| = ½|−3(1−2) + (−5)(2−4) + 3(4−1)| = ½|3 + 10 + 9| = ½(22) = 11.",
+      "correct": 2,
+      "explanation": "Using the coordinate area formula ½|x_A(y_B−y_C) + x_B(y_C−y_A) + x_C(y_A−y_B)| = ½|−3(−1−(−2)) + (−5)(−2−4) + 3(4−(−1))| = ½|−3 + 30 + 15| = ½(42) = 21.",
       "diveDeep": "For a triangle given by coordinates, the \"shoelace\" formula Area = ½|x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)| gives the area directly without finding a base and height. Keep track of signs carefully and take the absolute value at the end, since area is never negative. An alternative is the bounding-box method: enclose the triangle in a rectangle and subtract the surrounding right triangles. Choosing whichever method matches the given information reduces arithmetic errors.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."

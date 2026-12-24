@@ -283,15 +283,15 @@ export default {
       "text": "Segment AB is the perpendicular bisector of CD at point M. Which statement is always true?",
       "choices": [
         "CB ≅ DB",
-        "△ACD ≅ △BCD",
         "CD ≅ AB",
-        "△ACM ≅ △BCM"
+        "△ACD ∼ △BCD",
+        "△ACM ∼ △BCM"
       ],
       "topic": "Triangles & Congruence",
       "subTopic": "Triangle Congruence & Constructions",
       "correct": 0,
       "explanation": "Every point on the perpendicular bisector of a segment is equidistant from the segment's endpoints, so B (on line AB) satisfies CB ≅ DB.",
-      "diveDeep": "The perpendicular bisector theorem guarantees that any point on the bisector is equally distant from the two endpoints of the bisected segment, so both A and B give CA ≅ DA and CB ≅ DB. The triangle-congruence choices are not forced because nothing fixes the lengths of CD versus AB or the positions of A and M relative to the triangle. Distinguish \"equidistant from endpoints\" (always true) from full triangle congruence (needs more given information).",
+      "diveDeep": "The perpendicular bisector theorem guarantees that any point on the bisector is equally distant from the two endpoints of the bisected segment, so both A and B give CA ≅ DA and CB ≅ DB. The other choices are not forced. Nothing says CD and AB have the same length, and A and B can be different distances from M, so the triangles on each side of CD can have different shapes.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multi-step geometric or coordinate calculation."
     },

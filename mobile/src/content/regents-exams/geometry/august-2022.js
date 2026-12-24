@@ -346,17 +346,17 @@ export default {
     {
       "number": 19,
       "part": "A",
-      "text": "What are the coordinates of the center and length of the radius of the circle whose equation is x² + y² + 12y − 20.25 = 0?",
+      "text": "What are the coordinates of the center and length of the radius of the circle whose equation is x² + y² − 12y − 20.25 = 0?",
       "choices": [
-        "center (0,−6) and radius 7.5",
         "center (0,6) and radius 7.5",
-        "center (0,−12) and radius 4.5",
-        "center (0,12) and radius 4.5"
+        "center (0,−6) and radius 7.5",
+        "center (0,12) and radius 4.5",
+        "center (0,−12) and radius 4.5"
       ],
       "topic": "Circles",
       "correct": 0,
-      "explanation": "Completing the square: x² + (y² + 12y + 36) = 20.25 + 36 gives x² + (y+6)² = 56.25, so the center is (0,−6) and the radius is √56.25 = 7.5.",
-      "diveDeep": "Convert from general form to center-radius form x²·+(y−k)² = r² by completing the square on each variable. Here only y needs it: half of 12 is 6, squared is 36, added to both sides. The center coordinate is the opposite sign of the number inside the squared binomial, so (y+6)² gives k = −6. The radius is √(constant on the right) = √56.25 = 7.5. Sign errors on the center coordinate are the most common slip.",
+      "explanation": "Completing the square: x² + (y² − 12y + 36) = 20.25 + 36 gives x² + (y−6)² = 56.25, so the center is (0,6) and the radius is √56.25 = 7.5.",
+      "diveDeep": "Convert from general form to center-radius form x² + (y−k)² = r² by completing the square on each variable. Here only y needs it: half of −12 is −6, squared is 36, added to both sides. The center coordinate is the opposite sign of the number inside the squared binomial, so (y−6)² gives k = 6. The radius is √(constant on the right) = √56.25 = 7.5. Sign errors on the center coordinate are the most common slip.",
       "subTopic": "Equations of Circles",
       "difficulty": 2,
       "difficultyRationale": "Basic application of circle properties.",

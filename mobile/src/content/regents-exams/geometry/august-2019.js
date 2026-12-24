@@ -100,7 +100,7 @@ export default {
     {
       "number": 6,
       "part": "A",
-      "text": "What are the coordinates of the center and the length of the radius of the circle whose equation is x² + y² − 8x + 6y = 39?",
+      "text": "What are the coordinates of the center and the length of the radius of the circle whose equation is x² + y² = 8x − 6y + 39?",
       "choices": [
         "center (−4,3) and radius 64",
         "center (4,−3) and radius 64",
@@ -109,7 +109,7 @@ export default {
       ],
       "topic": "Circles",
       "correct": 3,
-      "explanation": "Complete the square: (x²−8x+16)+(y²+6y+9)=39+16+9=64, giving (x−4)²+(y+3)²=64. Center (4,−3), radius = √64 = 8.",
+      "explanation": "Move the x and y terms to the left: x² − 8x + y² + 6y = 39. Complete the square: (x²−8x+16)+(y²+6y+9)=39+16+9=64, giving (x−4)²+(y+3)²=64. Center (4,−3), radius = √64 = 8.",
       "diveDeep": "Completing the square converts general form to standard form. Half the x-coefficient is 4 (square: 16); half the y-coefficient is 3 (square: 9). Add both to both sides. The radius is √(right side), NOT the right side itself — confusing r² with r is the most common error. Signs in the center: (x−4)² → center x = +4; (y+3)² → center y = −3. The center coordinates always have the opposite sign from what appears in the parentheses.",
       "subTopic": "Equations of Circles",
       "difficulty": 2,
