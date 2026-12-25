@@ -62,6 +62,47 @@ export function resetGlobalRP() {
   updateGlobalRP(0, 0, false)
 }
 
+// Finishing a lesson can award points twice at once (score and daily quest). Each
+// award checks whether a new week has started, and the first one resets the
+// weekly count, so they take turns: otherwise both reset it and one is lost.
+let weeklyTurn = Promise.resolve()
+
+/**
+ * Adds `earned` to the weekly count and the public leaderboard. Resolves once the
+ * writes are queued, in order; `writes` settles when the server has them, which
+ * offline can be much later, so the next award must not wait for it.
+ */
+async function saveWeekly(uid, earned) {
+  const week = getWeekKey()
+  const weeklyRef = doc(db, 'users', uid, 'meta', 'weeklyXP')
+  const before = (await getDoc(weeklyRef)).data()
+  const isNewWeek = before?.weekKey !== week
+
+  // xp mirrors the same increment as meta/xp so the leaderboard total can't
+  // drift from it: a locally computed total may come from a stale cache.
+  const lbUpdate = {
+    xp:          increment(earned),
+    weeklyXP:    isNewWeek ? earned : increment(earned),
+    weekKey:     week,
+    displayName: nicknameFor(uid),
+    updatedAt:   Date.now(),
+    platform:    Platform.OS,   // 'ios' | 'android' — lets admin filter mobile vs web
+  }
+  // Snapshot last week so useLeague can compute promotions.
+  if (isNewWeek && before?.weekKey) {
+    lbUpdate.lastWeekXP  = before.xp ?? 0
+    lbUpdate.lastWeekKey = before.weekKey
+  }
+
+  const writes = Promise.allSettled([
+    isNewWeek
+      ? setDoc(weeklyRef, { weekKey: week, xp: earned })
+      : setDoc(weeklyRef, { weekKey: week, xp: increment(earned) }, { merge: true }),
+    setDoc(doc(db, 'leaderboard', uid), lbUpdate, { merge: true }),
+  ])
+  return { isNewWeek, writes }
+}
+
 export function useRP(uid) {
   const [rp,        setRP]       = useState(globalRP)
   const [weeklyRP,  setWeeklyRP] = useState(globalWeeklyRP)
@@ -180,7 +221,6 @@ export function useRP(uid) {
       try { await AsyncStorage.setItem('@levelUp', JSON.stringify({ level: newLevel, name: newLevelName })) } catch {}
     }
 
-    const week = getWeekKey()
     _setWeeklyRP(prevWeeklyRP + earned)        // optimistic
 
     // ── Persist total ────────────────────────────────────────────────────────
@@ -188,47 +228,14 @@ export function useRP(uid) {
       await setDoc(doc(db, 'users', uid, 'meta', 'xp'), { total: increment(earned) }, { merge: true })
     } catch {}
 
-    // ── Persist weekly (reset on new week) — capture last-week snapshot ──────
-    let isNewWeek   = false
-    let lastWeekRP  = null
-    let lastWeekKey = null
+    // ── Persist weekly and leaderboard, one award at a time ──────────────────
+    const saved = weeklyTurn.then(() => saveWeekly(uid, earned))
+    weeklyTurn = saved.catch(() => {})
     try {
-      const wSnap = await getDoc(doc(db, 'users', uid, 'meta', 'weeklyXP'))
-      isNewWeek = !wSnap.exists() || wSnap.data().weekKey !== week
-      if (isNewWeek) {
-        // Save previous week's total before resetting
-        if (wSnap.exists() && wSnap.data().weekKey) {
-          lastWeekRP  = wSnap.data().xp  ?? 0
-          lastWeekKey = wSnap.data().weekKey
-        }
-        await setDoc(doc(db, 'users', uid, 'meta', 'weeklyXP'), { weekKey: week, xp: earned })
-        _setWeeklyRP(earned)          // correct the optimistic update
-      } else {
-        await setDoc(doc(db, 'users', uid, 'meta', 'weeklyXP'), { weekKey: week, xp: increment(earned) }, { merge: true })
-      }
-    } catch {}
-
-    // ── Sync to public leaderboard ────────────────────────────────────────────
-    // Mirror the SAME increment semantics as meta/xp so the leaderboard total
-    // can never drift from the authoritative total — writing the locally-derived
-    // `nextTotal` would corrupt the public number whenever rpRef still held the
-    // optimistic cache value (e.g. an earn that lands before Firestore loads).
-    try {
-      const lbUpdate = {
-        xp:       increment(earned),
-        // New week resets the weekly bucket to an absolute value; otherwise add.
-        weeklyXP: isNewWeek ? earned : increment(earned),
-        weekKey:  week,
-      }
-      // On new-week: snapshot last week so useLeague can compute promotions
-      if (lastWeekRP !== null) {
-        lbUpdate.lastWeekXP  = lastWeekRP
-        lbUpdate.lastWeekKey = lastWeekKey
-      }
-      lbUpdate.displayName = nicknameFor(uid)
-      lbUpdate.updatedAt   = Date.now()
-      lbUpdate.platform    = Platform.OS   // 'ios' | 'android' — lets admin filter mobile vs web
-      await setDoc(doc(db, 'leaderboard', uid), lbUpdate, { merge: true })
+      const { isNewWeek, writes } = await saved
+      // Points still showing from last week no longer count.
+      if (isNewWeek && prevWeeklyRP) _setWeeklyRP(globalWeeklyRP - prevWeeklyRP)
+      await writes
     } catch {}
 
     try { await AsyncStorage.setItem(AS_KEY, String(nextTotal)) } catch {}
