@@ -10,6 +10,7 @@ import { useDailyStreak } from '../../hooks/useDailyStreak'
 import { FREEZE_COST } from '../../context/StreakContext'
 import { MAX_FREEZE } from '../../utils/streakMath'
 import { useRP, LEVELS } from '../../hooks/useRP'
+import { usePlacementCount } from '../../hooks/usePlacementCount'
 import { useExamScores } from '../../hooks/useExamScores'
 import { useStudyTime } from '../../hooks/useStudyTime'
 import { useMistakes } from '../../hooks/useMistakes'
@@ -20,6 +21,7 @@ import { REGENTS_EXAMS } from '../../content/regents-exams/index'
 import { tierFor } from '../../data/goalConfig'
 import { daysUntilExam } from '../../utils/examDates'
 import { topicConfidence } from '../../utils/predictedScore'
+import { QUICK_QUIZ_SIZE } from '../../utils/studyConstants'
 import { T, cardShadow, duoBtn } from '../../styles/duo'
 import GoalRing from '../../components/GoalRing'
 import StreakCalendar from '../../components/StreakCalendar'
@@ -93,24 +95,8 @@ export default function ProgressPanel({ navigation }) {
     navigation.navigate('StudyTab', { screen: 'Quiz', params: { questionSet: pool, topic: null, subject, isMistakesPractice: true } })
   }
 
-  // ── Achievements preview (LE+ES catalog, matches AchievementsScreen) ─────────
-  const [diagCount, setDiagCount] = useState(0)
-  useEffect(() => {
-    (async () => {
-      try {
-        const [le, es] = await Promise.all([
-          AsyncStorage.getItem('@placement_done_living-environment'),
-          AsyncStorage.getItem('@placement_done_earth-science'),
-        ])
-        setDiagCount((le === 'true' ? 1 : 0) + (es === 'true' ? 1 : 0))
-      } catch {}
-    })()
-  }, [])
-  const achHistory = history.filter((h) => {
-    const sub = h.subject ?? 'living-environment'
-    return sub === 'living-environment' || sub === 'earth-science' || sub === 'life-science' || sub === 'geometry' || sub === 'chemistry'
-  })
-  const { earned, total: achTotal } = computeAchievements({ history: achHistory, streak, rp, examScores, diagCount })
+  // ── Achievements preview (same catalog as AchievementsScreen) ───────────────
+  const { earned, total: achTotal } = computeAchievements({ history, subject, streak, rp, examScores, diagCount: usePlacementCount(uid) })
 
   const nextLevel  = LEVELS.find((l) => l.min > rp)
   const rpProgress = nextLevel ? (rp - level.min) / (nextLevel.min - level.min) : 1
@@ -120,7 +106,7 @@ export default function ProgressPanel({ navigation }) {
   function practiceTopic(topic) {
     const pool = sd.getExamContextQuestions?.(topic) ?? []
     if (!pool.length) return
-    navigation.navigate('StudyTab', { screen: 'Quiz', params: { questionSet: pool, topic, subject } })
+    navigation.navigate('StudyTab', { screen: 'Quiz', params: { questionSet: pool.slice(0, QUICK_QUIZ_SIZE), topic, subject } })
   }
 
   const STATS = [

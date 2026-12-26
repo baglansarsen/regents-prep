@@ -11,5 +11,8 @@ export const MASTERY_MIN = 85
 // useLessonProgress — new code should use this constant.
 export const PASSING_PCT = 65
 
+// Questions in a quiz the student starts from a whole unit or subject
+export const QUICK_QUIZ_SIZE = 10
+
 // Within this many days of the exam, a first practice exam becomes the top priority
 export const PRACTICE_EXAM_WINDOW_DAYS = 14

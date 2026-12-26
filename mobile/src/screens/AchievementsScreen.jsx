@@ -1,10 +1,11 @@
-import React, { useState, useEffect } from 'react'
+import React from 'react'
 import { View, Text, ScrollView, TouchableOpacity, StyleSheet } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
+import { useSubject } from '../context/SubjectContext'
+import { usePlacementCount } from '../hooks/usePlacementCount'
 import { useProgress } from '../hooks/useProgress'
-import AsyncStorage from '@react-native-async-storage/async-storage'
 import { useDailyStreak } from '../hooks/useDailyStreak'
 import { useRP } from '../hooks/useRP'
 import { useExamScores } from '../hooks/useExamScores'
@@ -25,32 +26,11 @@ export default function AchievementsScreen({ navigation }) {
   const { streak } = useDailyStreak(uid)
   const { rp } = useRP(uid)
   const { scores: examScores } = useExamScores()
-  const [diagCount, setDiagCount] = useState(0)
   const s = makeStyles(C)
 
-  const leHistory   = history.filter((h) => (h.subject ?? 'living-environment') === 'living-environment')
-  const esHistory   = history.filter((h) => h.subject === 'earth-science')
-  const lsHistory   = history.filter((h) => h.subject === 'life-science')
-  const geoHistory  = history.filter((h) => h.subject === 'geometry')
-  const chemHistory = history.filter((h) => h.subject === 'chemistry')
-
-  useEffect(() => {
-    async function checkDiag() {
-      try {
-        const leDiag = await AsyncStorage.getItem('@placement_done_living-environment')
-        const esDiag = await AsyncStorage.getItem('@placement_done_earth-science')
-        let count = 0
-        if (leDiag === 'true') count++
-        if (esDiag === 'true') count++
-        setDiagCount(count)
-      } catch {}
-    }
-    checkDiag()
-  }, [])
-
+  const { subject } = useSubject()
   const { earned, locked, total: totalAchievements } = computeAchievements({
-    history: [...leHistory, ...esHistory, ...lsHistory, ...geoHistory, ...chemHistory],
-    streak, rp, examScores, diagCount,
+    history, subject, streak, rp, examScores, diagCount: usePlacementCount(uid),
   })
 
   function AchievementCard({ item, unlocked }) {

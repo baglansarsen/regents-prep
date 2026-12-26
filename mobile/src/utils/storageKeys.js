@@ -13,3 +13,8 @@ const DEFAULT_SUBJECT = 'living-environment'
 export function skipUnlocksKey(subject) {
   return `@skipUnlocks_${subject ?? DEFAULT_SUBJECT}`
 }
+
+/** Set once an account has actually taken the placement test (not just skipped it). */
+export function diagnosticTakenKey(uid) {
+  return `@diagnosticTaken_v1_${uid}`
+}

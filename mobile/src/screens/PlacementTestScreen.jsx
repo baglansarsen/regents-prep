@@ -16,6 +16,7 @@ import {
 } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import AsyncStorage from '@react-native-async-storage/async-storage'
+import { diagnosticTakenKey } from '../utils/storageKeys'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
 import { useSubject } from '../context/SubjectContext'
@@ -233,6 +234,8 @@ export default function PlacementTestScreen({ onComplete }) {
       }
     }
 
+    // markDone also runs when there is no test to take, so record this apart.
+    try { await AsyncStorage.setItem(diagnosticTakenKey(uid), '1') } catch {}
     await markDone()
     setSaving(false)
     onComplete?.()

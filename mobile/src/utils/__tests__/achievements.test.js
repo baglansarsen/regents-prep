@@ -1,4 +1,5 @@
 import { computeAchievements } from '../achievements'
+import { SUBJECTS } from '../../content/subjects'
 import { TOPICS as LS_TOPICS } from '../../content/life-science/questions'
 import { TOPICS as GEO_TOPICS } from '../../content/geometry/questions'
 import { TOPICS as CHEM_TOPICS } from '../../content/chemistry/questions'
@@ -22,10 +23,9 @@ describe('computeAchievements includes life-science achievements', () => {
     expect(earned.some((a) => a.id === 'ls_cell_biologist')).toBe(true)
   })
 
-  it('the total achievement count includes all three subjects', () => {
+  it('lists a subject once the student is on it or has done it', () => {
     const { total } = computeAchievements({ history: [] })
-    // 9 life-science achievements must be counted even with zero history.
-    expect(total).toBeGreaterThanOrEqual(9)
+    expect(computeAchievements({ history: [], subject: 'life-science' }).total).toBeGreaterThanOrEqual(total + 9)
   })
 
   it('life-science achievements do not fire from unrelated subject history alone', () => {
@@ -102,5 +102,29 @@ describe('computeAchievements includes chemistry achievements', () => {
       const covered = CHEM_ACHIEVEMENTS.some((a) => a.condition({ topicsPassed: new Set([u.topic]) }))
       expect(covered).toBe(true)
     }
+  })
+})
+
+describe('achievements across all subjects', () => {
+  it('every achievement has a name, an emoji and a description', () => {
+    const history = Object.values(SUBJECTS).map((subject) => ({ subject, topic: null, pct: 10 }))
+    const { earned, locked } = computeAchievements({ history })
+    const blank = [...earned, ...locked].filter((a) => !a.name || !a.emoji || !a.description || !a.tier)
+    expect(blank.map((a) => a.id)).toEqual([])
+    const ids = [...earned, ...locked].map((a) => a.id)
+    expect(new Set(ids).size).toBe(ids.length)
+  })
+
+  it('a perfect Geometry quiz earns nothing from other subjects', () => {
+    const history = [{ subject: 'geometry', topic: GEO_TOPICS.LINES_ANGLES, pct: 100, correct: 10, total: 10 }]
+    const { earned, locked } = computeAchievements({ history, subject: 'geometry', streak: 9 })
+    const others = [...earned, ...locked].filter((a) => /^(chem|ls|es|physics|a1|a2|gh|us|en)_/.test(a.id))
+    expect(others).toEqual([])
+    expect(earned.map((a) => a.id)).toEqual(expect.arrayContaining(['first_quiz', 'perfect', 'geo_congruence_master']))
+  })
+
+  it.each(['physics', 'algebra-1', 'english', 'us-history'])('%s quizzes count toward the general achievements', (subject) => {
+    const { earned } = computeAchievements({ history: [{ subject, topic: 'x', pct: 90, correct: 45, total: 50 }] })
+    expect(earned.map((a) => a.id)).toEqual(expect.arrayContaining(['first_quiz', 'q50', 'mastery']))
   })
 })

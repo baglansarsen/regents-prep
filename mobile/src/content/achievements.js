@@ -131,6 +131,7 @@ export const ACHIEVEMENTS = [
     condition: (s) => s.xp >= 2000,
   },
 
+  // subjectOnly: about Living Environment itself. The rest count every subject.
   // ── Topic Mastery ─────────────────────────────────────────────────────────
   {
     id: 'cell_pass',
@@ -138,6 +139,7 @@ export const ACHIEVEMENTS = [
     emoji: '🔬',
     description: 'Pass Cell Structure & Transport (65%+)',
     tier: 'silver',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.has(TOPICS.CELL_STRUCTURE),
   },
   {
@@ -146,6 +148,7 @@ export const ACHIEVEMENTS = [
     emoji: '🧬',
     description: 'Pass Genetics & Heredity (65%+)',
     tier: 'silver',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.has(TOPICS.GENETICS),
   },
   {
@@ -154,6 +157,7 @@ export const ACHIEVEMENTS = [
     emoji: '🦕',
     description: 'Pass Evolution (65%+)',
     tier: 'silver',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.has(TOPICS.EVOLUTION),
   },
   {
@@ -162,6 +166,7 @@ export const ACHIEVEMENTS = [
     emoji: '🌿',
     description: 'Pass Ecology (65%+)',
     tier: 'silver',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.has(TOPICS.ECOLOGY),
   },
   {
@@ -170,6 +175,7 @@ export const ACHIEVEMENTS = [
     emoji: '🫀',
     description: 'Pass Human Body Systems (65%+)',
     tier: 'silver',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.has(TOPICS.HUMAN_BODY),
   },
   {
@@ -178,6 +184,7 @@ export const ACHIEVEMENTS = [
     emoji: '📊',
     description: 'Pass Data & Investigations (65%+)',
     tier: 'silver',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.has(TOPICS.SCIENCE_PRACTICES),
   },
   {
@@ -186,6 +193,7 @@ export const ACHIEVEMENTS = [
     emoji: '🌈',
     description: 'Pass all 6 topics (65%+ each)',
     tier: 'gold',
+    subjectOnly: true,
     condition: (s) => s.topicsPassed.size >= 6,
   },
 ]
