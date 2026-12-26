@@ -192,13 +192,19 @@ export function useFriends(uid) {
     }
   }
 
+  // Resolves to true once a request is sent, so the caller doesn't have to
+  // read addError, which only updates on the next render.
   const addByCode = useCallback(async (code) => {
+    const fail = (message) => { setAddError(message); return false }
     setAddError(null)
     try {
       const codeDoc = await getDoc(doc(db, 'friendCodes', code.toUpperCase()))
-      if (!codeDoc.exists()) { setAddError('Friend code not found.'); return }
+      if (!codeDoc.exists()) return fail('Friend code not found.')
       const target = codeDoc.data()
-      if (target.uid === uid) { setAddError("That's your own code!"); return }
+      if (target.uid === uid) return fail("That's your own code!")
+      if (friends.some((f) => f.id === target.uid || f.uid === target.uid)) return fail("You're already friends.")
+      if (sentRequests.some((r) => r.toUid === target.uid)) return fail('You already sent this friend a request.')
+      if (incomingRequests.some((r) => r.fromUid === target.uid)) return fail('This friend already sent you a request. Accept it in Social.')
 
       await addDoc(collection(db, 'friendRequests'), {
         fromUid: uid,
@@ -208,10 +214,11 @@ export function useFriends(uid) {
         timestamp: serverTimestamp(),
       })
       setSent((prev) => [...prev, { fromUid: uid, toUid: target.uid, toName: nicknameFor(target.uid) }])
+      return true
     } catch (e) {
-      setAddError(e.message)
+      return fail(e.message)
     }
-  }, [uid])
+  }, [uid, friends, sentRequests, incomingRequests])
 
   // Send a friend request directly by UID (used from leaderboard / profile views)
   const sendRequestByUid = useCallback(async (toUid, toName) => {
