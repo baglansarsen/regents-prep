@@ -13,12 +13,22 @@ const MASTERY_NEED   = 2
 // sees results immediately — before the Firestore write round-trips. Cleared once confirmed.
 const _pending = []
 
+// Finished lessons are worked out from quiz history, so all of it has to be
+// read: with only the newest rows, early lessons lock again as they age out.
+// It is read in full once per app session and account; after that, reloads fetch
+// the newest rows and merge them in.
+const RECENT_LIMIT = 200
+let _fullHistory = null   // { uid, rows } once a complete server read has landed
+let _fullLoad    = null   // { uid, promise } while one is in flight, so screens share it
+
 // Call when an in-session account swap (e.g. guest -> real sign-in) discards the
 // previous uid's session — without this, an in-flight guest quiz-result write can
 // still be sitting in this module-level queue and merge into the next account's
 // history the moment its first loadHistory() resolves.
 export function resetPendingProgress() {
   _pending.length = 0
+  _fullHistory = null
+  _fullLoad = null
 }
 
 // Same entries in the same order → keep the old array so consumers' memos and
@@ -106,6 +116,7 @@ export function useProgress(uid) {
     } finally {
       const idx = _pending.indexOf(pending)
       if (idx >= 0) _pending.splice(idx, 1)
+      _fullLoad = null   // a read already in flight may predate this result
     }
     loadHistory(uid).then((h) => setHistory(mergeWithPending(h)))
   }
@@ -139,9 +150,32 @@ export function useProgress(uid) {
   return { history, historyLoaded, saveResult, reloadHistory, masteryPct, isMastered }
 }
 
+const toRows = (snap) => snap.docs.map((d) => ({ id: d.id, ...d.data() }))
+
 async function loadHistory(uid) {
-  const ref = collection(db, 'users', uid, 'quizHistory')
-  const q = query(ref, orderBy('timestamp', 'desc'), limit(200))
-  const snap = await getDocs(q)
-  return snap.docs.map((d) => ({ id: d.id, ...d.data() }))
+  const newestFirst = [collection(db, 'users', uid, 'quizHistory'), orderBy('timestamp', 'desc')]
+
+  if (_fullHistory?.uid === uid) {
+    const recent = toRows(await getDocs(query(...newestFirst, limit(RECENT_LIMIT))))
+    const older  = _fullHistory?.uid === uid ? _fullHistory.rows : []
+    const ids    = new Set(recent.map((r) => r.id))
+    const rows   = [...recent, ...older.filter((r) => !ids.has(r.id))]
+    if (_fullHistory?.uid === uid) _fullHistory = { uid, rows }
+    return rows
+  }
+
+  if (_fullLoad?.uid !== uid) {
+    const load = { uid }
+    load.promise = getDocs(query(...newestFirst))
+      .then((snap) => {
+        const rows = toRows(snap)
+        // Offline, the local cache may hold only part of the history: use it
+        // now, but read again next time.
+        if (_fullLoad === load && !snap.metadata?.fromCache) _fullHistory = { uid, rows }
+        return rows
+      })
+      .finally(() => { if (_fullLoad === load) _fullLoad = null })
+    _fullLoad = load
+  }
+  return _fullLoad.promise
 }
