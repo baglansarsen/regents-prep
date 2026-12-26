@@ -101,10 +101,16 @@ export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
     return written ? [...mc, written] : mc
   }
 
+  // A unit challenge: a mix from the whole unit, but no longer than a lesson.
+  // Some pools hold hundreds of questions, and a pass allows only 3 mistakes.
+  function challengeQuestions(p) {
+    return orderByDifficulty(pickForLesson(p, lessonSize))
+  }
+
   // Shared slicer for skill/sub-topic units (no written capstone — pure MC).
   // Ordered easy→hard within the lesson (light shuffle per tier).
   function sliceLessons(p, lessonIndex, lessonCount) {
-    if (lessonIndex >= lessonCount) return orderByDifficulty(p)
+    if (lessonIndex >= lessonCount) return challengeQuestions(p)
     const chunkSize = Math.ceil(p.length / lessonCount) || 1
     const slice = p.slice(lessonIndex * chunkSize, lessonIndex * chunkSize + chunkSize)
     return orderByDifficulty(pickForLesson(slice, lessonSize))
@@ -112,16 +118,16 @@ export function makeLessonApi({ exams, topicMap, lessonSize = 20 }) {
 
   /**
    * Distribute the unit's exam pool across lessonCount lesson slots.
-   * lessonIndex >= lessonCount means "challenge lesson" — return full shuffled pool.
+   * lessonIndex >= lessonCount means "challenge lesson" — up to lessonSize questions from the full pool.
    * Normal lessons: evenly slice the pool and randomly cap at lessonSize.
    */
   function getLessonQuestions(unitTopic, lessonIndex, lessonCount) {
     const topicPool = getExamPool(unitTopic)
 
-    // No valid chunking (or asking past the last lesson) → return the whole
-    // shuffled pool. Guards lessonCount < 1, which would make chunkSize Infinity.
+    // No valid chunking (or asking past the last lesson) → the unit challenge,
+    // drawn from the whole pool. Guards lessonCount < 1, which would make chunkSize Infinity.
     if (!(lessonCount >= 1) || lessonIndex >= lessonCount) {
-      return orderByDifficulty(topicPool)
+      return challengeQuestions(topicPool)
     }
 
     const chunkSize = Math.ceil(topicPool.length / lessonCount)

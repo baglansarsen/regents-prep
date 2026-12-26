@@ -74,13 +74,8 @@ import PressScale from '../motion/PressScale'
 import Burst from '../motion/Burst'
 import LevelUpCelebration from '../motion/LevelUpCelebration'
 import { hapticSuccess } from '../utils/haptics'
-
-const MILESTONE_GIFTS = {
-  3:  { rp: 50,   items: {},                       label: '50 ⭐ RP!' },
-  7:  { rp: 150,  items: { apple: 1 },             label: '150 ⭐ RP + 🍎 Apple!' },
-  14: { rp: 400,  items: { ramen: 1 },             label: '400 ⭐ RP + 🍜 Ramen!' },
-  30: { rp: 1000, items: { sushi: 1, glowAura: 1 }, label: '1000 ⭐ RP + 🍣 Sushi + ✨ Glow Aura!' },
-}
+import { QUICK_QUIZ_SIZE } from '../utils/studyConstants'
+import { milestoneGift } from '../utils/milestoneGifts'
 
 const GOAL_PET_MESSAGES = {
   dog:     "WOOF WOOF! You crushed it! I'm so proud of you today! 🐕",
@@ -362,10 +357,10 @@ export default function HomeScreen({ navigation }) {
         const earned     = MILESTONES.filter((m) => streak >= m && m > last)
         if (earned.length === 0) return
         const top  = earned[earned.length - 1]
-        const gift = MILESTONE_GIFTS[top]
+        const gift = milestoneGift(top)
         await AsyncStorage.setItem(key, String(top)).catch(() => {})
-        if (gift.xp)      await earnRP(gift.xp)
-        for (const [itemId, qty] of Object.entries(gift.items ?? {})) {
+        await earnRP(gift.rp)
+        for (const [itemId, qty] of Object.entries(gift.items)) {
           await addInventory(itemId, qty)
         }
         triggerReaction('celebrate')
@@ -722,7 +717,7 @@ export default function HomeScreen({ navigation }) {
   function startStimulusPractice(unit) {
     const questionSet = sd.getExamContextQuestions(unit.topic)
     if (!questionSet.length) return
-    livesGate(() => navigation.navigate('Quiz', { questionSet, topic: unit.topic, subject, lessonIndex: null }))
+    livesGate(() => navigation.navigate('Quiz', { questionSet: questionSet.slice(0, QUICK_QUIZ_SIZE), topic: unit.topic, subject, lessonIndex: null }))
   }
 
   // Smart Review — prioritized queued mistakes; topic-scoped for in-unit Fix-ups,
@@ -748,7 +743,7 @@ export default function HomeScreen({ navigation }) {
     livesGate(() => navigation.navigate('Quiz', { questionSet: pool, topic, subject, isMistakesPractice: true }))
   }
 
-  function startQuiz(topic, { limit, isCheckup = false } = {}) {
+  function startQuiz(topic, { limit = QUICK_QUIZ_SIZE, isCheckup = false } = {}) {
     let questionSet
     if (isCheckup) {
       // Real diagnostic coverage across the whole subject (>=1 question
@@ -758,8 +753,7 @@ export default function HomeScreen({ navigation }) {
       questionSet = buildUnitSampledSet(units, sd.getByTopic, checkupTarget(units.length))
     } else {
       const pool = topic ? sd.getByTopic(topic) : sd.questions
-      const shuffled = shuffle(pool)
-      questionSet = limit ? shuffled.slice(0, limit) : shuffled
+      questionSet = shuffle(pool).slice(0, limit)
     }
     if (!questionSet.length) return
     const params = { questionSet, topic, subject, isCheckup }
@@ -1424,7 +1418,7 @@ export default function HomeScreen({ navigation }) {
               {milestoneModal?.streak}-Day Streak!
             </Text>
             <Text style={[T.body, { color: C.textMuted, textAlign: 'center', marginTop: 4 }]}>
-              {pet.name} has a gift for you!
+              {PETS_ENABLED && pet.name ? `${pet.name} has a gift for you!` : 'Reggie has a gift for you!'}
             </Text>
             <Text style={[T.h3, { color: C.brand, textAlign: 'center', marginTop: 12 }]}>
               {milestoneModal?.label}

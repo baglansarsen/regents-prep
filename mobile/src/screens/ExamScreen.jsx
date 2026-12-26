@@ -78,9 +78,10 @@ export default function ExamScreen({ route, navigation }) {
     checkAndEvolve(rp + rpEarned)
     markStudied()
 
-    // Log exam activity
-    logActivity(uid, 'exam_complete', `Completed ${exam.name} exam (${pct}%)`, {
-      exam: exam.name, correct, total: mcQuestions.length, pct, rpEarned,
+    // Log exam activity. Most exams have a label and no name.
+    const examName = exam.name ?? exam.label ?? 'Regents'
+    logActivity(uid, 'exam_complete', `Completed ${examName} exam (${pct}%)`, {
+      exam: examName, correct, total: mcQuestions.length, pct, rpEarned,
     })
 
     // Persist wrong MC answers for "Practice Mistakes" mode

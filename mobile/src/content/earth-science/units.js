@@ -179,7 +179,7 @@ function getMixedReviewPool() {
 // exported from the shared engine, since this is the one unit whose pool
 // isn't just `getExamPool(topic)`).
 function sliceMixedReviewLessons(pool, lessonIndex, lessonCount) {
-  if (!(lessonCount >= 1) || lessonIndex >= lessonCount) return orderByDifficulty(pool)
+  if (!(lessonCount >= 1) || lessonIndex >= lessonCount) return orderByDifficulty(pickForLesson(pool, LESSON_SIZE))
   const chunkSize = Math.ceil(pool.length / lessonCount)
   const start = lessonIndex * chunkSize
   const slice = pool.slice(start, start + chunkSize)
