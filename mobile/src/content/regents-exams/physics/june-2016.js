@@ -833,10 +833,10 @@ export default {
       "type": "multiple-choice",
       "text": "Which circuit diagram represents voltmeter V connected correctly to measure the potential difference across resistor R₂?",
       "choices": [
-        "V in series with R₂ (incorrect — series connection)",
-        "V in parallel with R₁ (incorrect — measures R₁ voltage)",
-        "V in parallel with R₂ (correct — parallel connection)",
-        "V in series with the battery (incorrect — measures total EMF)"
+        "V in series with R₂",
+        "V in parallel with R₁",
+        "V in parallel with R₂",
+        "V in series with the battery"
       ],
       "topic": "Electricity",
       "correct": 2,
