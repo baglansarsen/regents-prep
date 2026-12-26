@@ -237,7 +237,7 @@ export default {
       "topic": "Triangles & Congruence",
       "correct": 2,
       "explanation": "If both pairs of opposite sides are congruent (QR ≅ TS and QT ≅ RS), the quadrilateral is a parallelogram by the SSS converse.",
-      "diveDeep": "There are five valid ways to prove a quadrilateral is a parallelogram: both pairs of opposite sides parallel; both pairs of opposite sides congruent; both pairs of opposite angles congruent; diagonals bisect each other; one pair of opposite sides both parallel AND congruent. Choice (2) only shows one diagonal is bisected and one pair of sides congruent — insufficient. Choice (3) shows both pairs congruent — sufficient. Memorize all five criteria.",
+      "diveDeep": "There are five valid ways to prove a quadrilateral is a parallelogram: both pairs of opposite sides parallel; both pairs of opposite sides congruent; both pairs of opposite angles congruent; diagonals bisect each other; one pair of opposite sides both parallel AND congruent. Choice B only shows one diagonal is bisected and one pair of sides congruent — insufficient. Choice C shows both pairs congruent — sufficient. Memorize all five criteria.",
       "skill": "proof",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 2,

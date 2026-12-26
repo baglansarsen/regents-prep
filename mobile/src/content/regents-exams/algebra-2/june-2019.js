@@ -316,7 +316,7 @@ export default {
       "topic": "Exponential & Logarithmic",
       "correct": 1,
       "explanation": "As compounding frequency n grows without bound, the compound-interest formula approaches the continuous-growth model S(t) = 50e^(0.02t).",
-      "diveDeep": "The limit of (1 + r/n)^(nt) as n → ∞ is e^(rt); this is the definition of continuous compounding. So more frequent compounding nudges the account value toward the natural-exponential model with the same rate. Choice (4) is true only as a literal substitution when n = 1, but it is phrased as an \"approaches\" limit, which is the wrong concept. Understanding the connection between discrete compounding and e is central to exponential growth problems.",
+      "diveDeep": "The limit of (1 + r/n)^(nt) as n → ∞ is e^(rt); this is the definition of continuous compounding. So more frequent compounding nudges the account value toward the natural-exponential model with the same rate. Choice D is true only as a literal substitution when n = 1, but it is phrased as an \"approaches\" limit, which is the wrong concept. Understanding the connection between discrete compounding and e is central to exponential growth problems.",
       "skill": "modeling",
       "subTopic": "Exponential Models",
       "difficulty": 3,

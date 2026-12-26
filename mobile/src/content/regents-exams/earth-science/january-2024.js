@@ -133,7 +133,7 @@ export default {
       subTopic: 'Storms',
       correct: 2,
       image: '/images/exams/es-january-2024/q12.png',
-      explanation: 'The pair of symbols in choice 3 represents thunderstorm and tornado/funnel cloud symbols, both indicating severe weather conditions.',
+      explanation: 'The pair of symbols in choice C represents thunderstorm and tornado/funnel cloud symbols, both indicating severe weather conditions.',
       diveDeep: 'Weather station models use standard symbols defined in the Earth Science Reference Tables. Severe weather symbols include the thunderstorm symbol (a jagged lightning bolt pattern) and the tornado/funnel cloud symbol. Students should study the weather symbol key in the Reference Tables before the exam. Drizzle, fog, and rain are less severe. Severe weather is associated with strong lifting mechanisms, steep temperature gradients, and large amounts of atmospheric moisture.',
     },
     {

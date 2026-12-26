@@ -164,7 +164,7 @@ export default {
       "topic": "Statistics & Probability",
       "correct": 2,
       "image": "/images/exams/alg1-august-2024/q9.png",
-      "explanation": "Ordering the data (69, 70, 70, 71, 72, 74, 76, 78) gives minimum 69, Q1 = 70, median 71.5, Q3 = 75, maximum 78, which matches the box plot in choice (3).",
+      "explanation": "Ordering the data (69, 70, 70, 71, 72, 74, 76, 78) gives minimum 69, Q1 = 70, median 71.5, Q3 = 75, maximum 78, which matches the box plot in choice C).",
       "diveDeep": "To build a box plot, first sort the data, then find the five-number summary: minimum, first quartile (Q1, median of lower half), median, third quartile (Q3, median of upper half), and maximum. With 8 values the median is the average of the 4th and 5th values (71 and 72 → 71.5). Match each of these five marks to the whiskers and box edges; a wrong choice usually has a misplaced quartile or median line.",
       "skill": "graphing",
       "subTopic": "Data & Distributions",

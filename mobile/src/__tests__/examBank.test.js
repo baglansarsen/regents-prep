@@ -36,6 +36,17 @@ describe('exam bank', () => {
     expect(raw.map(({ id }) => id)).toEqual([])
   })
 
+  it('names the marked answer when an explanation gives letters', () => {
+    const wrong = multipleChoice.filter(({ q }) => {
+      const text   = `${q.explanation ?? ''} ${q.diveDeep ?? ''}`
+      const letter = 'ABCDE'[q.correct]
+      const right  = [...text.matchAll(/\bChoice ([A-E]) is (?:the )?correct/g)].map((m) => m[1])
+      const not    = [...text.matchAll(/\bchoice ([A-E]) is (?:incorrect|wrong)/gi)].map((m) => m[1])
+      return right.some((l) => l !== letter) || not.includes(letter) || /\bchoices? \(?0/i.test(text)
+    })
+    expect(wrong.map(({ id }) => id)).toEqual([])
+  })
+
   it('does not give the answer away in the choices', () => {
     const told = multipleChoice.filter(({ q }) => /\((?:in)?correct\b/i.test(q.choices.join(' ')))
     expect(told.map(({ id }) => id)).toEqual([])

@@ -326,8 +326,8 @@ export default {
       ],
       "topic": "Quadrilaterals",
       "correct": 2,
-      "explanation": "Choice 3 has one pair of sides congruent and a different pair parallel; for the \"one pair congruent and parallel\" theorem, the same pair must be both congruent and parallel, so this does not guarantee a parallelogram.",
-      "diveDeep": "A quadrilateral is a parallelogram if its diagonals bisect each other, if both pairs of opposite sides are congruent, if both pairs are parallel, or if one pair of opposite sides is both parallel AND congruent. Choice 3 fails because ES and TB are congruent while BE and TS are the pair that is parallel; mismatching which pair is congruent versus parallel breaks the theorem. When choosing, verify that the congruent pair and parallel pair are the same sides if you are relying on the \"one pair\" condition.",
+      "explanation": "Choice C has one pair of sides congruent and a different pair parallel; for the \"one pair congruent and parallel\" theorem, the same pair must be both congruent and parallel, so this does not guarantee a parallelogram.",
+      "diveDeep": "A quadrilateral is a parallelogram if its diagonals bisect each other, if both pairs of opposite sides are congruent, if both pairs are parallel, or if one pair of opposite sides is both parallel AND congruent. Choice C fails because ES and TB are congruent while BE and TS are the pair that is parallel; mismatching which pair is congruent versus parallel breaks the theorem. When choosing, verify that the congruent pair and parallel pair are the same sides if you are relying on the \"one pair\" condition.",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
     },

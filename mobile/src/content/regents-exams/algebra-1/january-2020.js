@@ -274,7 +274,7 @@ export default {
       ],
       "topic": "Polynomials & Factoring",
       "correct": 1,
-      "explanation": "Expanding choice 2 gives −4x³ − x² + 6x + 8. The x² and x terms have the wrong signs, so it is not equivalent.",
+      "explanation": "Expanding choice B gives −4x³ − x² + 6x + 8. The x² and x terms have the wrong signs, so it is not equivalent.",
       "diveDeep": "To test equivalence of polynomial expressions, fully expand each candidate and compare term-by-term to the target. Distribute carefully and combine like terms; even one wrong sign on a middle term breaks equivalence. Here x(−4x² − x + 6) produces −x² and +6x instead of the required +x² and −6x. When a question asks which is NOT equivalent, expanding each option and matching coefficients is the most reliable approach.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."

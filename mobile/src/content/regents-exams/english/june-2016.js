@@ -18,7 +18,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The passage describes the street as 'blind' and 'quiet,' with 'ruinous houses' and a cold, damp atmosphere, which creates a somber, gloomy mood.",
-      "diveDeep": "Choice 1 is incorrect because the neighborhood is described with emotional weight, not indifference. Choice 3 is incorrect because the setting suggests quiet decay rather than tense anxiety. Choice 4 is incorrect because there is no sense of regret or longing for the past in the physical description itself. Students often confuse a gloomy setting with anxiety, but the quiet, dark, and inactive environment specifically evokes gloom.",
+      "diveDeep": "Choice A is incorrect because the neighborhood is described with emotional weight, not indifference. Choice C is incorrect because the setting suggests quiet decay rather than tense anxiety. Choice D is incorrect because there is no sense of regret or longing for the past in the physical description itself. Students often confuse a gloomy setting with anxiety, but the quiet, dark, and inactive environment specifically evokes gloom.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -33,7 +33,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "Comparing her name to a 'summons' that calls to all his 'foolish blood' shows his intense obsession and romantic infatuation.",
-      "diveDeep": "Choice 1 is incorrect as it describes a simple physical action of watching from the shadows. Choice 2 is incorrect because it describes waiting for her rather than his internal attitude towards her. Choice 4 is incorrect because it is a direct quote from Mangan's sister rather than the narrator's reflection on her. Students sometimes choose Choice 1 due to the imagery of 'shadows,' but Choice 3 directly addresses his obsessive, worshipful attitude.",
+      "diveDeep": "Choice A is incorrect as it describes a simple physical action of watching from the shadows. Choice B is incorrect because it describes waiting for her rather than his internal attitude towards her. Choice D is incorrect because it is a direct quote from Mangan's sister rather than the narrator's reflection on her. Students sometimes choose Choice A due to the imagery of 'shadows,' but Choice C directly addresses his obsessive, worshipful attitude.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -48,7 +48,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "Mangan's sister expresses disappointment that she cannot go to Araby because 'there would be a retreat that week in her convent.'",
-      "diveDeep": "Choice 1 is incorrect because she is talking to the narrator about it, showing she is not disinterested. Choice 2 is incorrect because her tone is serious about her religious retreat, not silly. Choice 4 is incorrect because there is no conflict or tension indicated, only regret that she cannot attend. Students might choose tension because they expect awkwardness in a teenage interaction, but the text explicitly states the retreat prevents her from going, causing disappointment.",
+      "diveDeep": "Choice A is incorrect because she is talking to the narrator about it, showing she is not disinterested. Choice B is incorrect because her tone is serious about her religious retreat, not silly. Choice D is incorrect because there is no conflict or tension indicated, only regret that she cannot attend. Students might choose tension because they expect awkwardness in a teenage interaction, but the text explicitly states the retreat prevents her from going, causing disappointment.",
       "topic": "Close Reading"
     },
     {
@@ -63,7 +63,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The narrator notes that his normal schoolwork now seems like 'child's play' and 'ugly monotonous child's play' compared to his thoughts of Araby and Mangan's sister.",
-      "diveDeep": "Choice 2 is incorrect because the narrator is losing interest in his studies, not determining an academic focus. Choice 3 is incorrect because his thoughts of her are a distraction he cannot eliminate. Choice 4 is incorrect because his relationship with his family is not reassessed here, only his lack of focus on school. Students often mistake the narrator's criticism of school as a plan to focus on another study, whereas he is simply infatuated.",
+      "diveDeep": "Choice B is incorrect because the narrator is losing interest in his studies, not determining an academic focus. Choice C is incorrect because his thoughts of her are a distraction he cannot eliminate. Choice D is incorrect because his relationship with his family is not reassessed here, only his lack of focus on school. Students often mistake the narrator's criticism of school as a plan to focus on another study, whereas he is simply infatuated.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -78,7 +78,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The train is described as nearly empty ('tolerably empty') and moving through 'ruinous houses' and over a 'twinkling river' in solitude, highlighting the narrator's isolation on his journey.",
-      "diveDeep": "Choice 1 is incorrect because his journey has a clear purpose, showing no confusion about his destination. Choice 3 is incorrect because the narrator is not being persecuted or chased. Choice 4 is incorrect because there is no deception involved in the train ride itself. Students may choose confusion due to the strange surroundings, but the emphasis on the empty train and lack of company points to isolation.",
+      "diveDeep": "Choice A is incorrect because his journey has a clear purpose, showing no confusion about his destination. Choice C is incorrect because the narrator is not being persecuted or chased. Choice D is incorrect because there is no deception involved in the train ride itself. Students may choose confusion due to the strange surroundings, but the emphasis on the empty train and lack of company points to isolation.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -93,7 +93,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The narrator arrives to find the bazaar mostly closed, dark, and silent, representing the collapse of his romanticized expectations and false promise.",
-      "diveDeep": "Choice 1 is incorrect because the bazaar is closing and empty, not displaying excessive greed. Choice 2 is incorrect because it represents disillusionment rather than future wealth. Choice 4 is incorrect because the narrator's infatuation is shattered, not fulfilled as lasting love. Students are often misled by the earlier magical descriptions of Araby, but its reality is a disappointment.",
+      "diveDeep": "Choice A is incorrect because the bazaar is closing and empty, not displaying excessive greed. Choice B is incorrect because it represents disillusionment rather than future wealth. Choice D is incorrect because the narrator's infatuation is shattered, not fulfilled as lasting love. Students are often misled by the earlier magical descriptions of Araby, but its reality is a disappointment.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -108,7 +108,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The narrator's entire quest to go to Araby is motivated by his romantic infatuation with Mangan's sister and his promise to bring her a gift.",
-      "diveDeep": "Choice 1 is incorrect because he ignores schoolwork and finds it tedious. Choice 2 is incorrect because his family's delay actually hinders his quest, and he acts in spite of them. Choice 3 is incorrect because he is focused on his immediate romantic obsession rather than past memories. Students might choose family situation because his uncle's lateness is a key plot point, but his actions are driven by his infatuation.",
+      "diveDeep": "Choice A is incorrect because he ignores schoolwork and finds it tedious. Choice B is incorrect because his family's delay actually hinders his quest, and he acts in spite of them. Choice C is incorrect because he is focused on his immediate romantic obsession rather than past memories. Students might choose family situation because his uncle's lateness is a key plot point, but his actions are driven by his infatuation.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -123,7 +123,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "In the context of the narrator's self-realization of vanity, he sees himself as a creature driven and mocked or taunted by his own foolish illusions.",
-      "diveDeep": "Choice 2 is incorrect because he is not physically or socially restrained by vanity. Choices 3 and 4 are incorrect because the narrator feels shame and anger, which are opposite to feeling rewarded or flattered. Students often confuse 'derided' with 'restrained' because vanity limits his success, but 'derided' means mocked or taunted.",
+      "diveDeep": "Choice B is incorrect because he is not physically or socially restrained by vanity. Choices C and D are incorrect because the narrator feels shame and anger, which are opposite to feeling rewarded or flattered. Students often confuse 'derided' with 'restrained' because vanity limits his success, but 'derided' means mocked or taunted.",
       "topic": "Word Meaning in Context"
     },
     {
@@ -138,7 +138,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The narrator realizes the vanity and futility of his romanticized quest as the bazaar closes in darkness, forcing him to face his limitations.",
-      "diveDeep": "Choice 1 is incorrect because he did not ignore his opportunities; he actively pursued going to Araby. Choice 2 is incorrect because he does not defend his family, nor is his anger directed at them. Choice 4 is incorrect because his frustration is about failing to achieve his illusion, not denying responsibilities. Students often think the anger is directed at his uncle's lateness, but the final lines show it is self-directed frustration.",
+      "diveDeep": "Choice A is incorrect because he did not ignore his opportunities; he actively pursued going to Araby. Choice B is incorrect because he does not defend his family, nor is his anger directed at them. Choice D is incorrect because his frustration is about failing to achieve his illusion, not denying responsibilities. Students often think the anger is directed at his uncle's lateness, but the final lines show it is self-directed frustration.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -153,7 +153,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "This line captures the narrator's ultimate realization of the futility of his quest, highlighting the theme of disillusionment.",
-      "diveDeep": "Choice 1 is incorrect as it simply describes children playing in the street. Choice 2 is incorrect because it is a dialogue about money and does not convey the deeper thematic meaning. Choice 3 is incorrect because it is a description of the train route. Students may select Choice 3 because of its poetic description, but Choice 4 directly shows the narrator's recognition of reality overcoming his fantasy.",
+      "diveDeep": "Choice A is incorrect as it simply describes children playing in the street. Choice B is incorrect because it is a dialogue about money and does not convey the deeper thematic meaning. Choice C is incorrect because it is a description of the train route. Students may select Choice C because of its poetic description, but Choice D directly shows the narrator's recognition of reality overcoming his fantasy.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -168,7 +168,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The poet uses the repetition of 'night' and 'assembly line' to reinforce the monotonous and repetitive nature of factory work and human existence.",
-      "diveDeep": "Choice 2 is incorrect because there is no direct comparison using 'like' or 'as' in the first stanza. Choice 3 is incorrect because there are no references to historical, literary, or religious events. Choice 4 is incorrect because the language is direct and somber, not understated. Students might mistake the metaphorical comparison to assembly lines as a simile, but it lacks the words 'like' or 'as.'",
+      "diveDeep": "Choice B is incorrect because there is no direct comparison using 'like' or 'as' in the first stanza. Choice C is incorrect because there are no references to historical, literary, or religious events. Choice D is incorrect because the language is direct and somber, not understated. Students might mistake the metaphorical comparison to assembly lines as a simile, but it lacks the words 'like' or 'as.'",
       "topic": "Central Idea & Theme"
     },
     {
@@ -183,7 +183,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "Line 17 ('We share the same tempo and rhythm') directly connects the exhausted, numb human workers with the sick, choked trees and stars.",
-      "diveDeep": "Choice 1 is incorrect because the parallel does not focus on profit or economic gain. Choice 3 is incorrect because recreation is not discussed in the poem. Choice 4 is incorrect because the poem focuses on stagnation and monotony rather than sound and motion. Students often look for economic terms because of 'assembly line,' but the parallel is ecological and human.",
+      "diveDeep": "Choice A is incorrect because the parallel does not focus on profit or economic gain. Choice C is incorrect because recreation is not discussed in the poem. Choice D is incorrect because the poem focuses on stagnation and monotony rather than sound and motion. Students often look for economic terms because of 'assembly line,' but the parallel is ecological and human.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -198,7 +198,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The use of 'perhaps just out of habit—perhaps just out of sorrow' structure indicates the narrator's uncertainty about the reasons for their numbness.",
-      "diveDeep": "Choice 1 is incorrect because the narrator is too numb to feel active bitterness. Choices 2 and 3 are incorrect because the narrator lacks determination or selfishness, expressing instead a total lack of concern or drive. Students often confuse sorrow with bitterness, but the hesitant 'perhaps' structure points to uncertainty.",
+      "diveDeep": "Choice A is incorrect because the narrator is too numb to feel active bitterness. Choices B and C are incorrect because the narrator lacks determination or selfishness, expressing instead a total lack of concern or drive. Students often confuse sorrow with bitterness, but the hesitant 'perhaps' structure points to uncertainty.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -213,7 +213,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The phrase 'manufactured fate' implies that the narrator's life is pre-determined and artificial, leading to a sense of resignation to their existence.",
-      "diveDeep": "Choice 2 is incorrect because the narrator feels they have no control over their fate. Choice 3 is incorrect because the tone is hopeless, offering no signs of change. Choice 4 is incorrect because they are not actively rejecting nature, but rather identifying with its ruined state. Students might assume 'manufactured' implies a desire to build or control, but in this context, it means artificial and forced.",
+      "diveDeep": "Choice B is incorrect because the narrator feels they have no control over their fate. Choice C is incorrect because the tone is hopeless, offering no signs of change. Choice D is incorrect because they are not actively rejecting nature, but rather identifying with its ruined state. Students might assume 'manufactured' implies a desire to build or control, but in this context, it means artificial and forced.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -228,7 +228,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The phrase shows that the narrator is looking back at his childhood from an adult perspective, reflecting on his bilingual past.",
-      "diveDeep": "Choice 1 is incorrect because the phrase describes a structural point of view rather than an emotional mood. Choice 3 is incorrect because the phrase does not highlight creative writing or imagination. Choice 4 is incorrect because 'disposition' refers to character temperament, not retrospective viewpoint. Students often confuse perspective with mood, but here the phrase directly sets up the dual timeline of memory.",
+      "diveDeep": "Choice A is incorrect because the phrase describes a structural point of view rather than an emotional mood. Choice C is incorrect because the phrase does not highlight creative writing or imagination. Choice D is incorrect because 'disposition' refers to character temperament, not retrospective viewpoint. Students often confuse perspective with mood, but here the phrase directly sets up the dual timeline of memory.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -243,7 +243,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The narrator uses 'counterpoint' to describe the Spanish spoken at home versus the English spoken in public, representing the clash of contrasting cultures.",
-      "diveDeep": "Choice 1 is incorrect because it is not about differing memories, but simultaneous linguistic experiences. Choice 2 is incorrect because the narrator is describing language, not moral principles. Choice 4 is incorrect because the conflict is cultural and linguistic rather than philosophical. Students might confuse 'counterpoint' as a purely musical term, but here it metaphorically represents the interplay of two cultures.",
+      "diveDeep": "Choice A is incorrect because it is not about differing memories, but simultaneous linguistic experiences. Choice B is incorrect because the narrator is describing language, not moral principles. Choice D is incorrect because the conflict is cultural and linguistic rather than philosophical. Students might confuse 'counterpoint' as a purely musical term, but here it metaphorically represents the interplay of two cultures.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -258,7 +258,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The metaphor of 'exotic polysyllabic sounds would bloom' suggests the narrator's wonder and eagerness to understand the English language.",
-      "diveDeep": "Choice 2 is incorrect because he is not seeking personal recognition in this line, but merely listening. Choice 3 is incorrect because the narrator is fascinated by the sounds, not frustrated by authority. Choice 4 is incorrect because as a young boy, he is curious about the sounds rather than anxious about adulthood. Students often miss the positive connotation of 'bloom,' which indicates growth and eagerness.",
+      "diveDeep": "Choice B is incorrect because he is not seeking personal recognition in this line, but merely listening. Choice C is incorrect because the narrator is fascinated by the sounds, not frustrated by authority. Choice D is incorrect because as a young boy, he is curious about the sounds rather than anxious about adulthood. Students often miss the positive connotation of 'bloom,' which indicates growth and eagerness.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -273,7 +273,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The word 'public' contrasts with the narrator's private home life, emphasizing his feeling of separation and isolation from the English-speaking world.",
-      "diveDeep": "Choices 1 and 3 are incorrect because the narrator feels insecure and isolated in public, not accomplished or satisfied. Choice 2 is incorrect because he is not disillusioned by the public world, but rather intimidated and separated from it. Students often confuse separation with disillusionment, but the primary conflict is the boundary between the private family space and public society.",
+      "diveDeep": "Choices A and C are incorrect because the narrator feels insecure and isolated in public, not accomplished or satisfied. Choice B is incorrect because he is not disillusioned by the public world, but rather intimidated and separated from it. Students often confuse separation with disillusionment, but the primary conflict is the boundary between the private family space and public society.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -288,7 +288,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The narrator notes that his words 'could not extend to form complete thoughts' and he spoke poorly, showing his inability to communicate effectively in English.",
-      "diveDeep": "Choice 2 is incorrect because his focus is on the mechanics of speaking, not cultural understanding. Choice 3 is incorrect because he is highly aware of the difference between the two languages. Choice 4 is incorrect because his struggles are linguistic, not emotional. Students might think he cannot express emotions, but the text specifically details his lack of vocabulary and distinct sounds.",
+      "diveDeep": "Choice B is incorrect because his focus is on the mechanics of speaking, not cultural understanding. Choice C is incorrect because he is highly aware of the difference between the two languages. Choice D is incorrect because his struggles are linguistic, not emotional. Students might think he cannot express emotions, but the text specifically details his lack of vocabulary and distinct sounds.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -303,7 +303,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The narrator admits that while his parents' struggles had 'no serious consequences,' it was still 'unsettling' and weakened his trust in their protection, showing his conflicting emotions.",
-      "diveDeep": "Choice 1 is incorrect because he does not show low expectations, but rather anxiety about their authority. Choice 3 is incorrect because his concerns are emotional and safety-related rather than educational. Choice 4 is incorrect because he feels nervous and vulnerable, not hostile or angry toward his parents. Students often miss the duality in the paragraph where he claims it 'didn't matter' but also 'mattered very much,' which defines conflicting feelings.",
+      "diveDeep": "Choice A is incorrect because he does not show low expectations, but rather anxiety about their authority. Choice C is incorrect because his concerns are emotional and safety-related rather than educational. Choice D is incorrect because he feels nervous and vulnerable, not hostile or angry toward his parents. Students often miss the duality in the paragraph where he claims it 'didn't matter' but also 'mattered very much,' which defines conflicting feelings.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -318,7 +318,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "These lines focus on how hearing Spanish in the home made the narrator feel 'embraced' and 'specially recognized,' providing him with a sense of security.",
-      "diveDeep": "Choice 2 is incorrect because the text does not focus on the family's economic status in these lines. Choice 3 is incorrect because the passage emphasizes language and comfort rather than traditional or religious beliefs. Choice 4 is incorrect because Spanish is described as a source of clarity and belonging, not confusion. Students might choose confusion because of the bilingual theme, but the lines describe Spanish as a comforting refuge.",
+      "diveDeep": "Choice B is incorrect because the text does not focus on the family's economic status in these lines. Choice C is incorrect because the passage emphasizes language and comfort rather than traditional or religious beliefs. Choice D is incorrect because Spanish is described as a source of clarity and belonging, not confusion. Students might choose confusion because of the bilingual theme, but the lines describe Spanish as a comforting refuge.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -334,7 +334,7 @@ export default {
       "correct": 1,
       "image": "/images/exams/english/june-2016/q22.png",
       "explanation": "The narrator describes himself as a 'listening child' who focused on the sounds of English and Spanish, which represents his overall relationship with language during his childhood.",
-      "diveDeep": "Choice 1 is incorrect because it only refers to Spanish, not his overall experience with both languages. Choice 3 is incorrect because it focuses solely on his poor English speech, ignoring his private comfort. Choice 4 is incorrect because it focuses only on his nervousness regarding his parents. Students are often drawn to Choice 3 due to its focus on struggle, but the narrator stresses that his childhood was defined by a 'world compounded of sounds' rather than semantic understanding.",
+      "diveDeep": "Choice A is incorrect because it only refers to Spanish, not his overall experience with both languages. Choice C is incorrect because it focuses solely on his poor English speech, ignoring his private comfort. Choice D is incorrect because it focuses only on his nervousness regarding his parents. Students are often drawn to Choice C due to its focus on struggle, but the narrator stresses that his childhood was defined by a 'world compounded of sounds' rather than semantic understanding.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -349,7 +349,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The narrator explains that gaining the public language meant losing the intimate family voices and the private connection he shared with his family.",
-      "diveDeep": "Choice 2 is incorrect because speaking English comfortably means he is no longer distressed by its sounds. Choice 3 is incorrect because he becomes successful in school, showing interest in his work. Choice 4 is incorrect because the loss refers to family intimacy, not a struggle to make friends. Students often struggle with the paradox of 'loss implies the gain,' but the author explicitly details that public integration leads to private distance.",
+      "diveDeep": "Choice B is incorrect because speaking English comfortably means he is no longer distressed by its sounds. Choice C is incorrect because he becomes successful in school, showing interest in his work. Choice D is incorrect because the loss refers to family intimacy, not a struggle to make friends. Students often struggle with the paradox of 'loss implies the gain,' but the author explicitly details that public integration leads to private distance.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -364,7 +364,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "When the narrator describes raising his hand and speaking loudly to an entire roomful of faces, his tone reflects the confidence he gained in entering public society.",
-      "diveDeep": "Choice 1 is incorrect because the narrator is no longer fearful or distrustful in the classroom setting. Choice 2 is incorrect because his action is about self-assertion rather than respect for others. Choice 4 is incorrect because the text shows inclusion and growth, not intolerance. Students often mistake the end of childhood for a negative event, but the author frames it as a necessary step of confidence and public empowerment.",
+      "diveDeep": "Choice A is incorrect because the narrator is no longer fearful or distrustful in the classroom setting. Choice B is incorrect because his action is about self-assertion rather than respect for others. Choice D is incorrect because the text shows inclusion and growth, not intolerance. Students often mistake the end of childhood for a negative event, but the author frames it as a necessary step of confidence and public empowerment.",
       "topic": "Author's Craft & Tone"
     },
     {

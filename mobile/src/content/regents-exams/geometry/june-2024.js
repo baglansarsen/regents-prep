@@ -259,7 +259,7 @@ export default {
       "topic": "Similarity & Proof",
       "correct": 2,
       "explanation": "Under a dilation, area scales by the SQUARE of the scale factor, so △DRS has 3² = 9 times the area of △KLM, not 3 times — making that statement false.",
-      "diveDeep": "When a figure is dilated by scale factor k: angles are preserved (so ∠K = ∠D, making choice 1 false as an inequality but the question asks \"not always true\"), lengths scale by k, perimeter scales by k, but AREA scales by k². This area-versus-length distinction is one of the most tested ideas in Geometry. The trap in choice 3 is applying the linear factor (3) to area when it should be squared (9). Note choice 1 says m∠K > m∠D which is never true since they're equal — but choice 3 is the intended \"not always true\" area statement. Always remember: area uses the square of the scale factor, volume uses the cube.",
+      "diveDeep": "When a figure is dilated by scale factor k: angles are preserved (so ∠K = ∠D, making choice A false as an inequality but the question asks \"not always true\"), lengths scale by k, perimeter scales by k, but AREA scales by k². This area-versus-length distinction is one of the most tested ideas in Geometry. The trap in choice C is applying the linear factor (3) to area when it should be squared (9). Note choice A says m∠K > m∠D which is never true since they're equal — but choice C is the intended \"not always true\" area statement. Always remember: area uses the square of the scale factor, volume uses the cube.",
       "subTopic": "Similarity",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."

@@ -18,7 +18,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The first paragraph describes Mrs. Bishop's rising annoyance as she realizes she lacks enough money for a taxi and is forced to take the subway, establishing a sense of frustration.",
-      "diveDeep": "Choice 1 is incorrect because she is angry and resistant to her situation, not submissive. Choice 2 is incorrect because there is no time constraint or threat creating urgency. Choice 4 is incorrect as she is not in despair or completely hopeless, but rather irritated and bitter. Students often confuse temporary irritation or anger with deeper hopelessness (Choice 4), failing to note her active sense of grievance. This question tests the analysis of mood and how setting and characters' initial thoughts establish tone in exposition.",
+      "diveDeep": "Choice A is incorrect because she is angry and resistant to her situation, not submissive. Choice B is incorrect because there is no time constraint or threat creating urgency. Choice D is incorrect as she is not in despair or completely hopeless, but rather irritated and bitter. Students often confuse temporary irritation or anger with deeper hopelessness (Choice D, failing to note her active sense of grievance. This question tests the analysis of mood and how setting and characters' initial thoughts establish tone in exposition.",
       "topic": "Close Reading"
     },
     {
@@ -33,7 +33,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The word 'although' is used to show Mrs. Bishop's disapproval of the subway's crowded, unclean environment and the social class of the passengers.",
-      "diveDeep": "Choice 2 is incorrect because Mrs. Bishop is unhappy and critical, not enthusiastic. Choice 3 is incorrect as she is not afraid or nervous, but rather contemptuous of the situation. Choice 4 is incorrect because she is complaining rather than showing adaptability or strength. A common mistake is interpreting her discomfort as nervousness (Choice 3) instead of snobbish disapproval. This question tests the interpretation of word choice and tone in characterization.",
+      "diveDeep": "Choice B is incorrect because Mrs. Bishop is unhappy and critical, not enthusiastic. Choice C is incorrect as she is not afraid or nervous, but rather contemptuous of the situation. Choice D is incorrect because she is complaining rather than showing adaptability or strength. A common mistake is interpreting her discomfort as nervousness (Choice C instead of snobbish disapproval. This question tests the interpretation of word choice and tone in characterization.",
       "topic": "Close Reading"
     },
     {
@@ -48,7 +48,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "Mrs. Bishop feels a 'pleasant' sadness because looking down on the struggling man allows her to feel superior and comforted by the fact that someone else is worse off than she is.",
-      "diveDeep": "Choice 1 is incorrect because her sadness is described as 'pleasant,' which contradicts a feeling of discouragement or worry. Choice 2 is incorrect as she has no genuine desire to offer aid, only to enjoy the feeling of pity. Choice 3 is incorrect because she is under no social pressure to act in this internal moment. Students often struggle to comprehend the dark irony of a 'pleasant sadness,' incorrectly assuming that pity implies a helpful or compassionate nature (Choice 2). This question tests the analysis of complex character psychology and the theme of self-absorption.",
+      "diveDeep": "Choice A is incorrect because her sadness is described as 'pleasant,' which contradicts a feeling of discouragement or worry. Choice B is incorrect as she has no genuine desire to offer aid, only to enjoy the feeling of pity. Choice C is incorrect because she is under no social pressure to act in this internal moment. Students often struggle to comprehend the dark irony of a 'pleasant sadness,' incorrectly assuming that pity implies a helpful or compassionate nature (Choice B). This question tests the analysis of complex character psychology and the theme of self-absorption.",
       "topic": "Close Reading"
     },
     {
@@ -63,7 +63,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "These lines show Mrs. Bishop planning to smile at the man to show she understood his struggle, but her sympathy is performative and superficial, revealing her insincerity.",
-      "diveDeep": "Choice 1 is incorrect because she is acting out of a desire for validation, not true confidence. Choice 3 is incorrect because she is not optimistic about his life, but rather imagining a tragic fate for him. Choice 4 is incorrect as she does not feel malice or anger toward the man. A common error is mistaking Mrs. Bishop's performative empathy for genuine confidence or optimism, failing to see the underlying vanity. This question tests the analysis of character motivation and the difference between outward behavior and inner truth.",
+      "diveDeep": "Choice A is incorrect because she is acting out of a desire for validation, not true confidence. Choice C is incorrect because she is not optimistic about his life, but rather imagining a tragic fate for him. Choice D is incorrect as she does not feel malice or anger toward the man. A common error is mistaking Mrs. Bishop's performative empathy for genuine confidence or optimism, failing to see the underlying vanity. This question tests the analysis of character motivation and the difference between outward behavior and inner truth.",
       "topic": "Close Reading"
     },
     {
@@ -78,7 +78,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "Mrs. Bishop's internal complaints about her financial state contrast with her dramatic complaints to her husband about 'screwing and pinching' to save money, showing that she exaggerates her suffering to manipulate him.",
-      "diveDeep": "Choice 2 is incorrect as there is no evidence that she is hoarding money or cheating friends. Choice 3 is incorrect because her goal is to get money, not merely to annoy her husband. Choice 4 is incorrect because she is complaining about poverty to her husband, not showing off wealth to friends. Students often misinterpret her marital complaints as simple neediness rather than a calculated manipulative tactic (Choice 1). This question tests the comparison of a character's internal thoughts and external actions.",
+      "diveDeep": "Choice B is incorrect as there is no evidence that she is hoarding money or cheating friends. Choice C is incorrect because her goal is to get money, not merely to annoy her husband. Choice D is incorrect because she is complaining about poverty to her husband, not showing off wealth to friends. Students often misinterpret her marital complaints as simple neediness rather than a calculated manipulative tactic (Choice A). This question tests the comparison of a character's internal thoughts and external actions.",
       "topic": "Close Reading"
     },
     {
@@ -93,7 +93,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "Mr. Bishop's reaction and body language when she mentions the overcoat suggest that he is uneasy about their financial status and his disheveled appearance.",
-      "diveDeep": "Choice 1 is incorrect because he knows exactly what she is talking about, so he is not puzzled. Choice 3 is incorrect because he is not showing suspicion of her actions, but rather defensiveness about his own. Choice 4 is incorrect because his reaction shows vulnerability rather than selfishness. A common student error is misinterpreting Mr. Bishop's quietness as confusion (Choice 1) rather than a defensive, uneasy reaction to her constant criticism. This question tests the interpretation of non-verbal cues and subtext in character relationships.",
+      "diveDeep": "Choice A is incorrect because he knows exactly what she is talking about, so he is not puzzled. Choice C is incorrect because he is not showing suspicion of her actions, but rather defensiveness about his own. Choice D is incorrect because his reaction shows vulnerability rather than selfishness. A common student error is misinterpreting Mr. Bishop's quietness as confusion (Choice A rather than a defensive, uneasy reaction to her constant criticism. This question tests the interpretation of non-verbal cues and subtext in character relationships.",
       "topic": "Inference"
     },
     {
@@ -108,7 +108,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The figurative language of the final lines describes her feeling of coldness and dread, showing she is forced to face the harsh reality of her husband's financial struggle and their true social status.",
-      "diveDeep": "Choice 1 is incorrect because she is not confused, but rather painfully aware of her circumstances. Choice 2 is incorrect as she is filled with dread rather than relief. Choice 4 is incorrect because the truth makes her miserable and horrified. Students often choose options that suggest she learns a positive lesson or is confused, failing to see that the ending is a painful, unvarnished encounter with truth. This question tests how figurative language reflects a character's psychological state during a resolution.",
+      "diveDeep": "Choice A is incorrect because she is not confused, but rather painfully aware of her circumstances. Choice B is incorrect as she is filled with dread rather than relief. Choice D is incorrect because the truth makes her miserable and horrified. Students often choose options that suggest she learns a positive lesson or is confused, failing to see that the ending is a painful, unvarnished encounter with truth. This question tests how figurative language reflects a character's psychological state during a resolution.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -123,7 +123,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "This line represents the climax and revelation of the story, where Mrs. Bishop realizes her husband's overcoat is just as frayed and shabby as the one she pitied in the subway.",
-      "diveDeep": "Choice 1 is incorrect because the callous on the stranger's finger is a supporting detail about his appearance, not the central theme. Choice 2 is incorrect because the disarray of the maid's uniform is a minor domestic detail. Choice 3 is incorrect as the roll of crumpled bills is a detail about her husband's pocket money rather than the core revelation. Students often struggle to recognize the symbolic weight of the overcoat, focusing instead on minor characters like Maude or details of physical labor (Choice 1). This question tests the identification of the climax and how a central symbol reveals the text's primary theme.",
+      "diveDeep": "Choice A is incorrect because the callous on the stranger's finger is a supporting detail about his appearance, not the central theme. Choice B is incorrect because the disarray of the maid's uniform is a minor domestic detail. Choice C is incorrect as the roll of crumpled bills is a detail about her husband's pocket money rather than the core revelation. Students often struggle to recognize the symbolic weight of the overcoat, focusing instead on minor characters like Maude or details of physical labor (Choice A). This question tests the identification of the climax and how a central symbol reveals the text's primary theme.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -138,7 +138,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The core conflict in the story is Mrs. Bishop's internal struggle with her own identity and her perception of herself as superior, which is shattered at the end.",
-      "diveDeep": "Choice 2 is incorrect because her relationship with the maid Maude is a minor, surface-level detail. Choice 3 is incorrect because her reluctance to help others is a symptom of her character, not the primary focus of the story's conflict. Choice 4 is incorrect because Lila Hardy is only mentioned in passing and does not drive the plot. A common error is selecting Choice 3, viewing the story as a moral fable about charity rather than a psychological study of vanity and self-perception. This question tests the identification of internal versus external conflicts in literature.",
+      "diveDeep": "Choice B is incorrect because her relationship with the maid Maude is a minor, surface-level detail. Choice C is incorrect because her reluctance to help others is a symptom of her character, not the primary focus of the story's conflict. Choice D is incorrect because Lila Hardy is only mentioned in passing and does not drive the plot. A common error is selecting Choice C, viewing the story as a moral fable about charity rather than a psychological study of vanity and self-perception. This question tests the identification of internal versus external conflicts in literature.",
       "topic": "Close Reading"
     },
     {
@@ -153,7 +153,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The description of time traveling through 'unguessed fatality' into a 'polar realm' suggests that life moves inevitably toward difficult, unpredictable times, representing the anticipation of life's challenges.",
-      "diveDeep": "Choice 2 is incorrect because the poem is about preparing for difficulties, not questioning the purpose of life itself. Choice 3 is incorrect because the poem emphasizes action and defense rather than passive patience. Choice 4 is incorrect as the narrator does not focus on the benefits of being alone. Students often mistake the bleak imagery of 'polar realm' for existential despair (Choice 2) rather than the anticipation of upcoming obstacles. This question tests the interpretation of metaphor and thematic development in poetry.",
+      "diveDeep": "Choice B is incorrect because the poem is about preparing for difficulties, not questioning the purpose of life itself. Choice C is incorrect because the poem emphasizes action and defense rather than passive patience. Choice D is incorrect as the narrator does not focus on the benefits of being alone. Students often mistake the bleak imagery of 'polar realm' for existential despair (Choice B rather than the anticipation of upcoming obstacles. This question tests the interpretation of metaphor and thematic development in poetry.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -168,7 +168,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The repetition of 'weather abroad and weather in the heart' draws a direct parallel between the physical storm outside and the emotional turmoil within, implying a deep personal connection.",
-      "diveDeep": "Choice 1 is incorrect because the poem presents storms—both literal and emotional—as common, inevitable experiences. Choice 3 is incorrect as the storm is a source of inquietude and distress, not a benefit. Choice 4 is incorrect because the relationship between internal and external storms is presented as clear and logical rather than unexplained. A common mistake is selecting Choice 4 due to the mysterious tone of the poem, missing the comparison between the heart and the sky. This question tests the analysis of repetitive structures and poetic conceits.",
+      "diveDeep": "Choice A is incorrect because the poem presents storms—both literal and emotional—as common, inevitable experiences. Choice C is incorrect as the storm is a source of inquietude and distress, not a benefit. Choice D is incorrect because the relationship between internal and external storms is presented as clear and logical rather than unexplained. A common mistake is selecting Choice D due to the mysterious tone of the poem, missing the comparison between the heart and the sky. This question tests the analysis of repetitive structures and poetic conceits.",
       "topic": "Close Reading"
     },
     {
@@ -183,7 +183,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The line suggests that we cannot stop the oncoming storm (or emotional distress), but we can take control of our immediate environment by closing the shutters, meaning we choose how to deal with it.",
-      "diveDeep": "Choice 1 is incorrect because closing the shutters is a practical defense, not a denial of the storm. Choice 2 is incorrect because the poem advises active defense rather than ignoring one's feelings. Choice 3 is incorrect as the poem explicitly states that instruments and clocks cannot control or alter the elements. Students often choose Choice 3, believing that understanding a problem gives us power to control it, when the poem actually emphasizes our lack of control over the elements themselves. This tests the comprehension of a key thematic statement in poetry.",
+      "diveDeep": "Choice A is incorrect because closing the shutters is a practical defense, not a denial of the storm. Choice B is incorrect because the poem advises active defense rather than ignoring one's feelings. Choice C is incorrect as the poem explicitly states that instruments and clocks cannot control or alter the elements. Students often choose Choice C, believing that understanding a problem gives us power to control it, when the poem actually emphasizes our lack of control over the elements themselves. This tests the comprehension of a key thematic statement in poetry.",
       "topic": "Inference"
     },
     {
@@ -198,7 +198,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "Lines 27 and 28 describe the narrator doing what has been learned to survive 'in zones of much inquietude,' conveying a sense of quiet acceptance of life's inevitable disturbances.",
-      "diveDeep": "Choice 1 is incorrect because the narrator is actively preparing and drawing curtains, showing a high level of care rather than disinterest. Choice 3 is incorrect as the actions are performed calmly and methodically, without frantic haste. Choice 4 is incorrect because the tone is controlled and resigned rather than terrified. A common error is choosing 'urgency' (Choice 3) or 'terror' (Choice 4) due to the description of a darkening sky and whining wind, but the narrator's actions reflect calm resignation. This question tests the analysis of character attitude and tone at the conclusion of a poem.",
+      "diveDeep": "Choice A is incorrect because the narrator is actively preparing and drawing curtains, showing a high level of care rather than disinterest. Choice C is incorrect as the actions are performed calmly and methodically, without frantic haste. Choice D is incorrect because the tone is controlled and resigned rather than terrified. A common error is choosing 'urgency' (Choice C or 'terror' (Choice D due to the description of a darkening sky and whining wind, but the narrator's actions reflect calm resignation. This question tests the analysis of character attitude and tone at the conclusion of a poem.",
       "topic": "Close Reading"
     },
     {
@@ -227,7 +227,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "Citing Charles Darwin, one of history's most famous naturalists, lends strong scientific authority and credibility to the claim that language and fire are humanity's two greatest achievements.",
-      "diveDeep": "Choice 1 is incorrect because Darwin's name is used for authority, not just to repeat the equality of the two achievements. Choice 2 is incorrect because the passage does not discuss how Darwin's theories have changed over time. Choice 3 is incorrect as migration is a minor detail not tied to Darwin's citation. A common mistake is selecting Choice 1 because it restates the paragraph's premise, but the question asks why the author cites Darwin specifically. This tests the understanding of rhetorical strategies and the use of authority to build an argument.",
+      "diveDeep": "Choice A is incorrect because Darwin's name is used for authority, not just to repeat the equality of the two achievements. Choice B is incorrect because the passage does not discuss how Darwin's theories have changed over time. Choice C is incorrect as migration is a minor detail not tied to Darwin's citation. A common mistake is selecting Choice A because it restates the paragraph's premise, but the question asks why the author cites Darwin specifically. This tests the understanding of rhetorical strategies and the use of authority to build an argument.",
       "topic": "Inference"
     },
     {
@@ -242,7 +242,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "Lines 9 through 11 ask whether a primitive tribe could survive without cooking, which serves to introduce and present Richard Wrangham's central argument that cooking was a biological necessity.",
-      "diveDeep": "Choice 2 is incorrect because the lines present a rhetorical question, not a description of a physical image. Choice 3 is incorrect because there is no controversy resolved in these lines, only a question posed. Choice 4 is incorrect because there is no counterclaim mentioned to be dismissed yet. Students often struggle to recognize how questions function as structural frames for arguments, selecting Choice 2 or 3 instead. This question tests the analysis of text structure and the introduction of a thesis.",
+      "diveDeep": "Choice B is incorrect because the lines present a rhetorical question, not a description of a physical image. Choice C is incorrect because there is no controversy resolved in these lines, only a question posed. Choice D is incorrect because there is no counterclaim mentioned to be dismissed yet. Students often struggle to recognize how questions function as structural frames for arguments, selecting Choice B or C instead. This question tests the analysis of text structure and the introduction of a thesis.",
       "topic": "Close Reading"
     },
     {
@@ -257,7 +257,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The term 'energy budget' is used to emphasize that the body has a limited amount of fuel (calories) that must be allocated among various organs, introducing metabolic constraints.",
-      "diveDeep": "Choice 1 is incorrect because 'conservation' here refers to internal metabolic efficiency, not environmental efforts. Choice 2 is incorrect because the budget is about internal bodily energy, not external combustible fuel. Choice 4 is incorrect as the focus is on physical calories, not intellectual knowledge of resources. A common student mistake is taking 'energy' and 'conservation' in an environmental sense rather than a metabolic one. This question tests the interpretation of scientific terminology and metaphors in context.",
+      "diveDeep": "Choice A is incorrect because 'conservation' here refers to internal metabolic efficiency, not environmental efforts. Choice B is incorrect because the budget is about internal bodily energy, not external combustible fuel. Choice D is incorrect as the focus is on physical calories, not intellectual knowledge of resources. A common student mistake is taking 'energy' and 'conservation' in an environmental sense rather than a metabolic one. This question tests the interpretation of scientific terminology and metaphors in context.",
       "topic": "Close Reading"
     },
     {
@@ -272,7 +272,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The text explains that the physical structure of hominids was altered by adding meat to the diet and, more importantly, by cooking food, which allowed the gut to shrink and the brain to grow.",
-      "diveDeep": "Choice 2 is incorrect because food preservation (like salting or canning) is not discussed as an evolutionary driver. Choice 3 is incorrect because the text attributes the change to metabolic savings from cooked food rather than increased physical labor. Choice 4 is incorrect because problem-solving was a result of a bigger brain, not the direct cause of the physical changes in the gut. Students often get confused by the 'expensive tissue' details, missing the dual role of meat and cooking (preparation) in shrinking the digestive tract. This tests the comprehension of cause-and-effect relationships in evolutionary biology.",
+      "diveDeep": "Choice B is incorrect because food preservation (like salting or canning) is not discussed as an evolutionary driver. Choice C is incorrect because the text attributes the change to metabolic savings from cooked food rather than increased physical labor. Choice D is incorrect because problem-solving was a result of a bigger brain, not the direct cause of the physical changes in the gut. Students often get confused by the 'expensive tissue' details, missing the dual role of meat and cooking (preparation) in shrinking the digestive tract. This tests the comprehension of cause-and-effect relationships in evolutionary biology.",
       "topic": "Argument & Structure"
     },
     {
@@ -287,7 +287,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "Wrangham's description of a raw-food diet as 'a terrific way to lose weight' is ironic because, in the evolutionary context, losing weight to the point of malnutrition is dangerous, not positive.",
-      "diveDeep": "Choice 1 is incorrect because the statement is a casual, dry remark, not poetic. Choice 2 is incorrect because he is not showing hostility or anger toward raw-foodists. Choice 4 is incorrect because it is a practical observation about diet results, not a theoretical claim. A common error is missing the ironical subtext, assuming Wrangham is literally endorsing the raw diet as 'terrific' without realizing that this weight loss is proof that humans cannot thrive on raw foods. This question tests the analysis of authorial tone and subtext.",
+      "diveDeep": "Choice A is incorrect because the statement is a casual, dry remark, not poetic. Choice B is incorrect because he is not showing hostility or anger toward raw-foodists. Choice D is incorrect because it is a practical observation about diet results, not a theoretical claim. A common error is missing the ironical subtext, assuming Wrangham is literally endorsing the raw diet as 'terrific' without realizing that this weight loss is proof that humans cannot thrive on raw foods. This question tests the analysis of authorial tone and subtext.",
       "topic": "Inference"
     },
     {
@@ -302,7 +302,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The text explains that standard USDA tables overstate calorie values because they do not account for the energy the body expends to digest raw foods, failing to reflect how the body converts food into calories.",
-      "diveDeep": "Choice 2 is incorrect because the issue applies to all raw starches and proteins, not just protein calories. Choice 3 is incorrect because the problem is not the physical measurement of calories in a lab, but the metabolic processing inside the body. Choice 4 is incorrect because the body's adaptation to excess calories is not the cause of the overstatement. Students often choose Choice 3, thinking it is a technical error in measurement, rather than a physiological difference in digestion. This question tests the comprehension of scientific experiments and data limitations.",
+      "diveDeep": "Choice B is incorrect because the issue applies to all raw starches and proteins, not just protein calories. Choice C is incorrect because the problem is not the physical measurement of calories in a lab, but the metabolic processing inside the body. Choice D is incorrect because the body's adaptation to excess calories is not the cause of the overstatement. Students often choose Choice C, thinking it is a technical error in measurement, rather than a physiological difference in digestion. This question tests the comprehension of scientific experiments and data limitations.",
       "topic": "Close Reading"
     },
     {
@@ -317,7 +317,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The word 'ravenous' describes the microbes as consuming the 'lion's share' of raw food calories for themselves, suggesting they are aggressive in their feeding habits.",
-      "diveDeep": "Choice 1 is incorrect because these microbes are a normal part of the gut microbiome, not deadly pathogens. Choice 3 is incorrect because, while they may be healthy, the word 'ravenous' specifically describes their intense hunger and consumption style rather than their overall health. Choice 4 is incorrect because their consumption robs the body of energy, rather than energizing it. Students may confuse 'ravenous' with 'healthy' (Choice 3) because they are a necessary part of the digestive tract, failing to focus on the word's literal meaning of extreme hunger. This question tests vocabulary in context and connotation.",
+      "diveDeep": "Choice A is incorrect because these microbes are a normal part of the gut microbiome, not deadly pathogens. Choice C is incorrect because, while they may be healthy, the word 'ravenous' specifically describes their intense hunger and consumption style rather than their overall health. Choice D is incorrect because their consumption robs the body of energy, rather than energizing it. Students may confuse 'ravenous' with 'healthy' (Choice C because they are a necessary part of the digestive tract, failing to focus on the word's literal meaning of extreme hunger. This question tests vocabulary in context and connotation.",
       "topic": "Inference"
     },
     {
@@ -332,7 +332,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "Lines 53 through 55 state that cooking 'outsources some of the body’s work of digestion so that more energy is extracted,' meaning it directly assists the body in digesting food.",
-      "diveDeep": "Choice 1 is incorrect because cooking breaks down collagen rather than completing the body's need for it. Choice 2 is incorrect because cooking helps the body absorb more starch, protein, and fat, rather than preventing fat absorption. Choice 3 is incorrect as the primary benefit discussed here is digestive efficiency, not general disease resistance. A common mistake is selecting Choice 3 because the passage later mentions fire killing parasites, but these lines focus purely on the physics of digestion. This tests the ability to align specific line references with their immediate details.",
+      "diveDeep": "Choice A is incorrect because cooking breaks down collagen rather than completing the body's need for it. Choice B is incorrect because cooking helps the body absorb more starch, protein, and fat, rather than preventing fat absorption. Choice C is incorrect as the primary benefit discussed here is digestive efficiency, not general disease resistance. A common mistake is selecting Choice C because the passage later mentions fire killing parasites, but these lines focus purely on the physics of digestion. This tests the ability to align specific line references with their immediate details.",
       "topic": "Close Reading"
     },
     {
@@ -347,7 +347,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "This statement highlights the central idea that humans have evolved to rely on cooked food to meet their energy demands, to the point that we cannot survive on raw food alone.",
-      "diveDeep": "Choice 1 is incorrect because the fairness of life is a casual aside by Wrangham, not a central evolutionary thesis. Choice 3 is incorrect as the dietary preference of mice is a supporting experimental detail. Choice 4 is incorrect because the defense mechanisms of animals against raw food parasites do not explain human evolutionary needs. Students often pick general or dramatic quotes like Choice 1 or 4, missing the statement that directly defines the human biological dependency on cooking. This question tests the connection between supporting quotations and the text's primary thesis.",
+      "diveDeep": "Choice A is incorrect because the fairness of life is a casual aside by Wrangham, not a central evolutionary thesis. Choice C is incorrect as the dietary preference of mice is a supporting experimental detail. Choice D is incorrect because the defense mechanisms of animals against raw food parasites do not explain human evolutionary needs. Students often pick general or dramatic quotes like Choice A or D, missing the statement that directly defines the human biological dependency on cooking. This question tests the connection between supporting quotations and the text's primary thesis.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -362,7 +362,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The passage uses scientific studies, biological concepts, and expert quotes to explain how cooking influenced human evolution, establishing an informative tone.",
-      "diveDeep": "Choice 1 is incorrect because the author is not critical of Wrangham's theory, but presents it objectively and favorably. Choice 3 is incorrect because the text does not express skepticism or doubt about the findings. Choice 4 is incorrect as the passage is a neutral science report rather than an inspiring or hopeful essay. A common mistake is selecting 'hopeful' or 'critical' by focusing on single emotional phrases rather than the overall objective, explanatory nature of the text. This question tests the identification of overall text tone and authorial purpose.",
+      "diveDeep": "Choice A is incorrect because the author is not critical of Wrangham's theory, but presents it objectively and favorably. Choice C is incorrect because the text does not express skepticism or doubt about the findings. Choice D is incorrect as the passage is a neutral science report rather than an inspiring or hopeful essay. A common mistake is selecting 'hopeful' or 'critical' by focusing on single emotional phrases rather than the overall objective, explanatory nature of the text. This question tests the identification of overall text tone and authorial purpose.",
       "topic": "Author's Craft & Tone"
     },
     {

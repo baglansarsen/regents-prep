@@ -18,7 +18,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The first paragraph explains that the narrator received a letter from his uncle asking him to meet his Aunt Georgiana at the train station, establishing the reason for their meeting.",
-      "diveDeep": "Choice 2 is incorrect because the paragraph is realistic and matter-of-fact, not mysterious. Choice 3 is incorrect because her personal preferences are not discussed here. Choice 4 is incorrect because the narrator's character flaws are not the focus of this introductory paragraph. Students sometimes get confused by the mention of the uncle's character, but the plot action is meeting the aunt.",
+      "diveDeep": "Choice B is incorrect because the paragraph is realistic and matter-of-fact, not mysterious. Choice C is incorrect because her personal preferences are not discussed here. Choice D is incorrect because the narrator's character flaws are not the focus of this introductory paragraph. Students sometimes get confused by the mention of the uncle's character, but the plot action is meeting the aunt.",
       "topic": "Close Reading"
     },
     {
@@ -33,7 +33,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The narrator notes that his uncle wrote the letter only a day before his aunt's arrival and forgot to mail it on time, implying he is careless about details.",
-      "diveDeep": "Choice 1 is incorrect because the letter does not suggest he is uncomfortable with changes. Choice 3 is incorrect because there is no indication of anger toward his wife. Choice 4 is incorrect because the uncle is not expressing disappointment or regret. Students often choose Choice 1 due to the homestead background, but the delay of the letter directly points to the uncle's negligence or carelessness.",
+      "diveDeep": "Choice A is incorrect because the letter does not suggest he is uncomfortable with changes. Choice C is incorrect because there is no indication of anger toward his wife. Choice D is incorrect because the uncle is not expressing disappointment or regret. Students often choose Choice A due to the homestead background, but the delay of the letter directly points to the uncle's negligence or carelessness.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -48,7 +48,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The text notes she was a music teacher in Boston who went on to marry a poor man and move to the wilderness, showing she was intelligent (educated) yet impulsive (eloping against her family's wishes).",
-      "diveDeep": "Choice 1 is incorrect because she was not described as hesitant, having made a sudden move to Nebraska. Choices 2 and 3 are incorrect because the passage does not focus on her being critical or cautious, as eloping to the frontier is the opposite of cautious. Students often overlook the word 'impulsive' because they view her life as hardworking, but her youth was marked by a sudden romantic decision.",
+      "diveDeep": "Choice A is incorrect because she was not described as hesitant, having made a sudden move to Nebraska. Choices B and C are incorrect because the passage does not focus on her being critical or cautious, as eloping to the frontier is the opposite of cautious. Students often overlook the word 'impulsive' because they view her life as hardworking, but her youth was marked by a sudden romantic decision.",
       "topic": "Inference"
     },
     {
@@ -63,7 +63,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "Being confined to a small radius around a remote homestead for thirty years emphasizes the severe isolation of Aunt Georgiana's life.",
-      "diveDeep": "Choices 1, 2, and 4 are incorrect because the quote emphasizes the physical distance and lack of travel, which represents geographic and cultural isolation, not discomfort, happiness, or affection. Students might mistake the physical toll for discomfort, but the lack of movement is a direct metric of isolation.",
+      "diveDeep": "Choices A, B, and D are incorrect because the quote emphasizes the physical distance and lack of travel, which represents geographic and cultural isolation, not discomfort, happiness, or affection. Students might mistake the physical toll for discomfort, but the lack of movement is a direct metric of isolation.",
       "topic": "Close Reading"
     },
     {
@@ -78,7 +78,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "This line shows that Aunt Georgiana fostered the narrator's education and cultural growth during his youth, which explains his deep respect and affection for her.",
-      "diveDeep": "Choice 2 is incorrect because the warning about loving music is cautionary and sad, not an explanation of his affection. Choices 3 and 4 are incorrect because they describe her emotional reactions during the concert rather than the narrator's personal reasons for loving her. Students often select Choice 2 because it is a memorable line, but Choice 1 directly establishes their personal bond of learning.",
+      "diveDeep": "Choice B is incorrect because the warning about loving music is cautionary and sad, not an explanation of his affection. Choices C and D are incorrect because they describe her emotional reactions during the concert rather than the narrator's personal reasons for loving her. Students often select Choice B because it is a memorable line, but Choice A directly establishes their personal bond of learning.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -93,7 +93,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The text details how the narrator played scales on a small parlor organ while she cooked, showing that music remained an background presence that she missed in the wilderness.",
-      "diveDeep": "Choice 1 is incorrect because the uncle was not generous with music lessons. Choice 2 is incorrect because the narrator valued her lessons and did not resent them. Choice 3 is incorrect because the lines do not focus on her discipline or personal talent. Students might confuse the presence of the organ with a positive musical environment, but the context shows it was a meager substitute for what she lost.",
+      "diveDeep": "Choice A is incorrect because the uncle was not generous with music lessons. Choice B is incorrect because the narrator valued her lessons and did not resent them. Choice C is incorrect because the lines do not focus on her discipline or personal talent. Students might confuse the presence of the organ with a positive musical environment, but the context shows it was a meager substitute for what she lost.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -108,7 +108,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The narrator understands why his aunt never spoke of music: she did not want to dwell on the painful realization of what she had sacrificed when she left Boston.",
-      "diveDeep": "Choice 1 is incorrect because she was highly knowledgeable, not ignorant of trends. Choice 2 is incorrect because her silence was about her own pain, not avoiding criticism of his skills. Choice 4 is incorrect because she did not seek recognition, but rather sought to avoid the grief of her lost passion. Students often misunderstand her silence as indifference or modesty, but the narrator identifies it as a protective coping mechanism.",
+      "diveDeep": "Choice A is incorrect because she was highly knowledgeable, not ignorant of trends. Choice B is incorrect because her silence was about her own pain, not avoiding criticism of his skills. Choice D is incorrect because she did not seek recognition, but rather sought to avoid the grief of her lost passion. Students often misunderstand her silence as indifference or modesty, but the narrator identifies it as a protective coping mechanism.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -123,7 +123,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "Even at a symphony concert in Boston, Aunt Georgiana asks if the chores at home are done, showing her deep-seated concern for her daily homestead responsibilities.",
-      "diveDeep": "Choices 2 and 4 are incorrect because she is not showing a desire for culture or fixing on painful memories in this quote, but rather focusing on farm tasks. Choice 3 is incorrect because she is not fearing separation from her family. Students might choose Choice 2 because they are at a concert, but her dialogue is entirely about the cows and chores.",
+      "diveDeep": "Choices B and D are incorrect because she is not showing a desire for culture or fixing on painful memories in this quote, but rather focusing on farm tasks. Choice C is incorrect because she is not fearing separation from her family. Students might choose Choice B because they are at a concert, but her dialogue is entirely about the cows and chores.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -138,7 +138,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The ending describes the aunt's reluctance to leave because she must return to the drab, silent homestead, emphasizing her bleak future.",
-      "diveDeep": "Choice 2 is incorrect because the lifestyle is described as drab and exhausting, not simply unusual. Choice 3 is incorrect because the focus is on her emotional state, not her domestic skills. Choice 4 is incorrect because her attitude is one of sorrow and resignation, not hostility. Students often mistake her crying for anger or hostility, but the text emphasizes the stark contrast between the music and the silent plains.",
+      "diveDeep": "Choice B is incorrect because the lifestyle is described as drab and exhausting, not simply unusual. Choice C is incorrect because the focus is on her emotional state, not her domestic skills. Choice D is incorrect because her attitude is one of sorrow and resignation, not hostility. Students often mistake her crying for anger or hostility, but the text emphasizes the stark contrast between the music and the silent plains.",
       "topic": "Close Reading"
     },
     {
@@ -153,7 +153,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "This quote directly states the narrator's realization of the tragic toll and waste of his aunt's life on the frontier, which she was powerless to combat.",
-      "diveDeep": "Choice 1 is incorrect because it is a plot instruction about meeting her at the station. Choice 2 is incorrect because it describes his plan to go to the concert. Choice 4 is incorrect because it describes the music's effect on her rather than the narrator's internal realization. Students often select Choice 4 because it highlights music, but Choice 3 is the only one that expresses the narrator's thematic epiphany.",
+      "diveDeep": "Choice A is incorrect because it is a plot instruction about meeting her at the station. Choice B is incorrect because it describes his plan to go to the concert. Choice D is incorrect because it describes the music's effect on her rather than the narrator's internal realization. Students often select Choice D because it highlights music, but Choice C is the only one that expresses the narrator's thematic epiphany.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -168,7 +168,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "Highway 99 runs through California's Central Valley, establishing a direct connection to the agricultural history and cultural heritage of the narrator's farmworking family.",
-      "diveDeep": "Choice 2 is incorrect because the narrator is reflecting on history rather than criticizing the agricultural economy. Choice 3 is incorrect because he does not describe a difficult childhood, but rather his mother's childhood. Choice 4 is incorrect because the highway is a specific cultural landscape marker, not just a description of diverse scenery. Students might choose Choice 3 because of the mention of hard labor, but the highway specifically represents the collective regional history of his community.",
+      "diveDeep": "Choice B is incorrect because the narrator is reflecting on history rather than criticizing the agricultural economy. Choice C is incorrect because he does not describe a difficult childhood, but rather his mother's childhood. Choice D is incorrect because the highway is a specific cultural landscape marker, not just a description of diverse scenery. Students might choose Choice C because of the mention of hard labor, but the highway specifically represents the collective regional history of his community.",
       "topic": "Inference"
     },
     {
@@ -183,7 +183,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The narrator describes his mother picking cotton and sleeping on a burlap sack, showing that his perspective is deeply shaped by the labor of his family.",
-      "diveDeep": "Choices 1 and 2 are incorrect because the narrator is not nostalgic for farm life, nor does he work on the farm himself. Choice 4 is incorrect because the text does not discuss his family's expectations for him. Students may confuse his mother's childhood labor with his own experience, but the text indicates he is observing this history.",
+      "diveDeep": "Choices A and B are incorrect because the narrator is not nostalgic for farm life, nor does he work on the farm himself. Choice D is incorrect because the text does not discuss his family's expectations for him. Students may confuse his mother's childhood labor with his own experience, but the text indicates he is observing this history.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -198,7 +198,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "History is personified as 'crying out,' 'screaming,' 'sighing,' 'groaning,' and 'whispering,' which emphasizes its desire to be heard by the living.",
-      "diveDeep": "Choices 1, 2, and 3 are incorrect because the verbs used (crying out, whispering, groaning) focus on auditory expression, showing a desire to communicate and be heard rather than to be repeated, forgotten, or comforted. Students often pick 'repeated' because of the phrase 'history repeats itself,' but the text focuses entirely on sound and speech.",
+      "diveDeep": "Choices A, B, and C are incorrect because the verbs used (crying out, whispering, groaning) focus on auditory expression, showing a desire to communicate and be heard rather than to be repeated, forgotten, or comforted. Students often pick 'repeated' because of the phrase 'history repeats itself,' but the text focuses entirely on sound and speech.",
       "topic": "Close Reading"
     },
     {
@@ -213,7 +213,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "Seeking a 'new bruise to throb hard' metaphorically suggests that the narrator accepts that his independent future will bring its own challenges and hardships.",
-      "diveDeep": "Choice 1 is incorrect because he does not regret leaving his past. Choice 3 is incorrect because a 'bruise' implies hardship, not immediate success. Choice 4 is incorrect because he is determined to make his own history, not regretting his choice. Students often misinterpret 'bruise' as a sign of regret or error, but in this context, it represents a desire for personal, direct experience, even if it is painful.",
+      "diveDeep": "Choice A is incorrect because he does not regret leaving his past. Choice C is incorrect because a 'bruise' implies hardship, not immediate success. Choice D is incorrect because he is determined to make his own history, not regretting his choice. Students often misinterpret 'bruise' as a sign of regret or error, but in this context, it represents a desire for personal, direct experience, even if it is painful.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -228,7 +228,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The author describes how a book claiming plants were sentient beings 'landed on the New York Times best-seller list' and 'captured the public imagination,' conveying a sense of excitement and public fascination.",
-      "diveDeep": "Choice 1 is incorrect because the first paragraph introduces a sensational book, not caution. Choice 2 is incorrect because there are no accusations being made. Choice 4 is incorrect because the text describes public enthusiasm rather than relief. Students often choose caution because the book was later discredited, but the first paragraph specifically focuses on the initial wave of excitement.",
+      "diveDeep": "Choice A is incorrect because the first paragraph introduces a sensational book, not caution. Choice B is incorrect because there are no accusations being made. Choice D is incorrect because the text describes public enthusiasm rather than relief. Students often choose caution because the book was later discredited, but the first paragraph specifically focuses on the initial wave of excitement.",
       "topic": "Close Reading"
     },
     {
@@ -243,7 +243,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The details establish the sensational early interest in plant sentience (like Cleve Backster's polygraph experiments) which set the stage for later research and the skepticism it faced.",
-      "diveDeep": "Choices 1 and 2 are incorrect because the paragraph does not focus on wild plants versus houseplants or musical trends. Choice 3 is incorrect because Cleve Backster was a polygraph expert, not a forensic scientist, and this is not about forensic science. Students often get distracted by the music references, but the passage uses this history to frame the long-term impact on the field of plant biology.",
+      "diveDeep": "Choices A and B are incorrect because the paragraph does not focus on wild plants versus houseplants or musical trends. Choice C is incorrect because Cleve Backster was a polygraph expert, not a forensic scientist, and this is not about forensic science. Students often get distracted by the music references, but the passage uses this history to frame the long-term impact on the field of plant biology.",
       "topic": "Close Reading"
     },
     {
@@ -258,7 +258,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The author uses 'But' to transition from the popular appeal of the book to the scientific backlash and damage it caused to the field, highlighting its controversial nature.",
-      "diveDeep": "Choice 2 is incorrect because the line does not compare the two books directly. Choices 3 and 4 are incorrect because it is not comparing plant species or their learning abilities. Students may miss that 'But' acts as a structural pivot from the book's cultural popularity to its negative impact on scientific research.",
+      "diveDeep": "Choice B is incorrect because the line does not compare the two books directly. Choices C and D are incorrect because it is not comparing plant species or their learning abilities. Students may miss that 'But' acts as a structural pivot from the book's cultural popularity to its negative impact on scientific research.",
       "topic": "Close Reading"
     },
     {
@@ -273,7 +273,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "These lines discuss how plants possess senses analogous to our five (smell, taste, sight, touch, sound), indicating a biological connection between humans and plants.",
-      "diveDeep": "Choice 1 is incorrect because it is not about connections among diverse plant species. Choice 2 is incorrect because it is not referencing independent scientific studies. Choice 4 is incorrect because it is not about predator-prey relationships. Students often miss that comparing plant senses to human senses is meant to bridge the gap between human and plant biology.",
+      "diveDeep": "Choice A is incorrect because it is not about connections among diverse plant species. Choice B is incorrect because it is not referencing independent scientific studies. Choice D is incorrect because it is not about predator-prey relationships. Students often miss that comparing plant senses to human senses is meant to bridge the gap between human and plant biology.",
       "topic": "Close Reading"
     },
     {
@@ -288,7 +288,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The author uses quotation marks around 'decides' to acknowledge the ongoing scientific debate over whether plants have cognitive agency or if it is just a metaphor.",
-      "diveDeep": "Choices 1, 3, and 4 are incorrect because the quotation marks are not indicating deception, confusion, or resentment. They highlight the dispute among scientists regarding how to define plant behaviors. Students often think quotation marks indicate sarcasm or doubt, but here they represent a semantic debate in the scientific community.",
+      "diveDeep": "Choices A, C, and D are incorrect because the quotation marks are not indicating deception, confusion, or resentment. They highlight the dispute among scientists regarding how to define plant behaviors. Students often think quotation marks indicate sarcasm or doubt, but here they represent a semantic debate in the scientific community.",
       "topic": "Close Reading"
     },
     {
@@ -303,7 +303,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The description of plant roots changing course to avoid obstacles and recognizing kin versus strangers suggests that plants behave with a form of intent.",
-      "diveDeep": "Choice 1 is incorrect because the Great Lakes sea-rocket plants actually shared resources, showing cooperation. Choice 2 is incorrect because they adapt and modify their behavior based on competitors. Choice 3 is incorrect because these lines focus on root navigation and kin recognition, not sound. Students often hesitate to choose 'possess intent' because plants lack brains, but the author is arguing that plant behavior looks like active agency.",
+      "diveDeep": "Choice A is incorrect because the Great Lakes sea-rocket plants actually shared resources, showing cooperation. Choice B is incorrect because they adapt and modify their behavior based on competitors. Choice C is incorrect because these lines focus on root navigation and kin recognition, not sound. Students often hesitate to choose 'possess intent' because plants lack brains, but the author is arguing that plant behavior looks like active agency.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -318,7 +318,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The study details how caffeine in nectar acts as a drug that encourages bees to return to a plant, showing how plants develop mutually beneficial (symbiotic) relationships with pollinators.",
-      "diveDeep": "Choice 2 is incorrect because the plants are recruiting bees, not attacking them. Choice 3 is incorrect because the process is highly efficient and beneficial for reproduction. Choice 4 is incorrect because this is an evolutionary adaptation, not an individual genetic mutation. Students may not recognize 'pollination' as a symbiotic relationship, but it is a classic ecological partnership.",
+      "diveDeep": "Choice B is incorrect because the plants are recruiting bees, not attacking them. Choice C is incorrect because the process is highly efficient and beneficial for reproduction. Choice D is incorrect because this is an evolutionary adaptation, not an individual genetic mutation. Students may not recognize 'pollination' as a symbiotic relationship, but it is a classic ecological partnership.",
       "topic": "Argument & Structure"
     },
     {
@@ -333,7 +333,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "'Plant signalling' is described as emitting volatile chemicals when leaves are chewed to warn other leaves to mount a chemical defense, protecting them from predators.",
-      "diveDeep": "Choice 1 is incorrect because it is about defense, not reproduction. Choice 3 is incorrect because it refers to insect herbivory, not human contact. Choice 4 is incorrect because it is a rapid response to insects, not a long-term adaptation to climate. Students might confuse 'signalling' with communication for reproduction, but the text explicitly details it as a defense warning.",
+      "diveDeep": "Choice A is incorrect because it is about defense, not reproduction. Choice C is incorrect because it refers to insect herbivory, not human contact. Choice D is incorrect because it is a rapid response to insects, not a long-term adaptation to climate. Students might confuse 'signalling' with communication for reproduction, but the text explicitly details it as a defense warning.",
       "topic": "Close Reading"
     },
     {
@@ -348,7 +348,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The author explains that brains are useful for creatures that move, while plants survive rooted in place, demonstrating that each species evolves tools based on its own survival needs.",
-      "diveDeep": "Choice 1 is incorrect because the author explicitly states self-consciousness is 'just another tool' rather than a superior characteristic. Choice 3 is incorrect because a brain would be a disadvantage for rooted plants. Choice 4 is incorrect because the paragraph is about evolutionary biology, not dismissed findings. Students often assume humans are presented as superior, but the author challenges this anthropocentric view.",
+      "diveDeep": "Choice A is incorrect because the author explicitly states self-consciousness is 'just another tool' rather than a superior characteristic. Choice C is incorrect because a brain would be a disadvantage for rooted plants. Choice D is incorrect because the paragraph is about evolutionary biology, not dismissed findings. Students often assume humans are presented as superior, but the author challenges this anthropocentric view.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -363,7 +363,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The author cites multiple scientific studies, lab experiments, and observations by ecologists to support his claims, relying on observable evidence.",
-      "diveDeep": "Choice 1 is incorrect because the text is organized by topic and theme rather than order of importance. Choice 2 is incorrect because while comparisons are used, they do not form the basis of the text's credibility. Choice 4 is incorrect because the author does not share personal anecdotes. Students often confuse the author's engaging tone with personal anecdote, but the arguments are supported by actual scientific data.",
+      "diveDeep": "Choice A is incorrect because the text is organized by topic and theme rather than order of importance. Choice B is incorrect because while comparisons are used, they do not form the basis of the text's credibility. Choice D is incorrect because the author does not share personal anecdotes. Students often confuse the author's engaging tone with personal anecdote, but the arguments are supported by actual scientific data.",
       "topic": "Close Reading"
     },
     {

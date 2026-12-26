@@ -657,7 +657,7 @@ export default {
       "correct": 0,
       "image": "/images/exams/phys-june-2019/q40.png",
       "explanation": "Horizontal range R = v₀² sin(2θ)/g. For v₀ = 20 m/s at 45°: R = (400 × sin 90°)/9.81 = 400/9.81 ≈ 40.8 m — the maximum among all options.",
-      "diveDeep": "Range formula R = v₀² sin(2θ)/g. Maximum range occurs at θ = 45° where sin(2θ) = sin 90° = 1. Comparing options: (1) 20 m/s, 45°: R = 400/9.81 ≈ 40.8 m. (2) 20 m/s, 30°: R = 400×sin60°/9.81 = 400×0.866/9.81 ≈ 35.3 m. (3) 10 m/s, 45°: R = 100/9.81 ≈ 10.2 m. (4) 10 m/s, 60°: R = 100×sin120°/9.81 ≈ 8.8 m. Option 1 wins: highest speed AND optimal angle. Both higher speed and 45° angle maximize range.",
+      "diveDeep": "Range formula R = v₀² sin(2θ)/g. Maximum range occurs at θ = 45° where sin(2θ) = sin 90° = 1. Comparing options: (1) 20 m/s, 45°: R = 400/9.81 ≈ 40.8 m. (2) 20 m/s, 30°: R = 400×sin60°/9.81 = 400×0.866/9.81 ≈ 35.3 m. (3) 10 m/s, 45°: R = 100/9.81 ≈ 10.2 m. (4) 10 m/s, 60°: R = 100×sin120°/9.81 ≈ 8.8 m. Option A wins: highest speed AND optimal angle. Both higher speed and 45° angle maximize range.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
