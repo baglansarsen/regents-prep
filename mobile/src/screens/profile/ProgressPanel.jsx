@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native'
+import { View, Text, TouchableOpacity, StyleSheet, Alert } from 'react-native'
 import AsyncStorage from '@react-native-async-storage/async-storage'
 import { useTheme } from '../../context/ThemeContext'
 import { useAuthContext } from '../../context/AuthContext'
@@ -7,6 +7,8 @@ import { useSubject } from '../../context/SubjectContext'
 import { useGoal } from '../../context/GoalContext'
 import { useProgress } from '../../hooks/useProgress'
 import { useDailyStreak } from '../../hooks/useDailyStreak'
+import { FREEZE_COST } from '../../context/StreakContext'
+import { MAX_FREEZE } from '../../utils/streakMath'
 import { useRP, LEVELS } from '../../hooks/useRP'
 import { useExamScores } from '../../hooks/useExamScores'
 import { useStudyTime } from '../../hooks/useStudyTime'
@@ -35,7 +37,7 @@ export default function ProgressPanel({ navigation }) {
   const units = sd.UNITS ?? []
 
   const { history, isMastered } = useProgress(uid)
-  const { streak, studiedToday, studiedDates, frozenDates, longestStreak } = useDailyStreak(uid)
+  const { streak, studiedToday, studiedDates, frozenDates, longestStreak, freezeCount, buyFreeze } = useDailyStreak(uid)
   const { rp, weeklyRP, level, spendRP } = useRP(uid)
   const { scores: examScores } = useExamScores()
   const { todaySeconds, formatTime } = useStudyTime(uid)
@@ -49,6 +51,21 @@ export default function ProgressPanel({ navigation }) {
   const target   = goal?.target ?? null
   const daysLeft = goal ? daysUntilExam(subject, goal.examDateStr) : null
   const atGoal   = predicted != null && target != null && predicted >= target
+
+  const [buyingFreeze, setBuyingFreeze] = useState(false)
+  const freezesFull = freezeCount >= MAX_FREEZE
+
+  async function handleBuyFreeze() {
+    if (buyingFreeze) return
+    setBuyingFreeze(true)
+    try {
+      const result = await buyFreeze(spendRP)
+      if (result === 'success') Alert.alert('🧊 Freeze Added!', 'It protects your streak for one missed day.')
+      else if (result === 'insufficient_xp') Alert.alert('Not enough RP', `You need ${FREEZE_COST} RP. You have ${rp} RP.`)
+    } finally {
+      setBuyingFreeze(false)
+    }
+  }
 
   // ── Stat strip values ───────────────────────────────────────────────────────
   const totalQuizzes  = subjectHistory.length
@@ -270,8 +287,16 @@ export default function ProgressPanel({ navigation }) {
           C={C}
         />
         {!studiedToday && (
-          <TouchableOpacity style={[duoBtn(C.surface2, C.border, { marginTop: 12 })]} onPress={() => spendRP(100)}>
-            <Text style={[T.btn, { color: C.textMuted }]}>🧊 STREAK FREEZE (100 RP)</Text>
+          <TouchableOpacity
+            style={[duoBtn(C.surface2, C.border, { marginTop: 12 })]}
+            onPress={handleBuyFreeze}
+            disabled={buyingFreeze || freezesFull}
+          >
+            <Text style={[T.btn, { color: C.textMuted }]}>
+              {freezesFull
+                ? `🧊 FREEZES FULL (${freezeCount}/${MAX_FREEZE})`
+                : `🧊 STREAK FREEZE (${FREEZE_COST} RP) · ${freezeCount}/${MAX_FREEZE}`}
+            </Text>
           </TouchableOpacity>
         )}
       </View>

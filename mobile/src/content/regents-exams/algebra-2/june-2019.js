@@ -418,7 +418,7 @@ export default {
     {
       "number": 23,
       "part": "A",
-      "text": "Consider the system of equations below:\\nx + y − z = 6\\n2x − 3y + 2z = −19\\n−x + 4y − z = 17\\nWhich number is not the value of any variable in the solution of the system?",
+      "text": "Consider the system of equations below:\nx + y − z = 6\n2x − 3y + 2z = −19\n−x + 4y − z = 17\nWhich number is not the value of any variable in the solution of the system?",
       "choices": [
         "−1",
         "2",

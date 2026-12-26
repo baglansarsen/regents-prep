@@ -31,6 +31,16 @@ describe('exam bank', () => {
     expect(stray.map(({ id }) => id)).toEqual([])
   })
 
+  it('shows no raw line-break or tab codes', () => {
+    const raw = visible.filter(({ q }) => /\\[ntu]/.test([q.context, q.text, ...(q.choices ?? [])].join(' ')))
+    expect(raw.map(({ id }) => id)).toEqual([])
+  })
+
+  it('does not give the answer away in the choices', () => {
+    const told = multipleChoice.filter(({ q }) => /\((?:in)?correct\b/i.test(q.choices.join(' ')))
+    expect(told.map(({ id }) => id)).toEqual([])
+  })
+
   // The fixture holds the answers as checked against the official scoring keys.
   // If this fails, check the question on the paper before changing the fixture.
   it('keeps the checked answers', () => {

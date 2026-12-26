@@ -381,7 +381,7 @@ export default {
     {
       "number": 21,
       "part": "A",
-      "text": "What is the value of y for the system shown below?\\n3x + 4y − 5z = −27\\n2x + 3y − z = −3\\n6x − y + 4z = 3",
+      "text": "What is the value of y for the system shown below?\n3x + 4y − 5z = −27\n2x + 3y − z = −3\n6x − y + 4z = 3",
       "choices": [
         "−27",
         "6",

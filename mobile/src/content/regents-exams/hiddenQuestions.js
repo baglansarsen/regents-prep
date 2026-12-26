@@ -3,8 +3,8 @@
  *
  * December 2026: every exam file was compared with the official NYSED paper and
  * scoring key for the same date. Anything listed here either is not on that
- * paper, could not be matched to it, or is missing text a student needs in order
- * to answer. The question data stays in the exam files, so a question comes back
+ * paper, could not be matched to it, or is missing text or a picture a student needs in
+ * order to answer. The question data stays in the exam files, so a question comes back
  * by checking it against the paper and deleting its number here.
  *
  * Keyed by the `id` inside the exam file (not the picker id, which differs for
@@ -46,6 +46,7 @@ export const HIDDEN_QUESTIONS = {
   'a2-jun-2023': '4-6,8-9,15,20-22,36',
   'a2-jun-2024': '1-10,13,17,19,21,25-35,37',
   'a2-jun-2025': '1-7,9,11,15,21,25-31,33',
+  'a2-jun-2026': '6',
   // chemistry
   'chem-aug-2016': '26-53,55-60',
   'chem-aug-2017': '25-50',
@@ -73,18 +74,21 @@ export const HIDDEN_QUESTIONS = {
   // earth-science
   'ea-aug-2018': '24,26-50',
   'es-august-2021': 'all',
-  'es-august-2022': '3',
+  'es-august-2022': '3,10',
   'es-august-2024': '6',
   'ea-aug-2025': '6,11-12,23,25-50',
   'ea-jan-2020': '26-50',
   'ea-jan-2023': '26-50',
   'ea-jan-2024': '12,20,25-50',
-  'ea-jan-2025': '25-50',
-  'ea-jan-2026': '26-50',
+  'ea-jan-2025': '13,25-50',
+  'ea-jan-2026': '9,26-50',
   'ea-jun-2018': '13,21,25-50',
-  'es-june-2019': '3',
+  'es-june-2019': '3,22',
   'es-june-2021': 'all',
+  'es-june-2022': '17',
   'es-june-2023': '15',
+  'es-june-2025': '37',
+  'es-june-2026': '14-15,21,32-33,43,47',
   // english
   'eng-aug-2018': '30',
   'eng-jun-2018': '50',
@@ -153,8 +157,9 @@ export const HIDDEN_QUESTIONS = {
   'phys-jun-2018': '48,55,59,61,63,65,67,70,72,74-75,77,84',
   'phys-jun-2019': '19,43,50',
   'phys-jun-2022': '28,49',
-  'phys-jun-2023': '1-3,10,12,34,54,57,67,70,72,74,78,83',
+  'phys-jun-2023': '1-3,10,12,34,47,54,57,67,70,72,74,78,83',
   'phys-jun-2025': '1,44-45',
+  'phys-jun-2026': '7,38',
   // us-history
   'ush-aug-2025': '23',
   'ush-jan-2025': '14',

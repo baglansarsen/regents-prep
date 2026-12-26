@@ -61,3 +61,55 @@ describe('reloadHistory result handling', () => {
     expect(result.current.history.map((h) => h.topic)).toEqual(['real'])
   })
 })
+
+// Lessons finished more than 200 quizzes ago used to lock again, because only
+// the newest 200 results were ever read.
+describe('long histories', () => {
+  const firestore = require('firebase/firestore')
+  const { act } = require('@testing-library/react-native')
+  const { resetPendingProgress } = require('../hooks/useProgress')
+  let rows
+
+  beforeEach(() => {
+    resetPendingProgress()
+    rows = Array.from({ length: 450 }, (_, i) => ({ id: `q${450 - i}`, topic: 't', lessonIndex: 0, pct: 80 }))
+    firestore.limit.mockImplementation((n) => ({ limit: n }))
+    firestore.query.mockImplementation((...parts) => parts.find((p) => p?.limit)?.limit ?? Infinity)
+    firestore.getDocs.mockClear().mockImplementation((max) => Promise.resolve({
+      docs: rows.slice(0, max).map((r) => ({ id: r.id, data: () => r })),
+      metadata: { fromCache: false },
+    }))
+  })
+  afterEach(() => {
+    resetPendingProgress()
+    firestore.query.mockReset()
+    firestore.limit.mockReset()
+    firestore.getDocs.mockReset().mockImplementation(() => Promise.resolve({ docs: [] }))
+  })
+
+  test('the oldest results are kept, and still there after a reload adds new ones', async () => {
+    const { result } = await renderHook(() => useProgress('u1'))
+    expect(result.current.history).toHaveLength(450)
+
+    rows = [{ id: 'q451', topic: 't', lessonIndex: 1, pct: 100 }, ...rows]
+    await act(async () => { await result.current.reloadHistory() })
+    expect(result.current.history).toHaveLength(451)
+    expect(result.current.history[0].id).toBe('q451')
+    expect(result.current.history[450].id).toBe('q1')
+  })
+
+  test('the full history is read once, not on every screen and reload', async () => {
+    const { result } = await renderHook(() => useProgress('u1'))
+    await renderHook(() => useProgress('u1'))
+    await act(async () => { await result.current.reloadHistory() })
+    expect(firestore.getDocs.mock.calls.map(([max]) => max)).toEqual([Infinity, 200, 200])
+  })
+
+  test('a partial offline read is not treated as the full history', async () => {
+    firestore.getDocs.mockImplementationOnce(() => Promise.resolve({ docs: [], metadata: { fromCache: true } }))
+    const { result } = await renderHook(() => useProgress('u1'))
+    expect(result.current.history).toHaveLength(0)
+    await act(async () => { await result.current.reloadHistory() })
+    expect(result.current.history).toHaveLength(450)
+  })
+})

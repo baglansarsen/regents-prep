@@ -43,11 +43,13 @@ export function nextReviewLabel(nextReview) {
 
 export function useSpacedRepetition(uid, flashcards = []) {
   const [data, setData] = useState({})
+  const [loaded, setLoaded] = useState(false)   // false until saved ratings have been read
 
   useEffect(() => {
-    AsyncStorage.getItem(storageKey(uid)).then((raw) => {
-      try { if (raw) setData(JSON.parse(raw)) } catch {}
-    })
+    AsyncStorage.getItem(storageKey(uid))
+      .then((raw) => { try { if (raw) setData(JSON.parse(raw)) } catch {} })
+      .catch(() => {})
+      .finally(() => setLoaded(true))
   }, [uid])
 
   const review = useCallback((cardId, quality) => {
@@ -91,5 +93,5 @@ export function useSpacedRepetition(uid, flashcards = []) {
     return { due, new: newCount, reviewed, mastered, total: cards.length }
   }, [data, flashcards])
 
-  return { data, review, resetAll, buildDeck, getStats }
+  return { data, loaded, review, resetAll, buildDeck, getStats }
 }
