@@ -32,7 +32,7 @@ export default {
       topic: 'Ecology',
       correct: 2,
       explanation: 'Autotrophs (producers) make their own food through photosynthesis, using CO₂ and water to synthesize glucose; heterotrophs must consume organic molecules made by other organisms.',
-      diveDeep: 'Both autotrophs and heterotrophs perform cellular respiration and use/release the same gases during that process, so choices 0 and 1 do not distinguish them. Only photosynthesis — the unique ability to synthesize organic nutrients from inorganic molecules — defines autotrophs. Common mistake: confusing photosynthesis (in chloroplasts, CO₂ in → O₂ out) with respiration (in mitochondria, O₂ in → CO₂ out), which both types carry out.',
+      diveDeep: 'Both autotrophs and heterotrophs perform cellular respiration and use/release the same gases during that process, so choices A and B do not distinguish them. Only photosynthesis — the unique ability to synthesize organic nutrients from inorganic molecules — defines autotrophs. Common mistake: confusing photosynthesis (in chloroplasts, CO₂ in → O₂ out) with respiration (in mitochondria, O₂ in → CO₂ out), which both types carry out.',
     },
     {
       number: 3, part: 'A',
@@ -60,7 +60,7 @@ export default {
       topic: 'Genetics',
       correct: 0,
       explanation: 'Selective breeding (choosing parents with desired traits and mating them) creates new genetic combinations that can be passed to offspring.',
-      diveDeep: 'Selective breeding is artificial selection: humans act as the selecting agent instead of the environment. Unlike asexual reproduction (choice 2), which produces genetically identical offspring, sexual reproduction combined with selective mate choice generates novel allele combinations. Choices 1 and 3 do not alter genetic combinations at all. This concept often appears alongside genetic engineering questions — distinguish them: selective breeding works with existing variation; genetic engineering directly manipulates DNA sequences.',
+      diveDeep: 'Selective breeding is artificial selection: humans act as the selecting agent instead of the environment. Unlike asexual reproduction (choice C, which produces genetically identical offspring, sexual reproduction combined with selective mate choice generates novel allele combinations. Choices B and D do not alter genetic combinations at all. This concept often appears alongside genetic engineering questions — distinguish them: selective breeding works with existing variation; genetic engineering directly manipulates DNA sequences.',
     },
     {
       number: 5, part: 'A',
@@ -88,7 +88,7 @@ export default {
       topic: 'Ecology',
       correct: 1,
       explanation: 'Removing the primary source of lead poisoning — lead ammunition in carcasses that condors scavenged — directly addressed the cause of population decline, allowing condor numbers to recover.',
-      diveDeep: 'This is a real conservation success story. The California Condor Recovery Program included captive breeding, but the key environmental intervention was reducing lead exposure by encouraging use of non-lead bullets. Choices 0 and 3 are impossible: asexual reproduction in birds does not occur, and creating lead-resistant animals through genetic engineering was not done. Students often pick the genetic engineering distractor — remember that conservation efforts almost always target the environmental stressor first.',
+      diveDeep: 'This is a real conservation success story. The California Condor Recovery Program included captive breeding, but the key environmental intervention was reducing lead exposure by encouraging use of non-lead bullets. Choices A and D are impossible: asexual reproduction in birds does not occur, and creating lead-resistant animals through genetic engineering was not done. Students often pick the genetic engineering distractor — remember that conservation efforts almost always target the environmental stressor first.',
     },
     {
       number: 7, part: 'A',
@@ -116,7 +116,7 @@ export default {
       topic: 'Cell Biology',
       correct: 3,
       explanation: 'Restriction enzymes (biological catalysts / enzymes) are used to cut DNA at specific sequences, and DNA polymerase (also an enzyme) copies DNA strands — both are protein enzymes that act as biological catalysts.',
-      diveDeep: 'In genetic engineering, restriction endonucleases cut DNA at palindromic sequences, and ligases rejoin fragments. DNA polymerase copies strands during replication. All of these molecules are enzymes — proteins that catalyze biochemical reactions without being consumed. Hormones (choice 0) regulate cell activities but do not cut DNA; antibodies (choice 2) recognize antigens; carbohydrates (choice 1) are energy sources. On Regents questions, "biological catalysts" is almost always the synonym for enzymes.',
+      diveDeep: 'In genetic engineering, restriction endonucleases cut DNA at palindromic sequences, and ligases rejoin fragments. DNA polymerase copies strands during replication. All of these molecules are enzymes — proteins that catalyze biochemical reactions without being consumed. Hormones (choice A regulate cell activities but do not cut DNA; antibodies (choice C recognize antigens; carbohydrates (choice B are energy sources. On Regents questions, "biological catalysts" is almost always the synonym for enzymes.',
     },
     {
       number: 9, part: 'A',
@@ -130,7 +130,7 @@ export default {
       topic: 'Evolution',
       correct: 0,
       explanation: 'Natural selection — the engine of evolution — requires heritable variation within a population so that some individuals survive and reproduce more successfully than others, shifting allele frequencies over generations.',
-      diveDeep: 'Without variation, all individuals are equally fit and natural selection has nothing to act upon. Variation arises from mutations and sexual recombination. Asexual reproduction (choice 2) actually reduces variation, slowing evolution. Extinction (choice 1) ends evolution for that species. "No change in genes" (choice 3) would mean no evolution at all. The four requirements for natural selection are: variation, heritability, differential survival/reproduction, and sufficient population size.',
+      diveDeep: 'Without variation, all individuals are equally fit and natural selection has nothing to act upon. Variation arises from mutations and sexual recombination. Asexual reproduction (choice C actually reduces variation, slowing evolution. Extinction (choice B ends evolution for that species. "No change in genes" (choice D would mean no evolution at all. The four requirements for natural selection are: variation, heritability, differential survival/reproduction, and sufficient population size.',
     },
     {
       number: 10, part: 'A',
@@ -145,7 +145,7 @@ export default {
       correct: 1,
       image: '/images/exams/le-august-2016/q10.png',
       explanation: 'White blood cells (leukocytes) are the immune cells that recognize and respond to foreign substances (antigens) entering the body by producing antibodies or engulfing pathogens.',
-      diveDeep: 'The immune response involves B-cells producing antibodies that bind specific antigens, and T-cells that coordinate the response or directly destroy infected cells. Guard cells (choice 0) are plant structures that regulate gas exchange — a common distractor. Reproductive cells (gametes) carry genetic information, not immune function. The diagram likely shows antigen recognition (cell A) leading to antibody production (cell B), a classic immune cascade.',
+      diveDeep: 'The immune response involves B-cells producing antibodies that bind specific antigens, and T-cells that coordinate the response or directly destroy infected cells. Guard cells (choice A are plant structures that regulate gas exchange — a common distractor. Reproductive cells (gametes) carry genetic information, not immune function. The diagram likely shows antigen recognition (cell A) leading to antibody production (cell B), a classic immune cascade.',
     },
     {
       number: 11, part: 'A',
@@ -174,7 +174,7 @@ export default {
       topic: 'General',
       correct: 0,
       explanation: 'The three actions span medicine (prenatal diagnosis), agriculture (drought-resistant plant cloning), and ecology (insect population control) — all are applications of reproductive/biotechnology.',
-      diveDeep: 'This question tests the ability to identify the common theme across different scenarios. Each example uses some form of reproductive or genetic technology: prenatal diagnosis (medicine), plant cloning (agriculture), sterile insect technique (ecology/pest management). Choices 1 and 3 may sound plausible but describe narrower biological principles, not the breadth shown across the three scenarios. Practice categorizing biotechnology applications by sector — this pattern appears frequently.',
+      diveDeep: 'This question tests the ability to identify the common theme across different scenarios. Each example uses some form of reproductive or genetic technology: prenatal diagnosis (medicine), plant cloning (agriculture), sterile insect technique (ecology/pest management). Choices B and D may sound plausible but describe narrower biological principles, not the breadth shown across the three scenarios. Practice categorizing biotechnology applications by sector — this pattern appears frequently.',
     },
     {
       number: 13, part: 'A',
@@ -188,7 +188,7 @@ export default {
       topic: 'Evolution',
       correct: 2,
       explanation: 'Natural selection occurs when individuals with certain inherited traits survive and reproduce at higher rates than others, causing those favorable traits to become more common in subsequent generations.',
-      diveDeep: 'Choice 0 describes Lamarckism (discredited) — the idea that organisms change because they "need" to. Choice 3 is also Lamarckian: acquired characteristics (like muscles built by exercise) are not passed on. Choice 1 is incorrect because evolution has no direction or goal of perfection — it produces organisms that are well-adapted to current conditions, not "perfect." Natural selection only acts on heritable variation, not on traits acquired during an individual\'s lifetime.',
+      diveDeep: 'Choice A describes Lamarckism (discredited) — the idea that organisms change because they "need" to. Choice D is also Lamarckian: acquired characteristics (like muscles built by exercise) are not passed on. Choice B is incorrect because evolution has no direction or goal of perfection — it produces organisms that are well-adapted to current conditions, not "perfect." Natural selection only acts on heritable variation, not on traits acquired during an individual\'s lifetime.',
     },
     {
       number: 14, part: 'A',
@@ -202,7 +202,7 @@ export default {
       topic: 'Ecology',
       correct: 2,
       explanation: 'Competition occurs when two or more organisms use the same limited resource — a deer and a rabbit both eating grass in the same field are competing for that food resource.',
-      diveDeep: 'Competition can be interspecific (between species) or intraspecific (within the same species). Choice 0 is predation, choice 1 is a single organism consuming an available resource (not competition), and choice 3 is a shared response to a predator — not resource competition. The defining feature of competition is the use of a shared, limited resource. Common mistake: confusing any interaction with competition — not every interaction between species is competitive.',
+      diveDeep: 'Competition can be interspecific (between species) or intraspecific (within the same species). Choice A is predation, choice B is a single organism consuming an available resource (not competition), and choice D is a shared response to a predator — not resource competition. The defining feature of competition is the use of a shared, limited resource. Common mistake: confusing any interaction with competition — not every interaction between species is competitive.',
     },
     {
       number: 15, part: 'A',
@@ -230,7 +230,7 @@ export default {
       topic: 'Evolution',
       correct: 2,
       explanation: 'The fossil record documents species that no longer exist, providing direct evidence that extinction has occurred throughout Earth\'s history and that life has changed over time.',
-      diveDeep: 'Fossils are remains or traces of organisms preserved in rock. The fossil record shows: increasing complexity over time (not that ancient life was more complex — choice 0 is wrong), many extinct species, and gradual changes consistent with evolution. We cannot predict future evolution from fossils (choice 1). Choice 3 contradicts the fossil record. Fossils, along with comparative anatomy, embryology, and DNA evidence, form the body of evolutionary evidence tested on the Regents.',
+      diveDeep: 'Fossils are remains or traces of organisms preserved in rock. The fossil record shows: increasing complexity over time (not that ancient life was more complex — choice A is wrong), many extinct species, and gradual changes consistent with evolution. We cannot predict future evolution from fossils (choice B). Choice D contradicts the fossil record. Fossils, along with comparative anatomy, embryology, and DNA evidence, form the body of evolutionary evidence tested on the Regents.',
     },
     {
       number: 17, part: 'A',
@@ -258,7 +258,7 @@ export default {
       topic: 'Evolution',
       correct: 3,
       explanation: 'If a few individuals in the population already carry a mutation that confers resistance to the fungus, they will survive, reproduce, and pass the resistance allele to offspring — classic natural selection.',
-      diveDeep: 'Organisms cannot "try to mutate" on demand (choice 0); mutations are random events. Cross-species mating with a fungus is biologically impossible (choice 2). Watering and fertilizing (choice 1) does not change genetic resistance. This scenario illustrates the key principle: survival of a species depends on pre-existing variation, not on individuals changing in response to need. If no resistant individuals exist, the population goes extinct — this is why biodiversity within a species is so important.',
+      diveDeep: 'Organisms cannot "try to mutate" on demand (choice A; mutations are random events. Cross-species mating with a fungus is biologically impossible (choice C). Watering and fertilizing (choice B does not change genetic resistance. This scenario illustrates the key principle: survival of a species depends on pre-existing variation, not on individuals changing in response to need. If no resistant individuals exist, the population goes extinct — this is why biodiversity within a species is so important.',
     },
     {
       number: 19, part: 'A',
@@ -301,7 +301,7 @@ export default {
       topic: 'Reproduction',
       correct: 1,
       explanation: 'During early embryonic development, rapid cell differentiation forms the foundations of all major organ systems; exposure to teratogens at this critical period can disrupt the development of multiple organs simultaneously.',
-      diveDeep: 'The first trimester is the period of organogenesis — when major organs are laid down from embryonic layers. Harm during this period can affect the heart, brain, limbs, and other systems. By the third trimester, organs are mostly formed and growth/maturation is occurring, so damage tends to affect organ size/function rather than structure. Meiosis (choice 3) produces gametes before fertilization — no embryo exists yet. This concept explains why pregnant women are advised to avoid alcohol, certain drugs, and infections especially in the first trimester.',
+      diveDeep: 'The first trimester is the period of organogenesis — when major organs are laid down from embryonic layers. Harm during this period can affect the heart, brain, limbs, and other systems. By the third trimester, organs are mostly formed and growth/maturation is occurring, so damage tends to affect organ size/function rather than structure. Meiosis (choice D produces gametes before fertilization — no embryo exists yet. This concept explains why pregnant women are advised to avoid alcohol, certain drugs, and infections especially in the first trimester.',
     },
     {
       number: 22, image: '/images/exams/le-august-2016/q22.png', part: 'A',
@@ -371,7 +371,7 @@ export default {
       topic: 'Genetics',
       correct: 0,
       explanation: 'Chromosomes are structures composed of long DNA molecules wrapped around proteins; genes are specific segments of that DNA that code for proteins.',
-      diveDeep: 'The hierarchy is: DNA → gene → chromosome. A chromosome is a single long DNA molecule coiled around histone proteins. A gene is a specific sequence of DNA bases that encodes a protein. Humans have about 25,000 genes distributed across 46 chromosomes. Choice 3 is wrong because genes are made of DNA, not proteins. This hierarchy is foundational for all genetics questions on the Regents — know it cold.',
+      diveDeep: 'The hierarchy is: DNA → gene → chromosome. A chromosome is a single long DNA molecule coiled around histone proteins. A gene is a specific sequence of DNA bases that encodes a protein. Humans have about 25,000 genes distributed across 46 chromosomes. Choice D is wrong because genes are made of DNA, not proteins. This hierarchy is foundational for all genetics questions on the Regents — know it cold.',
     },
     {
       number: 27, part: 'A',

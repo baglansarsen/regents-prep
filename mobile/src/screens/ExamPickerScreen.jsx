@@ -7,6 +7,7 @@ import { useSubject } from '../context/SubjectContext'
 import { SUBJECTS, SUBJECT_META } from '../content/subjects'
 import { T, cardShadow } from '../styles/duo'
 import { useExamScores, loadExamAttempt } from '../hooks/useExamScores'
+import { QUICK_QUIZ_SIZE } from '../utils/studyConstants'
 import { useMistakes } from '../hooks/useMistakes'
 import { getSubjectData } from '../utils/subjectData'
 import { shuffle } from '../utils/question'
@@ -544,7 +545,7 @@ export default function ExamPickerScreen({ navigation }) {
   function practiceQuiz() {
     const pool = sd.questions ?? []
     if (!pool.length) return
-    runPractice('Quiz', { questionSet: shuffle(pool), topic: null, subject })
+    runPractice('Quiz', { questionSet: shuffle(pool).slice(0, QUICK_QUIZ_SIZE), topic: null, subject })
   }
   function practiceSpeed() {
     const pool = shuffle(sd.questions ?? []).slice(0, 30)

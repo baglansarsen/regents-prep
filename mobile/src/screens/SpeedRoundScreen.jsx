@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
-import { View, Text, TouchableOpacity, StyleSheet, Animated } from 'react-native'
+import { View, Text, TouchableOpacity, StyleSheet, Animated, ScrollView } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
@@ -7,6 +7,7 @@ import { useRP } from '../hooks/useRP'
 import { useDailyStreak } from '../hooks/useDailyStreak'
 import { useDoubleRP } from '../context/DoubleRPContext'
 import { usePetContext } from '../context/PetContext'
+import ExamImage from '../components/ExamImage'
 import { logActivity } from '../utils/activityLogger'
 
 const ROUND_SECONDS = 60
@@ -36,7 +37,13 @@ export default function SpeedRoundScreen({ route, navigation }) {
   const [selected,  setSelected]  = useState(null)
   const [phase,     setPhase]     = useState('playing') // 'playing' | 'done'
   const [correct,   setCorrect]   = useState(0)
-  const timerRef = useRef(null)
+  const [answered,  setAnswered]  = useState(0)
+  const timerRef    = useRef(null)
+  const answerTimer = useRef(null)
+  // The countdown is set up once, so it would otherwise end the round with the
+  // score from the first question. It calls the current endRound through here.
+  const endRoundRef = useRef(null)
+  const endedRef    = useRef(false)
   const s = makeStyles(C)
 
   const q = questionSet[index]
@@ -45,18 +52,25 @@ export default function SpeedRoundScreen({ route, navigation }) {
     if (phase !== 'playing') return
     timerRef.current = setInterval(() => {
       setTimeLeft((t) => {
-        if (t <= 1) { clearInterval(timerRef.current); endRound(); return 0 }
+        if (t <= 1) { clearInterval(timerRef.current); return 0 }
         return t - 1
       })
     }, 1000)
     return () => clearInterval(timerRef.current)
   }, [phase])
 
+  useEffect(() => {
+    if (timeLeft === 0) endRoundRef.current()
+  }, [timeLeft])
+
+  useEffect(() => () => clearTimeout(answerTimer.current), [])
+
   function answer(idx) {
-    if (selected !== null) return
+    if (selected !== null || endedRef.current) return
     const correctIdx = q.correct ?? q.correctIndex
     const isCorrect  = idx === correctIdx
     setSelected(idx)
+    setAnswered((n) => n + 1)
 
     if (isCorrect) {
       const mult  = streakMultiplier(streak + 1)
@@ -68,18 +82,21 @@ export default function SpeedRoundScreen({ route, navigation }) {
       setStreak(0)
     }
 
-    setTimeout(() => {
+    answerTimer.current = setTimeout(() => {
       setSelected(null)
       if (index + 1 < questionSet.length) {
         setIndex((i) => i + 1)
       } else {
-        endRound()
+        endRoundRef.current()
       }
     }, 400)
   }
 
   function endRound() {
+    if (endedRef.current) return
+    endedRef.current = true
     clearInterval(timerRef.current)
+    clearTimeout(answerTimer.current)
     setPhase('done')
     const rpEarned = Math.round(correct * 10 * rpMultiplier)
     earnRP(correct * 10, rpMultiplier)
@@ -88,11 +105,13 @@ export default function SpeedRoundScreen({ route, navigation }) {
     updateQuestProgress('complete_speedround').then((r) => { if (r?.rp) earnRP(r.rp) })
 
     // Log speed round activity
-    const pct = index > 0 ? Math.round((correct / index) * 100) : 0
-    logActivity(uid, 'speedround_complete', `Scored ${score} pts in Speed Round (${correct}/${index})`, {
-      score, correct, total: index, pct, rpEarned,
+    const pct = answered > 0 ? Math.round((correct / answered) * 100) : 0
+    logActivity(uid, 'speedround_complete', `Scored ${score} pts in Speed Round (${correct}/${answered})`, {
+      score, correct, total: answered, pct, rpEarned,
     })
   }
+
+  endRoundRef.current = endRound
 
   if (phase === 'done') {
     return (
@@ -101,7 +120,7 @@ export default function SpeedRoundScreen({ route, navigation }) {
           <Text style={s.doneEmoji}>⚡</Text>
           <Text style={s.doneTitle}>Speed Round Complete!</Text>
           <Text style={s.doneScore}>{score} pts</Text>
-          <Text style={s.doneStat}>{correct} / {index} correct</Text>
+          <Text style={s.doneStat}>{correct} / {answered} correct</Text>
           <TouchableOpacity style={[s.btn, { backgroundColor: C.brand }]} onPress={() => navigation.navigate('Home')}>
             <Text style={s.btnText}>Done</Text>
           </TouchableOpacity>
@@ -132,7 +151,11 @@ export default function SpeedRoundScreen({ route, navigation }) {
 
       {/* Question */}
       <View style={s.questionCard}>
-        <Text style={s.questionText}>{q.text}</Text>
+        <ScrollView showsVerticalScrollIndicator={false}>
+          {q.context ? <Text style={s.context}>{q.context}</Text> : null}
+          {q.image ? <ExamImage path={q.image} style={s.image} /> : null}
+          <Text style={s.questionText}>{q.text}</Text>
+        </ScrollView>
       </View>
 
       {/* Choices */}
@@ -172,6 +195,8 @@ function makeStyles(C) {
     multText:     { fontSize: 16, fontWeight: '700', color: C.wrong },
     questionCard: { margin: 16, backgroundColor: C.surface, borderRadius: 16, padding: 20, borderWidth: 1, borderColor: C.border, flex: 1 },
     questionText: { fontSize: 18, fontWeight: '600', color: C.text, lineHeight: 26 },
+    context:      { fontSize: 13, color: C.textMuted, fontStyle: 'italic', marginBottom: 8 },
+    image:        { width: '100%', height: 180, borderRadius: 10, marginBottom: 12, backgroundColor: C.surface2 },
     choices:      { padding: 16, gap: 10, paddingBottom: 24 },
     choice:       { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: C.surface, borderRadius: 14, padding: 14, borderWidth: 1.5 },
     choiceLetter: { fontSize: 14, fontWeight: '800', color: C.textMuted, width: 20 },

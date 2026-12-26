@@ -19,7 +19,7 @@ export default {
       "correct": 2,
       "topic": "Linear Equations & Inequalities",
       "explanation": "The $35 charge applies to each of the x members (35x), and the $245 guide fee is a one-time fixed cost added on, giving C(x) = 35x + 245.",
-      "diveDeep": "This is a classic linear model in the form y = mx + b, where the slope m is the per-unit (variable) cost and the intercept b is the fixed cost. The trap is choice 2, which incorrectly multiplies the $35 by both x and 245. Always ask: which quantity scales with x (multiply it) and which stays constant (add it once)? Identifying the variable rate versus the flat fee is the key skill for all cost-function problems.",
+      "diveDeep": "This is a classic linear model in the form y = mx + b, where the slope m is the per-unit (variable) cost and the intercept b is the fixed cost. The trap is choice B, which incorrectly multiplies the $35 by both x and 245. Always ask: which quantity scales with x (multiply it) and which stays constant (add it once)? Identifying the variable rate versus the flat fee is the key skill for all cost-function problems.",
       "difficulty": 2,
       "difficultyRationale": "Requires basic application of algebraic formulas, function evaluation, or solving simple equations."
     },
@@ -139,7 +139,7 @@ export default {
       "correct": 1,
       "topic": "Polynomials & Factoring",
       "explanation": "Multiplying gives 6x + 15 − 2x² − 5x, which simplifies to −2x² + x + 15 in standard form.",
-      "diveDeep": "Standard form orders terms by descending degree, so the x² term comes first. Use the distributive property (FOIL) carefully, tracking each sign: (3 − x)(2x + 5) = 6x + 15 − 2x² − 5x. The trap (choice 4) shows the unsimplified product, while choice 3 has the wrong leading sign. Always combine like terms (here 6x − 5x = x) and arrange highest power first before selecting your answer.",
+      "diveDeep": "Standard form orders terms by descending degree, so the x² term comes first. Use the distributive property (FOIL) carefully, tracking each sign: (3 − x)(2x + 5) = 6x + 15 − 2x² − 5x. The trap (choice D shows the unsimplified product, while choice C has the wrong leading sign. Always combine like terms (here 6x − 5x = x) and arrange highest power first before selecting your answer.",
       "difficulty": 2,
       "difficultyRationale": "Requires basic application of algebraic formulas, function evaluation, or solving simple equations."
     },
@@ -344,7 +344,7 @@ export default {
       ],
       "correct": 1,
       "topic": "Linear Equations & Inequalities",
-      "explanation": "Multiplying the first equation by 2 gives 2x + 6y = 20 (equivalent), and combining the equations to eliminate yields −x + y = 6, so the system in choice 2 has the same solution.",
+      "explanation": "Multiplying the first equation by 2 gives 2x + 6y = 20 (equivalent), and combining the equations to eliminate yields −x + y = 6, so the system in choice B has the same solution.",
       "diveDeep": "Two systems share a solution if each new equation is a linear combination of the originals. Multiplying an entire equation by a nonzero constant (here ×2) does not change its solution set, so 2x + 6y = 20 is equivalent to x + 3y = 10. Adding or subtracting equations to create a new one also preserves the solution. The strategy: scale or combine the given equations and see which option matches, rather than solving the whole system from scratch.",
       "difficulty": 3,
       "difficultyRationale": "Requires solving a system of linear equations algebraically or checking solution points."
@@ -395,7 +395,7 @@ export default {
       "correct": 2,
       "topic": "Linear Equations & Inequalities",
       "explanation": "Converting: 22.7 mi/hr × 1.609 km/mi ÷ 60 min/hr ≈ 36.5 km/hr ÷ 60 ≈ 0.6 km/min.",
-      "diveDeep": "Unit conversion uses dimensional analysis: multiply by conversion factors arranged so unwanted units cancel. Here, miles cancel via 1.609 km per mile, and hours convert to minutes by dividing by 60. The two-step nature traps students who stop at 36.5 km/hr (choice 2) instead of finishing the conversion to per-minute. Always track every unit and confirm the final answer carries the units the question requested.",
+      "diveDeep": "Unit conversion uses dimensional analysis: multiply by conversion factors arranged so unwanted units cancel. Here, miles cancel via 1.609 km per mile, and hours convert to minutes by dividing by 60. The two-step nature traps students who stop at 36.5 km/hr (choice B instead of finishing the conversion to per-minute. Always track every unit and confirm the final answer carries the units the question requested.",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents multiple-choice question requiring multi-step algebraic solving or graphing."
     },

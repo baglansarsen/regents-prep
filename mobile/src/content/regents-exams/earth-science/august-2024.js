@@ -395,7 +395,7 @@ export default {
       "topic": "Plate Tectonics",
       "correct": 1,
       "explanation": "Matching rock types, structures, and index fossils across the Atlantic coastlines of South America and Africa is direct physical evidence that the two landmasses were once joined.",
-      "diveDeep": "Alfred Wegener proposed continental drift in 1912, citing four main lines of evidence: (1) the geometric fit of coastlines; (2) matching rock types and mountain ranges across the Atlantic; (3) identical fossils of land organisms (Glossopteris flora, Mesosaurus) on continents now separated by ocean; and (4) matching glacial deposits in tropical Africa, South America, India, and Australia. Oceanic crust is youngest at mid-ocean ridges and oldest near subduction zones — the opposite of choice 4, which states it would be youngest at coastlines.",
+      "diveDeep": "Alfred Wegener proposed continental drift in 1912, citing four main lines of evidence: (1) the geometric fit of coastlines; (2) matching rock types and mountain ranges across the Atlantic; (3) identical fossils of land organisms (Glossopteris flora, Mesosaurus) on continents now separated by ocean; and (4) matching glacial deposits in tropical Africa, South America, India, and Australia. Oceanic crust is youngest at mid-ocean ridges and oldest near subduction zones — the opposite of choice D, which states it would be youngest at coastlines.",
       "subTopic": "Evidence & Convection"
     },
     {

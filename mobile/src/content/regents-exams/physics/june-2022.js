@@ -409,7 +409,7 @@ export default {
       "topic": "Waves & Sound",
       "correct": 2,
       "explanation": "Increasing frequency order: radio → microwave → infrared → visible → ultraviolet → X-ray → gamma ray. Infrared < visible < ultraviolet < gamma ray.",
-      "diveDeep": "The electromagnetic spectrum ordered by increasing frequency (decreasing wavelength): radio, microwave, infrared, visible (ROYGBIV), ultraviolet, X-ray, gamma ray. A mnemonic: \"Radio Men In Vegas Use X-ray Glasses.\" Frequency and wavelength are inversely related (c = fλ). Higher frequency = more energy per photon (E = hf). Gamma rays have the highest frequency and most energy; radio waves have the lowest. Choice (4) lists gamma ray first, which is highest frequency — not lowest. The Regents often tests this ordering with the phrase \"increasing frequency\" or \"increasing wavelength\" (reverse order).",
+      "diveDeep": "The electromagnetic spectrum ordered by increasing frequency (decreasing wavelength): radio, microwave, infrared, visible (ROYGBIV), ultraviolet, X-ray, gamma ray. A mnemonic: \"Radio Men In Vegas Use X-ray Glasses.\" Frequency and wavelength are inversely related (c = fλ). Higher frequency = more energy per photon (E = hf). Gamma rays have the highest frequency and most energy; radio waves have the lowest. Choice D lists gamma ray first, which is highest frequency — not lowest. The Regents often tests this ordering with the phrase \"increasing frequency\" or \"increasing wavelength\" (reverse order).",
       "subTopic": "Waves & Sound"
     },
     {

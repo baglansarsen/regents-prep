@@ -36,7 +36,7 @@ export default {
       "topic": "Kinematics",
       "correct": 2,
       "explanation": "Eastward component = v cosθ = 612 × cos 40.0° = 612 × 0.766 ≈ 469 km/h.",
-      "diveDeep": "For a vector at angle θ above horizontal (east), the eastward (horizontal) component is v cosθ and the northward (vertical) component is v sinθ. Here: v_E = 612 cos 40° ≈ 612 × 0.766 ≈ 469 km/h. Choice A (393 km/h) = 612 sin 40° — the northward component, not eastward. A common mistake is using sine for the horizontal component. Always associate cosine with the adjacent side (the direction the angle is measured from — here eastward). The original file incorrectly marks choice 1 (799 km/h), which has no physical basis.",
+      "diveDeep": "For a vector at angle θ above horizontal (east), the eastward (horizontal) component is v cosθ and the northward (vertical) component is v sinθ. Here: v_E = 612 cos 40° ≈ 612 × 0.766 ≈ 469 km/h. Choice A (393 km/h) = 612 sin 40° — the northward component, not eastward. A common mistake is using sine for the horizontal component. Always associate cosine with the adjacent side (the direction the angle is measured from — here eastward). 799 km/h (choice B) has no physical basis.",
       "subTopic": "Kinematics & Projectile Motion"
     },
     {
@@ -533,7 +533,7 @@ export default {
       "correct": 2,
       "topic": "Waves & Sound",
       "explanation": "Sound is a longitudinal (compressional) wave. The medium particles vibrate parallel to the direction of wave travel.",
-      "diveDeep": "Sound waves are longitudinal — the medium particles (air molecules) oscillate back and forth in the same direction as the wave travels, creating alternating compressions and rarefactions. This contrasts with transverse waves (light, water surface waves) where particle vibration is perpendicular to the wave travel direction. On a Regents diagram, a longitudinal wave is identified by arrows showing particle vibration parallel to the wave velocity arrow. Options 1 and 2 show transverse waves. The key identifier for sound: vibration direction ∥ wave travel direction.",
+      "diveDeep": "Sound waves are longitudinal — the medium particles (air molecules) oscillate back and forth in the same direction as the wave travels, creating alternating compressions and rarefactions. This contrasts with transverse waves (light, water surface waves) where particle vibration is perpendicular to the wave travel direction. On a Regents diagram, a longitudinal wave is identified by arrows showing particle vibration parallel to the wave velocity arrow. Options A and B show transverse waves. The key identifier for sound: vibration direction ∥ wave travel direction.",
       "skill": "model",
       "subTopic": "Waves & Sound"
     },

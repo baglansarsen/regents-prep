@@ -81,12 +81,13 @@ describe('predictRegentsScore', () => {
     expect(boosted.score - base.score).toBe(3)
   })
 
-  test('clamps to [50, 100]', () => {
+  test('stays within 0 and 100, and goes below 50 for weak results', () => {
     const low = predictRegentsScore({
       units: UNITS, history: [{ topic: 'cell_biology', pct: 1 }],
-      examScores: { e1: { best: 50, last: 50 } }, subjectExamIds: ['e1'],
+      examScores: { e1: { best: 15, last: 15 } }, subjectExamIds: ['e1'],
     })
-    expect(low.score).toBeGreaterThanOrEqual(50)
+    expect(low.score).toBeGreaterThanOrEqual(0)
+    expect(low.score).toBeLessThan(50)
     const high = predictRegentsScore({
       units: UNITS,
       history: [{ topic: 'cell_biology', pct: 100 }, { topic: 'genetics', pct: 100 }, { topic: 'ecology', pct: 100 }],

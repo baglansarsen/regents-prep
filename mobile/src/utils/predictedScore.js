@@ -38,7 +38,7 @@ export function predictRegentsScore({
   streak = 0,
   studiedDates = [],
 } = {}) {
-  // ── Exam component (already in 50–100 scaled space) ───────────────────────
+  // ── Exam component (already in scaled-score space) ───────────────────────
   const idSet = new Set(subjectExamIds)
   const attempted = Object.entries(examScores).filter(([id, v]) => idSet.has(id) && v)
   // best = ceiling of demonstrated ability, last = current form
@@ -109,7 +109,7 @@ export function predictRegentsScore({
   const last14 = new Set(studiedDates.slice(-14))
   if (last14.size >= 8) consistency += 1
 
-  const score = Math.round(Math.min(100, Math.max(50, blended + consistency)))
+  const score = Math.round(Math.min(100, Math.max(0, blended + consistency)))
 
   return {
     score, coldStart: false, examCount,

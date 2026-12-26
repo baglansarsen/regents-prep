@@ -23,7 +23,10 @@ export function getScaledScore(rawScore, total = 50) {
   if (pct >= 0.55) return 65
   if (pct >= 0.50) return 60
   if (pct >= 0.44) return 55
-  return 50
+  // Below that, slide down to 0 in steps of 5. Stopping at 50 told a student
+  // with 3 right out of 24 that they were close to passing.
+  if (!(pct > 0)) return 0
+  return Math.max(5, Math.round((pct / 0.44) * 10) * 5)
 }
 
 export function topicIndicator(pct) {

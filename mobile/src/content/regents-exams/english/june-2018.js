@@ -18,7 +18,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "Henri Deplis behaves impulsively by getting a large tattoo on a whim when he had extra money, and later making a quick decision to sell it.",
-      "diveDeep": "Choice 1 is incorrect because his financial decisions are rash and lead to his ruin, showing poor investment. Choice 3 is incorrect because he gets into arguments and political trouble. Choice 4 is incorrect because his actions show sudden changes rather than resistance. Students may miss his impulsiveness because his life becomes restricted, but his initial actions were highly rash.",
+      "diveDeep": "Choice A is incorrect because his financial decisions are rash and lead to his ruin, showing poor investment. Choice C is incorrect because he gets into arguments and political trouble. Choice D is incorrect because his actions show sudden changes rather than resistance. Students may miss his impulsiveness because his life becomes restricted, but his initial actions were highly rash.",
       "topic": "Close Reading"
     },
     {
@@ -33,7 +33,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The widow Pincini bought the artwork and bequeathed it to the municipality of Bergamo out of vengeance to prevent Henri from ever being free or leaving Italy.",
-      "diveDeep": "Choice 1 is incorrect because she acted with deliberate malice, not a misunderstanding. Choice 3 is incorrect because the transaction was an act of control, not a fair exchange. Choice 4 is incorrect because Henri was desperate, not proud, when the artwork was bought. Students often think it is a legal misunderstanding, but the text highlights the widow's spiteful motive.",
+      "diveDeep": "Choice A is incorrect because she acted with deliberate malice, not a misunderstanding. Choice C is incorrect because the transaction was an act of control, not a fair exchange. Choice D is incorrect because Henri was desperate, not proud, when the artwork was bought. Students often think it is a legal misunderstanding, but the text highlights the widow's spiteful motive.",
       "topic": "Close Reading"
     },
     {
@@ -48,7 +48,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "Henri tries to live quietly and 'inconspicuously' to avoid drawing attention to the famous art on his back.",
-      "diveDeep": "Choice 1 is incorrect because he wants to hide, not act reluctantly. Choices 2 and 3 are incorrect because he is not acting indecisively or rebelliously; he is trying to escape notice. Students sometimes mistake 'unobtrusively' for 'reluctantly' because he dislikes his situation, but the word refers to his attempt to blend in.",
+      "diveDeep": "Choice A is incorrect because he wants to hide, not act reluctantly. Choices B and C are incorrect because he is not acting indecisively or rebelliously; he is trying to escape notice. Students sometimes mistake 'unobtrusively' for 'reluctantly' because he dislikes his situation, but the word refers to his attempt to blend in.",
       "topic": "Word Meaning in Context"
     },
     {
@@ -63,7 +63,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The metaphor of carrying a 'burden' and the description of the tattoo as an 'incubus' implies that Henri feels the artwork on his back is a curse.",
-      "diveDeep": "Choice 2 is incorrect because he is not responsible for the artist's death. Choice 3 is incorrect because he finds the tattoo to be a source of misery, not beauty. Choice 4 is incorrect because he wants to hide it rather than display it. Students may be misled by the artistic nature of the tattoo, but Henri's experience of it is entirely negative.",
+      "diveDeep": "Choice B is incorrect because he is not responsible for the artist's death. Choice C is incorrect because he finds the tattoo to be a source of misery, not beauty. Choice D is incorrect because he wants to hide it rather than display it. Students may be misled by the artistic nature of the tattoo, but Henri's experience of it is entirely negative.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -78,7 +78,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The text describes Henri as being unable to cross borders or make decisions about his own body, indicating he has become completely powerless.",
-      "diveDeep": "Choices 1, 3, and 4 are incorrect because Henri is not successful, manipulative, or respected; he is treated as a piece of property and restricted by law. Students might assume that being 'famous art' brings respect, but he is treated as an object.",
+      "diveDeep": "Choices A, C, and D are incorrect because Henri is not successful, manipulative, or respected; he is treated as a piece of property and restricted by law. Students might assume that being 'famous art' brings respect, but he is treated as an object.",
       "topic": "Close Reading"
     },
     {
@@ -93,7 +93,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "Henri joins the anarchists out of despair and fear for his future, seeking any way to disrupt the state control that has claimed his body.",
-      "diveDeep": "Choice 2 is incorrect because the anarchists are not wealthy and he does not seek wealth from them. Choice 3 is incorrect because his action is a direct engagement in politics. Choice 4 is incorrect because joining them does not offer gainful employment. Students often miss his desperation, assuming he joins out of political ideology rather than personal crisis.",
+      "diveDeep": "Choice B is incorrect because the anarchists are not wealthy and he does not seek wealth from them. Choice C is incorrect because his action is a direct engagement in politics. Choice D is incorrect because joining them does not offer gainful employment. Students often miss his desperation, assuming he joins out of political ideology rather than personal crisis.",
       "topic": "Inference"
     },
     {
@@ -108,7 +108,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The diplomatic crisis over Henri's body shows that the government values the preservation of the artwork (an object) over his rights as an individual.",
-      "diveDeep": "Choice 1 is incorrect because Henri fails to achieve any of his personal goals. Choice 2 is incorrect because the government is actively intervening rather than keeping stability. Choice 4 is incorrect because the regulations are presented as absurd and dehumanizing, not reasonable. Students often choose Choice 2, but the satire is directed at how the state treats a human as an art object.",
+      "diveDeep": "Choice A is incorrect because Henri fails to achieve any of his personal goals. Choice B is incorrect because the government is actively intervening rather than keeping stability. Choice D is incorrect because the regulations are presented as absurd and dehumanizing, not reasonable. Students often choose Choice B, but the satire is directed at how the state treats a human as an art object.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -123,7 +123,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The phrase shows that Henri is clinging to a false hope of freedom, indicating that he is struggling to accept his grim reality.",
-      "diveDeep": "Choice 1 is incorrect because his dream is an illusion, not something he is fulfilling. Choice 2 is incorrect because he cannot find anonymity. Choice 4 is incorrect because he has no freedom to enjoy. Students may mistake 'nursing' for progress, but 'illusion' confirms that his belief is false.",
+      "diveDeep": "Choice A is incorrect because his dream is an illusion, not something he is fulfilling. Choice B is incorrect because he cannot find anonymity. Choice D is incorrect because he has no freedom to enjoy. Students may mistake 'nursing' for progress, but 'illusion' confirms that his belief is false.",
       "topic": "Inference"
     },
     {
@@ -138,7 +138,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The tattoo depicts the Fall of Icarus, which parallel's Henri's own downfall and complete loss of control over his life.",
-      "diveDeep": "Choice 1 is incorrect because Henri is highly aware of his situation, not socially ignorant. Choice 2 is incorrect because the parallel is thematic, not about his economic value. Choice 3 is incorrect because the story is about his loss of liberty, not humility. Students often miss the mythological reference to Icarus, which represents a tragic fall.",
+      "diveDeep": "Choice A is incorrect because Henri is highly aware of his situation, not socially ignorant. Choice B is incorrect because the parallel is thematic, not about his economic value. Choice C is incorrect because the story is about his loss of liberty, not humility. Students often miss the mythological reference to Icarus, which represents a tragic fall.",
       "topic": "Inference"
     },
     {
@@ -153,7 +153,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The narrator calls the new suburban houses a 'crop' that has 'defaced' the beautiful natural cliffs, showing a critical attitude toward development.",
-      "diveDeep": "Choices 1, 2, and 3 are incorrect because the narrator's tone is not suspicious, confused, or worried, but rather openly disapproving and critical of the destruction of nature. Students might choose 'worried' because of environmental damage, but the word 'defaced' is a direct aesthetic judgment, indicating criticism.",
+      "diveDeep": "Choices A, B, and C are incorrect because the narrator's tone is not suspicious, confused, or worried, but rather openly disapproving and critical of the destruction of nature. Students might choose 'worried' because of environmental damage, but the word 'defaced' is a direct aesthetic judgment, indicating criticism.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -168,7 +168,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The description of clean cliffs, poppy fields, and grazing horses pasturing peacefully creates a mood of tranquility.",
-      "diveDeep": "Choices 1 and 4 are incorrect because the scene is beautiful and peaceful, not filled with despair or negativity. Choice 2 is incorrect because it is a calm, natural description, not amusing. Students often select negativity because of the previous line about defacement, but these specific lines recall the undisturbed past.",
+      "diveDeep": "Choices A and D are incorrect because the scene is beautiful and peaceful, not filled with despair or negativity. Choice B is incorrect because it is a calm, natural description, not amusing. Students often select negativity because of the previous line about defacement, but these specific lines recall the undisturbed past.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -184,7 +184,7 @@ export default {
       "correct": 2,
       "image": "/images/exams/english/june-2018/q12.png",
       "explanation": "The narrator compares humanity to a 'tide' that swells and ebbs, suggesting that human influence and works are temporary compared to the enduring nature of the rocks.",
-      "diveDeep": "Choice 1 is incorrect because the narrator sees human homes as a defacement, not beneficial. Choice 2 is incorrect because nature is presented as infinitely patient and enduring. Choice 4 is incorrect because nature's significance is validated, not exaggerated. Students may think the 'tide' means power, but the reference to 'ebb' and 'dissolve' emphasizes impermanence.",
+      "diveDeep": "Choice A is incorrect because the narrator sees human homes as a defacement, not beneficial. Choice B is incorrect because nature is presented as infinitely patient and enduring. Choice D is incorrect because nature's significance is validated, not exaggerated. Students may think the 'tide' means power, but the reference to 'ebb' and 'dissolve' emphasizes impermanence.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -199,7 +199,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The poet urges humans to 'uncenter our minds from ourselves,' which means to become less egocentric and recognize our small place in the universe.",
-      "diveDeep": "Choice 1 is incorrect because the poem is not about social tolerance. Choice 2 is incorrect because the poet is arguing against human superiority. Choice 3 is incorrect because it is about changing perspective, not upholding traditional human values. Students often struggle with 'unhumanize,' thinking it means to act cruelly, but in this context, it means to look beyond human-centric desires.",
+      "diveDeep": "Choice A is incorrect because the poem is not about social tolerance. Choice B is incorrect because the poet is arguing against human superiority. Choice C is incorrect because it is about changing perspective, not upholding traditional human values. Students often struggle with 'unhumanize,' thinking it means to act cruelly, but in this context, it means to look beyond human-centric desires.",
       "topic": "Inference"
     },
     {
@@ -215,7 +215,7 @@ export default {
       "correct": 1,
       "image": "/images/exams/english/june-2018/q14.png",
       "explanation": "By advising humans to 'uncenter' themselves and look at the eternal rocks, the narrator implies that humans are currently too self-absorbed and unaware of their insignificance.",
-      "diveDeep": "Choice 1 is incorrect because humans are defacing the environment. Choices 3 and 4 are incorrect because humans are not described as perplexed or satisfied, but rather as self-centered. Students often choose Choice 1 because they assume the poem advocates environmentalism, but the narrator implies that humans are currently blind to the grander, enduring scale of nature.",
+      "diveDeep": "Choice A is incorrect because humans are defacing the environment. Choices C and D are incorrect because humans are not described as perplexed or satisfied, but rather as self-centered. Students often choose Choice A because they assume the poem advocates environmentalism, but the narrator implies that humans are currently blind to the grander, enduring scale of nature.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -230,7 +230,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The author defines 'black swans' as large events that are 'both unexpected and highly consequential,' meaning they are unpredictable occurrences.",
-      "diveDeep": "Choices 1 and 4 are incorrect because they cannot be predicted to anticipate failures or guarantee benefits. Choice 2 is incorrect because they are 'highly consequential,' meaning they are very important, not paltry. Students might choose Choice 1 because the author mentions risk, but he explicitly argues that we cannot predict them.",
+      "diveDeep": "Choices A and D are incorrect because they cannot be predicted to anticipate failures or guarantee benefits. Choice B is incorrect because they are 'highly consequential,' meaning they are very important, not paltry. Students might choose Choice A because the author mentions risk, but he explicitly argues that we cannot predict them.",
       "topic": "Close Reading"
     },
     {
@@ -245,7 +245,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The author uses short, declarative sentences like 'The answer is simple' and 'We should try to create...' to convey an insistent and decisive tone.",
-      "diveDeep": "Choice 2 is incorrect because the tone is serious and constructive, not sarcastic. Choice 3 is incorrect because he is proposing a policy, not showing reverence. Choice 4 is incorrect because he is offering a solution rather than showing pessimism. Students often mistake strong arguments for pessimism, but the author's propose of a 'simple answer' represents an insistent advocacy.",
+      "diveDeep": "Choice B is incorrect because the tone is serious and constructive, not sarcastic. Choice C is incorrect because he is proposing a policy, not showing reverence. Choice D is incorrect because he is offering a solution rather than showing pessimism. Students often mistake strong arguments for pessimism, but the author's propose of a 'simple answer' represents an insistent advocacy.",
       "topic": "Author's Craft & Tone"
     },
     {
@@ -260,7 +260,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The author uses 'long gamma' as a relevant example from his trading background to illustrate the concept of benefiting from market volatility.",
-      "diveDeep": "Choice 1 is incorrect because it is a financial trading term, not a political theory. Choice 3 is incorrect because it supports his definition of antifragility rather than opposing an argument. Choice 4 is incorrect because it is from economics/trading rather than science. Students often get confused by technical terms, but the author uses it to ground his new concept in existing terminology.",
+      "diveDeep": "Choice A is incorrect because it is a financial trading term, not a political theory. Choice C is incorrect because it supports his definition of antifragility rather than opposing an argument. Choice D is incorrect because it is from economics/trading rather than science. Students often get confused by technical terms, but the author uses it to ground his new concept in existing terminology.",
       "topic": "Close Reading"
     },
     {
@@ -275,7 +275,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The author argues that complex systems need 'some dose of disorder' and stressors in order to develop and heal, viewing them as opportunities to improve.",
-      "diveDeep": "Choice 1 is incorrect because stressors are necessary for healthy systems, not signals of faults. Choice 2 is incorrect because the author emphasizes that they are random and unpredictable. Choice 3 is incorrect because micromanaging to avoid instability makes the system fragile. Students often assume stressors should be avoided (Choice 3), but the author's main thesis is that stressors are beneficial for growth.",
+      "diveDeep": "Choice A is incorrect because stressors are necessary for healthy systems, not signals of faults. Choice B is incorrect because the author emphasizes that they are random and unpredictable. Choice C is incorrect because micromanaging to avoid instability makes the system fragile. Students often assume stressors should be avoided (Choice C, but the author's main thesis is that stressors are beneficial for growth.",
       "topic": "Inference"
     },
     {
@@ -290,7 +290,7 @@ export default {
       ],
       "correct": 2,
       "explanation": "The author discusses how plane crashes and restaurant failures improve the overall safety and quality of those industries, emphasizing the importance of setbacks.",
-      "diveDeep": "Choice 1 is incorrect because it is not about government management. Choice 2 is incorrect because these are progressive, evolutionary practices, not dismissed. Choice 4 is incorrect because the industry benefits from the errors, not from ignoring standards. Students might choose Choice 4 because errors occur, but the point is that these industries learn from their setbacks.",
+      "diveDeep": "Choice A is incorrect because it is not about government management. Choice B is incorrect because these are progressive, evolutionary practices, not dismissed. Choice D is incorrect because the industry benefits from the errors, not from ignoring standards. Students might choose Choice D because errors occur, but the point is that these industries learn from their setbacks.",
       "topic": "Central Idea & Theme"
     },
     {
@@ -305,7 +305,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "Rule 3 states that exceeding a certain threshold of size produces fragility, so managing projects efficiently requires resisting unnecessary growth.",
-      "diveDeep": "Choice 1 is incorrect because having a plan is too general and does not address the issue of scale. Choice 3 is incorrect because we want to encourage antifragility, not fragility. Choice 4 is incorrect because corporate regulation is not the focus of Rule 3. Students often choose Choice 1 because it sounds reasonable, but the text specifically warns that 'great size' eradicates gains, meaning we must limit scale.",
+      "diveDeep": "Choice A is incorrect because having a plan is too general and does not address the issue of scale. Choice C is incorrect because we want to encourage antifragility, not fragility. Choice D is incorrect because corporate regulation is not the focus of Rule 3. Students often choose Choice A because it sounds reasonable, but the text specifically warns that 'great size' eradicates gains, meaning we must limit scale.",
       "topic": "Inference"
     },
     {
@@ -320,7 +320,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The text says America 'emulated this earlier model' by following and imitating the trial-and-error approach to invention.",
-      "diveDeep": "Choices 2, 3, and 4 are incorrect because America followed and practiced the model, meaning it did not discredit, accelerate, or ignore it. Students often confuse 'emulated' with 'accelerated' because it led to massive development, but the literal meaning is to match or imitate.",
+      "diveDeep": "Choices B, C, and D are incorrect because America followed and practiced the model, meaning it did not discredit, accelerate, or ignore it. Students often confuse 'emulated' with 'accelerated' because it led to massive development, but the literal meaning is to match or imitate.",
       "topic": "Word Meaning in Context"
     },
     {
@@ -335,7 +335,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "The comparison of teaching birds how to fly illustrates that innovation is natural and instinctive, and does not require formal academic instruction.",
-      "diveDeep": "Choice 2 is incorrect because the author is arguing against formal education's role in innovation. Choice 3 is incorrect because innovation is presented as flexible and organic, not rigid. Choice 4 is incorrect because it depends on active trial-and-error rather than just technology. Students may select Choice 2 because they associate education with innovation, but the author's metaphor argues that birds fly naturally, just as practitioners innovate without lecturing.",
+      "diveDeep": "Choice B is incorrect because the author is arguing against formal education's role in innovation. Choice C is incorrect because innovation is presented as flexible and organic, not rigid. Choice D is incorrect because it depends on active trial-and-error rather than just technology. Students may select Choice B because they associate education with innovation, but the author's metaphor argues that birds fly naturally, just as practitioners innovate without lecturing.",
       "topic": "Close Reading"
     },
     {
@@ -350,7 +350,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "'Clawed back' refers to taking back bonuses from managers whose firms subsequently fail, implying they should be held accountable for their decisions.",
-      "diveDeep": "Choices 1, 2, and 3 are incorrect because they refer to rules, criticism, or ideas, whereas 'clawed back' is specifically a financial penalty meant to establish accountability for failure. Students might choose Choice 2 because accountability sounds like constructive criticism, but 'clawed back' is a direct material penalty for negligence.",
+      "diveDeep": "Choices A, B, and C are incorrect because they refer to rules, criticism, or ideas, whereas 'clawed back' is specifically a financial penalty meant to establish accountability for failure. Students might choose Choice B because accountability sounds like constructive criticism, but 'clawed back' is a direct material penalty for negligence.",
       "topic": "Inference"
     },
     {
@@ -365,7 +365,7 @@ export default {
       ],
       "correct": 0,
       "explanation": "This statement directly captures the central idea of the passage: that antifragile systems benefit from randomness, uncertainty, and disorder by learning from errors.",
-      "diveDeep": "Choice 2 is incorrect because it focuses on the cost-benefit ratio of trial-and-error rather than the nature of disorder itself. Choice 3 is incorrect because it is a criticism of risk-free power. Choice 4 is incorrect because it details regulatory ignorance. Students often select Choice 2 because it defines a requirement for antifragility, but Choice 1 is the most comprehensive statement of how systems interact with and benefit from disorder.",
+      "diveDeep": "Choice B is incorrect because it focuses on the cost-benefit ratio of trial-and-error rather than the nature of disorder itself. Choice C is incorrect because it is a criticism of risk-free power. Choice D is incorrect because it details regulatory ignorance. Students often select Choice B because it defines a requirement for antifragility, but Choice A is the most comprehensive statement of how systems interact with and benefit from disorder.",
       "topic": "Central Idea & Theme"
     },
     {

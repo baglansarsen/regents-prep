@@ -228,7 +228,7 @@ export default {
       ],
       "correct": 1,
       "explanation": "The opening lines introduce the central idea by describing the range of high-frequency sounds that dogs can hear but humans cannot.",
-      "diveDeep": "This question tests reading comprehension of introductory paragraphs. Choice A is incorrect because the passage does not discuss the physical structure of the ear in detail. Choice C is incorrect because the focus is on dogs' hearing rather than humans'. Choice D is incorrect because the dog whistle is only one example of high-frequency sound. Students often choose Option 1 because of the word 'design' or 'evolved,' but the paragraph focuses on the frequencies themselves.",
+      "diveDeep": "This question tests reading comprehension of introductory paragraphs. Choice A is incorrect because the passage does not discuss the physical structure of the ear in detail. Choice C is incorrect because the focus is on dogs' hearing rather than humans'. Choice D is incorrect because the dog whistle is only one example of high-frequency sound. Students often choose Option A because of the word 'design' or 'evolved,' but the paragraph focuses on the frequencies themselves.",
       "topic": "Central Idea & Theme"
     },
     {

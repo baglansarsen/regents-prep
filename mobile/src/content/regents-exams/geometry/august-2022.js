@@ -58,7 +58,7 @@ export default {
       "topic": "Triangles & Congruence",
       "correct": 2,
       "explanation": "Congruence is defined as the existence of a sequence of rigid motions mapping one figure onto the other, so WXYZ can always be mapped onto MATH.",
-      "diveDeep": "The modern (transformational) definition of congruence is precisely \"related by rigid motions,\" making choice 3 a definition, not a coincidence. Corresponding parts follow the letter order: M↔W, A↔X, T↔Y, H↔Z, so MA corresponds to WX (not XY) and ∠H corresponds to ∠Z (not ∠W). Choice 4 describes similarity, not congruence. When matching parts, line up the names letter-by-letter every time.",
+      "diveDeep": "The modern (transformational) definition of congruence is precisely \"related by rigid motions,\" making choice C a definition, not a coincidence. Corresponding parts follow the letter order: M↔W, A↔X, T↔Y, H↔Z, so MA corresponds to WX (not XY) and ∠H corresponds to ∠Z (not ∠W). Choice D describes similarity, not congruence. When matching parts, line up the names letter-by-letter every time.",
       "subTopic": "Triangle Congruence & Constructions",
       "difficulty": 2,
       "difficultyRationale": "Basic application of geometric concepts."
@@ -150,7 +150,7 @@ export default {
       "topic": "Area & Volume",
       "correct": 2,
       "explanation": "The volume of a pyramid is V = (1/3)Bh = (1/3)(197²)(107) = (1/3)(38,809)(107) ≈ 1,384,188 cubic yards.",
-      "diveDeep": "For any pyramid, V = (1/3)·(base area)·(height); for a square base, the base area is side². Substitute carefully: 197² = 38,809, times 107 = 4,152,563, divided by 3 = 1,384,188. Choice 4 (4,152,563) is the trap — it omits the 1/3 factor (that is Bh, the volume of a prism). Always include the 1/3 for pyramids and cones.",
+      "diveDeep": "For any pyramid, V = (1/3)·(base area)·(height); for a square base, the base area is side². Substitute carefully: 197² = 38,809, times 107 = 4,152,563, divided by 3 = 1,384,188. Choice D (4,152,563) is the trap — it omits the 1/3 factor (that is Bh, the volume of a prism). Always include the 1/3 for pyramids and cones.",
       "skill": "modeling",
       "subTopic": "Volume & Surface Area",
       "difficulty": 2,
@@ -225,7 +225,7 @@ export default {
       "topic": "Coordinate Geometry",
       "correct": 1,
       "explanation": "Lines p and q are parallel (same slope 1/3); a dilation centered at the origin maps a line to a parallel line, and choosing scale factor −2 sends p (y-intercept 4) to a parallel line with y-intercept −8, which is line q.",
-      "diveDeep": "A dilation centered off the line maps that line to a parallel line, with the y-intercept scaled by the dilation factor. Here the intercept 4 must become −8, so the factor is −8/4 = −2 (the negative sign sends it through the center to the opposite side). Choice 3 is wrong because the lines ARE parallel, and choice 4 is wrong because lines need not pass through the center for a dilation to apply. Match slopes first to confirm parallelism, then scale the intercept.",
+      "diveDeep": "A dilation centered off the line maps that line to a parallel line, with the y-intercept scaled by the dilation factor. Here the intercept 4 must become −8, so the factor is −8/4 = −2 (the negative sign sends it through the center to the opposite side). Choice C is wrong because the lines ARE parallel, and choice D is wrong because lines need not pass through the center for a dilation to apply. Match slopes first to confirm parallelism, then scale the intercept.",
       "subTopic": "Coordinate Proofs",
       "difficulty": 3,
       "difficultyRationale": "Standard Regents coordinate geometry calculation."
@@ -376,7 +376,7 @@ export default {
       "topic": "Transformations",
       "correct": 1,
       "explanation": "Two reflections over the perpendicular symmetry lines ℓ and m compose to a 180° rotation about their intersection E, which maps △ABD onto △CDB.",
-      "diveDeep": "The composition of two reflections over intersecting lines is a rotation about the point of intersection, by twice the angle between the lines. Since ℓ ⊥ m, the angle between them is 90°, so the composition is a 180° rotation about E (the rectangle's center) — exactly what carries one half of the rectangle onto the other. Choice 1 over-rotates, choice 3 uses the wrong center, and a reflection over diagonal DB does not generally map a non-square rectangle onto itself.",
+      "diveDeep": "The composition of two reflections over intersecting lines is a rotation about the point of intersection, by twice the angle between the lines. Since ℓ ⊥ m, the angle between them is 90°, so the composition is a 180° rotation about E (the rectangle's center) — exactly what carries one half of the rectangle onto the other. Choice A over-rotates, choice C uses the wrong center, and a reflection over diagonal DB does not generally map a non-square rectangle onto itself.",
       "subTopic": "Lines, Angles & Transformations",
       "difficulty": 1,
       "difficultyRationale": "Foundational single-step coordinate or transformation mapping."

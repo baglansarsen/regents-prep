@@ -422,7 +422,7 @@ export default {
       "correct": 3,
       "topic": "Kinematics",
       "explanation": "At the highest point of a projectile's path, the vertical component of velocity is zero (the ball momentarily stops rising before falling). The horizontal component remains constant throughout.",
-      "diveDeep": "Projectile motion is analyzed by separating horizontal and vertical components. Vertically, the ball decelerates at g = 9.81 m/s² until v_y = 0 at the peak. Horizontally, there is no acceleration (neglecting air resistance), so v_x = v cos30° remains constant. Acceleration due to gravity is never zero during flight (eliminates choice 1). Momentum is zero only if velocity is zero — but v_x is nonzero, so momentum is not zero (eliminates choice 2). This two-component thinking is essential for all projectile problems.",
+      "diveDeep": "Projectile motion is analyzed by separating horizontal and vertical components. Vertically, the ball decelerates at g = 9.81 m/s² until v_y = 0 at the peak. Horizontally, there is no acceleration (neglecting air resistance), so v_x = v cos30° remains constant. Acceleration due to gravity is never zero during flight (eliminates choice A). Momentum is zero only if velocity is zero — but v_x is nonzero, so momentum is not zero (eliminates choice B). This two-component thinking is essential for all projectile problems.",
       "subTopic": "Kinematics & Projectile Motion"
     },
     {
@@ -475,7 +475,7 @@ export default {
       "correct": 1,
       "topic": "Forces & Newton",
       "explanation": "Impulse = FΔt = (8.0 × 10³ N)(1.0 × 10⁻¹ s) = 8.0 × 10² N·s = 8.0 × 10² kg·m/s. This equals the change in momentum of the cannonball.",
-      "diveDeep": "The impulse-momentum theorem states J = FΔt = Δp. Here J = (8.0 × 10³)(0.10) = 800 kg·m/s. Choice (1) is zero — that would be the total system momentum (conserved), not the cannonball alone. The cannonball and cannon each gain equal and opposite momenta by Newton's third law. The cannonball's Δp = +800 kg·m/s; the cannon's Δp = −800 kg·m/s. Students sometimes confuse the system momentum (zero, conserved) with the individual object momentum (nonzero).",
+      "diveDeep": "The impulse-momentum theorem states J = FΔt = Δp. Here J = (8.0 × 10³)(0.10) = 800 kg·m/s. Choice A is zero — that would be the total system momentum (conserved), not the cannonball alone. The cannonball and cannon each gain equal and opposite momenta by Newton's third law. The cannonball's Δp = +800 kg·m/s; the cannon's Δp = −800 kg·m/s. Students sometimes confuse the system momentum (zero, conserved) with the individual object momentum (nonzero).",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -526,7 +526,7 @@ export default {
       "correct": 2,
       "topic": "Forces & Newton",
       "explanation": "Net force = 70 − 10 = 60 N (east). a = F_net/m = 60/20 = 3.0 m/s².",
-      "diveDeep": "Newton's second law: F_net = ma. Friction opposes motion (eastward motion → friction is westward). Net eastward force = 70 − 10 = 60 N. a = 60/20 = 3.0 m/s². A common mistake is ignoring friction and using 70/20 = 3.5 m/s² (choice 2) or using only friction (10/20 = 0.5 m/s², choice 1). Always identify all forces and their directions before applying F_net = ma. The friction here is kinetic friction since the crate is already moving.",
+      "diveDeep": "Newton's second law: F_net = ma. Friction opposes motion (eastward motion → friction is westward). Net eastward force = 70 − 10 = 60 N. a = 60/20 = 3.0 m/s². A common mistake is ignoring friction and using 70/20 = 3.5 m/s² (choice B or using only friction (10/20 = 0.5 m/s², choice A). Always identify all forces and their directions before applying F_net = ma. The friction here is kinetic friction since the crate is already moving.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {

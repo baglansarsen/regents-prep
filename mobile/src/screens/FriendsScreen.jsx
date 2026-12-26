@@ -3,6 +3,7 @@ import {
   View, Text, TouchableOpacity, ScrollView, StyleSheet,
   RefreshControl, Animated, Alert,
 } from 'react-native'
+import { shareFriendCode } from '../utils/shareFriendCode'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useFocusEffect } from '@react-navigation/native'
 import { useTheme } from '../context/ThemeContext'
@@ -589,10 +590,12 @@ export default function FriendsScreen({ navigation, route }) {
                     <Text style={s.codeValue}>{friendCode}</Text>
                     <TouchableOpacity
                       style={s.codeCopyBtn}
-                      onPress={() => { try { require('react-native').Clipboard.setString(friendCode) } catch {} }}
+                      onPress={() => shareFriendCode(friendCode)}
+                      accessibilityRole="button"
+                      accessibilityLabel="Share your friend code"
                       hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
                     >
-                      <Text style={{ fontSize: 18 }}>📋</Text>
+                      <Text style={{ fontSize: 18 }}>📤</Text>
                     </TouchableOpacity>
                   </View>
                 </View>

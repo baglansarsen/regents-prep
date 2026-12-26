@@ -753,7 +753,7 @@ export default {
       ],
       "topic": "Nuclear Chemistry",
       "correct": 1,
-      "explanation": "Nuclear fusion is the combining of two light nuclei to form a heavier nucleus. In H-2 + H-3 → He-4 + a neutron, two hydrogen isotopes fuse into helium. Choice 1 and choice 4 are chemical reactions, and choice 3 is artificial transmutation, not fusion.",
+      "explanation": "Nuclear fusion is the combining of two light nuclei to form a heavier nucleus. In H-2 + H-3 → He-4 + a neutron, two hydrogen isotopes fuse into helium. Choice A and choice D are chemical reactions, and choice C is artificial transmutation, not fusion.",
       "subTopic": "Nuclear Chemistry"
     }
   ]

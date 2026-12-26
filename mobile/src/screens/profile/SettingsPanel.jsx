@@ -1,7 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react'
 import {
   View, Text, TouchableOpacity, StyleSheet,
-  Switch, Alert, Animated, Modal, FlatList, Platform,
+  Switch, Alert, Animated, Modal, FlatList, Platform, ScrollView,
 } from 'react-native'
 import { useTheme } from '../../context/ThemeContext'
 import { useAuthContext } from '../../context/AuthContext'
@@ -455,22 +455,24 @@ export default function SettingsPanel({ navigation }) {
           <Text style={[T.h3, { color: C.text, textAlign: 'center', marginBottom: 16 }]}>
             My Regents Exam
           </Text>
-          {Object.values(SUBJECTS).map((subId) => {
-            const { id, name, icon, color } = SUBJECT_META[subId]
-            const active = subject === id
-            return (
-              <TouchableOpacity
-                key={id}
-                style={[s.subjectRow, { borderColor: active ? color : C.border, backgroundColor: active ? color + '15' : C.surface }]}
-                onPress={() => { setSubject(id); closeSubjectPicker() }}
-                activeOpacity={0.75}
-              >
-                <Text style={{ fontSize: 24 }}>{icon}</Text>
-                <Text style={[T.body, { color: active ? color : C.text, flex: 1, marginLeft: 12, fontWeight: active ? '700' : '400' }]}>{name}</Text>
-                {active && <Text style={{ color, fontSize: 16, fontWeight: '800' }}>✓</Text>}
-              </TouchableOpacity>
-            )
-          })}
+          <ScrollView style={{ flexShrink: 1 }} showsVerticalScrollIndicator={false}>
+            {Object.values(SUBJECTS).map((subId) => {
+              const { id, name, icon, color } = SUBJECT_META[subId]
+              const active = subject === id
+              return (
+                <TouchableOpacity
+                  key={id}
+                  style={[s.subjectRow, { borderColor: active ? color : C.border, backgroundColor: active ? color + '15' : C.surface }]}
+                  onPress={() => { setSubject(id); closeSubjectPicker() }}
+                  activeOpacity={0.75}
+                >
+                  <Text style={{ fontSize: 24 }}>{icon}</Text>
+                  <Text style={[T.body, { color: active ? color : C.text, flex: 1, marginLeft: 12, fontWeight: active ? '700' : '400' }]}>{name}</Text>
+                  {active && <Text style={{ color, fontSize: 16, fontWeight: '800' }}>✓</Text>}
+                </TouchableOpacity>
+              )
+            })}
+          </ScrollView>
           <View style={{ height: 24 }} />
         </Animated.View>
       </Modal>

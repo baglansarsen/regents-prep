@@ -1,46 +1,27 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState } from 'react'
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, ActivityIndicator } from 'react-native'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { useAuthContext } from '../context/AuthContext'
 import { useFriends } from '../hooks/useFriends'
-import { doc, getDoc } from 'firebase/firestore'
-import { db } from '../firebase'
+import { shareFriendCode } from '../utils/shareFriendCode'
 import { T } from '../styles/duo'
 
 export default function AddFriendScreen({ navigation }) {
   const { C } = useTheme()
   const { user } = useAuthContext()
-  const { addByCode, addError } = useFriends(user?.uid)
+  const { addByCode, addError, friendCode: myCode } = useFriends(user?.uid)
   const [code, setCode]       = useState('')
   const [loading, setLoading] = useState(false)
   const [sent, setSent]       = useState(false)
-  const [myCode, setMyCode]   = useState('')
   const s = makeStyles(C)
-
-  useEffect(() => {
-    // Load user's friend code
-    if (user?.uid) {
-      getDoc(doc(db, 'users', user.uid, 'meta', 'social')).then((snap) => {
-        if (snap.exists()) setMyCode(snap.data().friendCode ?? '')
-      }).catch(() => {})
-    }
-  }, [user?.uid])
 
   async function handleAdd() {
     if (!code.trim() || code.length < 6) return
     setLoading(true)
-    await addByCode(code.trim())
+    const ok = await addByCode(code.trim())
     setLoading(false)
-    if (!addError) setSent(true)
-  }
-
-  function copyCode() {
-    if (myCode) {
-      try {
-        require('react-native').Clipboard.setString(myCode)
-      } catch {}
-    }
+    if (ok) setSent(true)
   }
 
   return (
@@ -55,7 +36,7 @@ export default function AddFriendScreen({ navigation }) {
 
       <View style={s.scroll}>
         {/* Your code section */}
-        {myCode && (
+        {!!myCode && (
           <View style={s.section}>
             <Text style={[T.h3, { color: C.text, marginBottom: 8 }]}>🤝 Your Friend Code</Text>
             <Text style={[T.small, { color: C.textMuted, marginBottom: 12 }]}>
@@ -65,10 +46,12 @@ export default function AddFriendScreen({ navigation }) {
               <Text style={s.codeValue}>{myCode}</Text>
               <TouchableOpacity
                 style={s.copyBtn}
-                onPress={copyCode}
+                onPress={() => shareFriendCode(myCode)}
+                accessibilityRole="button"
+                accessibilityLabel="Share your friend code"
                 hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
               >
-                <Text style={{ fontSize: 18 }}>📋</Text>
+                <Text style={{ fontSize: 18 }}>📤</Text>
               </TouchableOpacity>
             </View>
           </View>

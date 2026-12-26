@@ -183,7 +183,7 @@ export default {
       ],
       "correct": 3,
       "explanation": "The simile comparing the past to the worn-off silver plate of a mirror (lines 21-22) emphasizes how memories and history have diminished over time.",
-      "diveDeep": "This question tests simile analysis and metaphorical meaning. Choice A is incorrect because the focus is on the landscape and objects, not a personal change in the narrator. Choice B is incorrect because the narrator shows high awareness of his surroundings. Choice C is incorrect because the physical lighting is not the primary point of the comparison. Students often choose Option 3 because words like 'tarnished' and 'dim' are used, but their function is metaphorical rather than literal description of light.",
+      "diveDeep": "This question tests simile analysis and metaphorical meaning. Choice A is incorrect because the focus is on the landscape and objects, not a personal change in the narrator. Choice B is incorrect because the narrator shows high awareness of his surroundings. Choice C is incorrect because the physical lighting is not the primary point of the comparison. Students often choose Option C because words like 'tarnished' and 'dim' are used, but their function is metaphorical rather than literal description of light.",
       "topic": "Author's Craft & Tone"
     },
     {

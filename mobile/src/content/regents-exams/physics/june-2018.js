@@ -458,7 +458,7 @@ export default {
       "correct": 0,
       "topic": "Forces & Newton",
       "explanation": "Total momentum is conserved. p_total = p₁ + p₂ = (0.500)(+2.20) + (0.800)(−1.10) = 1.10 − 0.88 = +0.22 kg·m/s. Magnitude = 0.22 kg·m/s.",
-      "diveDeep": "By conservation of momentum, total momentum before = total momentum after. Assigning right as positive: p_initial = (0.500)(2.20) + (0.800)(−1.10) = 1.10 − 0.88 = 0.22 kg·m/s to the right. This is also the momentum after the collision regardless of collision type (elastic, inelastic, etc.). A common mistake is adding magnitudes without considering direction: 1.10 + 0.88 = 1.98 kg·m/s is choice (3) — the trap for students who ignore vector signs.",
+      "diveDeep": "By conservation of momentum, total momentum before = total momentum after. Assigning right as positive: p_initial = (0.500)(2.20) + (0.800)(−1.10) = 1.10 − 0.88 = 0.22 kg·m/s to the right. This is also the momentum after the collision regardless of collision type (elastic, inelastic, etc.). A common mistake is adding magnitudes without considering direction: 1.10 + 0.88 = 1.98 kg·m/s is choice C — the trap for students who ignore vector signs.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -475,7 +475,7 @@ export default {
       "correct": 2,
       "topic": "Forces & Newton",
       "explanation": "On a horizontal frictionless surface, the weight (2.0 N downward) is balanced by the normal force (2.0 N upward). The only unbalanced force is the horizontal applied force: net force = 4.0 N.",
-      "diveDeep": "The object's weight acts downward and the normal force acts upward; these cancel (no vertical acceleration). The applied horizontal force of 4.0 N has no opposing force (frictionless surface), so net force = 4.0 N horizontally. The weight (2.0 N) is a red herring for the horizontal net force. Choice (1) 0.0 N would mean equilibrium — not the case here. Choice (2) 2.0 N is the weight — no reason to subtract it from the applied force. The \"8.0 N\" choice is the trap of adding 2.0 + 4.0 + 2.0 incorrectly.",
+      "diveDeep": "The object's weight acts downward and the normal force acts upward; these cancel (no vertical acceleration). The applied horizontal force of 4.0 N has no opposing force (frictionless surface), so net force = 4.0 N horizontally. The weight (2.0 N) is a red herring for the horizontal net force. Choice A 0.0 N would mean equilibrium — not the case here. Choice B 2.0 N is the weight — no reason to subtract it from the applied force. The \"8.0 N\" choice is the trap of adding 2.0 + 4.0 + 2.0 incorrectly.",
       "subTopic": "Forces, Gravity & Momentum"
     },
     {
@@ -492,7 +492,7 @@ export default {
       "correct": 2,
       "topic": "Waves & Sound",
       "explanation": "AM frequencies ~10⁶ Hz, FM frequencies ~10⁸ Hz. Since all travel at c in vacuum, λ = c/f. λ_AM/λ_FM = f_FM/f_AM ≈ 10⁸/10⁶ = 10² to 1.",
-      "diveDeep": "All electromagnetic waves travel at c = 3.00 × 10⁸ m/s in vacuum, so λ = c/f. AM radio: ~500–1700 kHz (≈10⁶ Hz), giving λ ≈ 300 m. FM radio: ~88–108 MHz (≈10⁸ Hz), giving λ ≈ 3 m. Ratio ≈ 100:1 = 10²:1. This explains why AM antennas are much larger than FM antennas. Choice (1) would require equal frequencies; choice (4) 10⁸:1 would mean AM and gamma-ray scale differences — far too large.",
+      "diveDeep": "All electromagnetic waves travel at c = 3.00 × 10⁸ m/s in vacuum, so λ = c/f. AM radio: ~500–1700 kHz (≈10⁶ Hz), giving λ ≈ 300 m. FM radio: ~88–108 MHz (≈10⁸ Hz), giving λ ≈ 3 m. Ratio ≈ 100:1 = 10²:1. This explains why AM antennas are much larger than FM antennas. Choice A would require equal frequencies; choice D 10⁸:1 would mean AM and gamma-ray scale differences — far too large.",
       "subTopic": "Waves & Sound"
     },
     {
