@@ -7,6 +7,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage'
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { T, duoBtn, cardShadow } from '../styles/duo'
+import ExamImage from '../components/ExamImage'
 import { skipUnlocksKey } from '../utils/storageKeys'
 
 const MAX_MISTAKES = 3
@@ -245,6 +246,7 @@ export default function SkipChallengeScreen({ route, navigation }) {
                 {currentQuestion.context}
               </Text>
             ) : null}
+            {currentQuestion?.image ? <ExamImage path={currentQuestion.image} style={s.image} /> : null}
             <Text style={[T.h3, { color: C.text, lineHeight: 26 }]}>{currentQuestion?.text}</Text>
           </View>
 
@@ -381,6 +383,7 @@ function makeStyles(C, insets) {
     progressBg:    { height: 8, backgroundColor: C.surface2, marginHorizontal: 16, borderRadius: 4, marginBottom: 10 },
     progressFill:  { height: 8, backgroundColor: C.warn, borderRadius: 4 },
     scroll:        { padding: 16 },
+    image: { width: '100%', height: 200, borderRadius: 10, marginBottom: 12, backgroundColor: C.surface2 },
     questionCard:  { backgroundColor: C.surface, borderRadius: 20, padding: 20, marginBottom: 20, borderWidth: 1, borderColor: C.border },
     choices:       { gap: 10 },
     choice: {
