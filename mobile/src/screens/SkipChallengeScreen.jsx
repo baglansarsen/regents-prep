@@ -3,6 +3,7 @@ import {
   View, Text, TouchableOpacity, ScrollView,
   Animated, StyleSheet, Alert, Modal,
 } from 'react-native'
+import AsyncStorage from '@react-native-async-storage/async-storage'
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useTheme } from '../context/ThemeContext'
 import { T, duoBtn, cardShadow } from '../styles/duo'
@@ -43,6 +44,20 @@ export default function SkipChallengeScreen({ route, navigation }) {
     } else {
       slideAnim.setValue(300)
     }
+  }, [phase])
+
+  // Save unlock once when phase transitions to 'done'. Must stay above the
+  // early returns below: a hook after them crashes the failed screen.
+  useEffect(() => {
+    if (phase !== 'done') return
+    const key = skipUnlocksKey(subject)
+    AsyncStorage.getItem(key).then((val) => {
+      const arr = val ? JSON.parse(val) : []
+      if (!arr.includes(topic)) {
+        arr.push(topic)
+        AsyncStorage.setItem(key, JSON.stringify(arr))
+      }
+    }).catch(() => {})
   }, [phase])
 
   // ── Heart shake on wrong ─────────────────────────────────────────────────
@@ -142,20 +157,6 @@ export default function SkipChallengeScreen({ route, navigation }) {
       </SafeAreaView>
     )
   }
-
-  // Save unlock once when phase transitions to 'done'
-  useEffect(() => {
-    if (phase !== 'done') return
-    const AsyncStorage = require('@react-native-async-storage/async-storage').default
-    const key = skipUnlocksKey(subject)
-    AsyncStorage.getItem(key).then((val) => {
-      const arr = val ? JSON.parse(val) : []
-      if (!arr.includes(topic)) {
-        arr.push(topic)
-        AsyncStorage.setItem(key, JSON.stringify(arr))
-      }
-    }).catch(() => {})
-  }, [phase])
 
   // ── PASSED screen ────────────────────────────────────────────────────────
   if (phase === 'done') {
